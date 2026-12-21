@@ -1138,7 +1138,7 @@
   "aliases": [],
   "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Magellanic+Stream",
   "size": "Uncertain",
-  "text": "Hydrogen stripped from the Magellanic Clouds forms a long trail with uncertain distances. The boundary is a schematic guide to the region. Its shape and depth are approximate.",
+  "text": "Hydrogen stripped from the Magellanic Clouds forms a long trail with uncertain distances. The blue and violet filaments illustrate gas traced by radio observations. Their colors, shape and depth are schematic.",
   "axes": [
    90000.0,
    43200.0,

@@ -7,7 +7,7 @@ import numpy as np
 from galaxy import generate, points
 
 ROOT = Path(__file__).parent
-GAS = {"veil", "shade", "mist", "dust", "andmist", "lanes", "nebulae", "opaque"}
+GAS = {"veil", "shade", "mist", "dust", "andmist", "lanes", "nebulae", "opaque", "tidal_gas"}
 
 
 class Renderer:
