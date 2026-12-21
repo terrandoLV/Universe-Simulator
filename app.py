@@ -6,6 +6,7 @@ import numpy as np
 import pygame as pg
 
 import settings
+from structures import VIEWS
 from black_hole import BlackHole
 from camera import Camera, angles
 from constellations import Sky
@@ -159,8 +160,10 @@ class Atlas:
                         np.array(o["direction"]), min(105, max(18, o["angle"] * 1.5))
                     )
                 return
-            if n == "Fermi Bubbles":
-                yaw, pitch = 0.22, 0.05
+            if n == "Magellanic Stream":
+                yaw, pitch = -0.83, 0.47
+            elif n in VIEWS:
+                yaw, pitch = VIEWS[n]
             elif self.cam.mode == "Sky":
                 yaw, pitch = 0.18, 0.46
             else:
@@ -551,6 +554,7 @@ class Atlas:
                 self.cam.turn(*rel, self.prefs["sensitivity"])
 
     def tick(self, dt):
+        self.group.update_emphasis(self.selected, dt)
         self.cosmos.advance(dt)
         if self.academy.active:
             self.academy.tick(dt)
@@ -680,6 +684,7 @@ class Atlas:
             cam.fov,
             cam.mode,
             self.selected,
+            tuple(self.group.levels.items()),
             r.level,
             self.prefs["Background stars"],
             self.prefs[NEB],
@@ -730,6 +735,13 @@ class Atlas:
                     xy, z = cam.project(path, self.view)
                     if z.min() > 0:
                         ui.lines((*WHITE, 63), False, xy.tolist(), 9)
+            if self.selected == "Magellanic Stream" and self.prefs["Background stars"]:
+                distance = np.linalg.norm(cam.eye - self.atlas[self.selected]["xyz"])
+                pulse = int(pulse * np.clip((distance - 450000) / 400000, 0, 1))
+            if self.selected in VIEWS and self.prefs["Background stars"]:
+                obj = self.atlas[self.selected]
+                ratio = np.linalg.norm(cam.eye - obj["xyz"]) / obj["zoom"]
+                pulse = int(pulse * np.clip((ratio - 1.5) / 1.5, 0, 1))
             if self.selected in r.ranges:
                 obj = self.atlas[self.selected]
                 pulse = int(

@@ -37,7 +37,7 @@ def notices(folder, source):
         for member in tar:
             if member.isfile() and ("/docs/licenses/" in member.name or member.name.endswith("/docs/LGPL.txt")):
                 (licenses / "media" / Path(member.name).name).write_bytes(tar.extractfile(member).read())
-    for name in ("LICENSE", "SOURCES.md", "THIRD_PARTY.md"):
+    for name in ("LICENSE", "SOURCES.md", "THIRD_PARTY.md", "CHANGELOG.md"):
         text = (ROOT / name).read_text("utf8").replace("](data/", "](_internal/data/")
         text = text.replace("](tools/windows/notices/)", "](Licenses/media/)")
         text = text.replace("[build guide](tools/windows/BUILD.md)", "build guide in tools/windows/BUILD.md")

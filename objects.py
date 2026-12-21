@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 
 from formations import historical
-from galaxy import ARMS, SUN, points, spiral
+from galaxy import ARMS, SUN, points, spiral, stream_ridge
 
 DATA = Path(__file__).parent / "data"
 STAR, NEB, CLU, FORM, SAT, BH, CON = (
@@ -120,6 +120,8 @@ def color(t):
 
 def outline(o):
     n = o["name"]
+    if n == "Magellanic Stream":
+        return [stream_ridge(i, np.linspace(0, 1, 120)) for i in range(2)]
     if n in ARMS:
         return [spiral(ARMS.index(n), np.linspace(0, 1, 260))]
     if n == "North Polar Spur":

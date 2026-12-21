@@ -8,7 +8,7 @@ Extract the entire ZIP and open `Universe Simulator.exe`. Keep the adjacent `_in
 
 **Run from source on Windows** • Install 64-bit Python 3.11 or newer, run `install.bat`, then open `launch.bat`. You need desktop OpenGL 3.3. Press **/** to search for Orion Nebula, **Y** for lessons or **U** for the universe map.
 
-[Installation](#start-on-windows) · [First trip](#a-first-trip) · [Manual setup and tests](#run-from-source) · [Sources](SOURCES.md) · [Licensing](THIRD_PARTY.md)
+[Changelog](CHANGELOG.md) · [Installation](#start-on-windows) · [First trip](#a-first-trip) · [Manual setup and tests](#run-from-source) · [Sources](SOURCES.md) · [Licensing](THIRD_PARTY.md)
 
 ![Orion Nebula rendered by Universe Simulator](assets/gallery/047.jpg)
 
@@ -76,6 +76,8 @@ The graphics driver must expose desktop OpenGL 3.3 or later. The window is resiz
 Open the extracted **Universe Simulator** folder as your project. Choose the existing interpreter `.venv/Scripts/python.exe` created by install.bat. Right-click **main.py** and select **Run 'main'**. Use the project folder as the working directory.
 
 ## A first trip
+
+- **Follow the Magellanic Stream.** Search for it with **/** and press Enter. Orbit to see the gas trails from both Magellanic Clouds. Select a neighboring object to see the trails fade into the background. Keep **Background stars** enabled.
 
 - **Try a planetary journey.** Press **/**, type Earth and press Enter. Open the Moon through the Explore section of Earth's article. Choose Solar System in the breadcrumb trail, then Saturn. Scroll Saturn's article to visit Titan. Press Backspace to return.
 - **Visit another sun.** Search TRAPPIST-1, then open planet e. Use **Travel & orbits** to change journey speed, switch on a slow arrival orbit, or advance the system by one simulated day per second. Use real time or pause for a steady close-up.

@@ -7,7 +7,8 @@ from copy import copy
 import numpy as np
 import pygame as pg
 
-from galaxy import points
+import structures
+from galaxy import magellanic_gas, points
 from objects import BH
 
 M31 = "Andromeda Galaxy"
@@ -17,6 +18,7 @@ MW = "Milky Way"
 class Group:
     def __init__(self, a):
         self.a = a
+        self.levels = {}
         self.center = a.atlas[M31]["xyz"]
         self.frame = np.array(a.atlas[M31]["frame"])
         self.galaxies = [o for o in a.atlas.values() if o.get("galaxy")]
@@ -43,7 +45,13 @@ class Group:
     def build(self):
         a = self.a
         r = a.renderer
+        for layers in getattr(self, "models", {}).values():
+            for vao, buf in layers.values():
+                vao.release()
+                buf.release()
+        self.models = {}
         self.level = r.level
+        r.upload("tidal_gas", magellanic_gas(r.level))
         rng = np.random.default_rng(310)
         n = [15000, 40000, 70000][r.level]
         t = rng.uniform(0, math.tau, n)
@@ -114,6 +122,18 @@ class Group:
                 points(p + o["xyz"], [0.72, 0.81, 1], rng.uniform(1.3, 4, num), 0.55),
             )
 
+    def update_emphasis(self, selected, dt):
+        # Animate only the changing layers. Drop settled background entries so
+        # the stationary sky cache can be reused once the fade completes.
+        step = max(0.0, dt) / 0.28
+        for name in tuple(self.levels):
+            if name != selected:
+                self.levels[name] -= step
+                if self.levels[name] <= 0:
+                    del self.levels[name]
+        if selected in structures.BACKGROUND:
+            self.levels[selected] = min(1.0, self.levels.get(selected, 0.0) + step)
+
     def near_m31(self):
         return np.linalg.norm(self.a.cam.eye - self.center) < np.linalg.norm(
             self.a.cam.eye
@@ -125,6 +145,13 @@ class Group:
         c = a.cam
         if r.level != self.level:
             self.build()
+        if c.mode != "Sky":
+            distance = np.linalg.norm(c.eye - a.atlas["Magellanic Stream"]["xyz"])
+            fade = min(1.0, (1100000 - distance) / 650000)
+            # Keep distant hydrogen faint from inside the Milky Way.
+            fade *= min(1, 0.05 + (np.linalg.norm(c.eye) / 147000)**3)
+            if fade > 0:
+                r.draw("tidal_gas", 10, fade * structures.emphasis("Magellanic Stream", self.levels))
         for name, dist in [
             ("stars", np.linalg.norm(c.eye)),
             ("m31", np.linalg.norm(c.eye - self.center)),
@@ -166,6 +193,9 @@ class Group:
             ):
                 continue
             r.draw("sat" + o["name"], 0, min(1, (o["zoom"] * 5 / max(d, 1)) ** 1.25))
+
+        if c.mode != "Sky":
+            structures.draw(a, self.models, self.levels)
 
     def holes(self, size):
         a = self.a
