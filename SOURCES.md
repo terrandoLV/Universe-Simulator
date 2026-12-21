@@ -48,9 +48,7 @@ The origin is Sagittarius A*. The Sun is at (26,700, 0, 0) light-years. Positive
 
 ## Soundtrack
 
-[Ambient Landscape by Sub_Clair](https://pixabay.com/music/ambient-ambient-landscape-646415/) is the preferred local track. It has separate [Pixabay terms](https://pixabay.com/service/terms/) and is omitted from this source distribution.
-
-Drift is a 128-second stereo loop synthesized with oscillators, envelopes and delayed notes. Run `python tools/score.py` from the repository root to rebuild `assets/audio/drift.wav`. It uses no sampled recordings.
+[Space Atmosphere](https://opengameart.org/content/space-atmospere) by [Alexandr Zhelanov](https://soundcloud.com/alexandr-zhelanov) is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The original MP3 is included unchanged and loops during playback.
 
 ## Worlds and the Local Group
 

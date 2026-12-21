@@ -1,7 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-only
 import math
-import sys
-from io import BytesIO
 from pathlib import Path
 
 import numpy as np
@@ -87,17 +85,8 @@ class Atlas:
         try:
             if not self.audio_ok:
                 pg.mixer.init()
-                try:
-                    if getattr(sys, "frozen", False):
-                        from bundled_music import recording
-
-                        pg.mixer.music.load(BytesIO(recording), "mp3")
-                    else:
-                        pg.mixer.music.load(str(AUDIO_DIR / "sub_clair-ambient-landscape-646415.mp3"))
-                    self.music_title = "Ambient Landscape"
-                except (ImportError, OSError, pg.error):
-                    pg.mixer.music.load(str(AUDIO_DIR / "drift.wav"))
-                    self.music_title = "Drift"
+                pg.mixer.music.load(str(AUDIO_DIR / "Space Atmosphere.mp3"))
+                self.music_title = "Space Atmosphere"
                 pg.mixer.music.set_volume(volume / 100)
                 pg.mixer.music.play(loops=-1)
                 self.audio_ok = True

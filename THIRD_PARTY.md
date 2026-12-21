@@ -5,11 +5,11 @@ Universe Simulator is a collection of code, astronomical catalogs and educationa
 ## Original work
 
 - **Software** — Python, GLSL shaders, batch launchers and generation tools are released under [GNU GPL version 3 only](LICENSE) (GPL-3.0-only). The software is provided without warranty. When distributing a compiled version, follow section 6 of the GPL for the corresponding source and preserve relevant dependency notices.
-- **Educational content** — Original lesson text, atlas descriptions, illustrations, gallery renders, diagrams and the synthesized Drift soundtrack are released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit “Universe Simulator contributors”, identify the work and link to the project or source where available. Keep the license link, indicate changes and share adaptations under the same license. Underlying material retains the terms below. These licenses do not assert ownership of scientific facts or third-party material.
+- **Educational content** — Original lesson text, atlas descriptions, illustrations, gallery renders, and diagrams are released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit “Universe Simulator contributors”, identify the work and link to the project or source where available. Keep the license link, indicate changes and share adaptations under the same license. Underlying material retains the terms below. These licenses do not assert ownership of scientific facts or third-party material.
 
-## Optional audio
+## Music
 
-[Ambient Landscape by Sub_Clair](https://pixabay.com/music/ambient-ambient-landscape-646415/) is integrated into the Windows release and is optional for local source builds under the [Pixabay Content License](https://pixabay.com/service/terms/). The GPL and CC BY-SA grants above exclude this recording. Keep the MP3 out of Git and source archives.
+[Space Atmosphere](https://opengameart.org/content/space-atmospere) by [Alexandr Zhelanov](https://soundcloud.com/alexandr-zhelanov) is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The original MP3 is included unchanged and loops during playback. The recording retains its own license.
 
 ## Included data and artwork
 
