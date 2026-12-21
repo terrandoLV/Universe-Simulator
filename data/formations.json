@@ -1,0 +1,397 @@
+[
+  {
+    "name": "Galactic Center",
+    "category": "Galactic structures",
+    "classification": "Nuclear region",
+    "location": "Milky Way",
+    "distance": "26,700 ly",
+    "size": "Inner few hundred ly",
+    "xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "zoom": 820.0,
+    "text": "The innermost part of the Milky Way packs a nuclear star cluster, hot gas and the radio source Sagittarius A* into a remarkably small space. Try focusing again on the black hole to explore a much smaller scale.\n\nIn the 1930s Karl Jansky traced radio noise to the direction of Sagittarius. Radio and infrared observations penetrate much of the dust hiding this region.\n\nThe black hole and this nuclear region share the same center in the atlas. Their different scales are important. Far enough from the black hole, the combined gravity of many surrounding stars matters more for an orbit than the attraction of that single object.",
+    "aliases": [
+      "Galactic Centre",
+      "Nucleus"
+    ],
+    "axes": [
+      240.0,
+      240.0,
+      135.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Galactic Bulge",
+    "category": "Galactic structures",
+    "classification": "Central stellar concentration",
+    "location": "Milky Way",
+    "distance": "26,700 ly to center",
+    "size": "Roughly 10,000 ly across",
+    "xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "zoom": 22000.0,
+    "text": "A thick central concentration rises well above and below the thin disk. Old, relatively cool stars contribute much of its golden light. Seen from the side, parts of the bulge have a boxy or peanut-like outline.\n\nInfrared maps from satellites including COBE helped reveal this shape. Many bulge stars actually follow orbits connected to the central bar.\n\nOur viewpoint inside the disk makes its geometry difficult to reconstruct. Astronomers compare infrared star counts, radio emission from gas and distances measured by parallax. The boundary shown here summarizes a region with a gradual edge. Different surveys trace different parts of it.",
+    "aliases": [
+      "Bulge"
+    ],
+    "axes": [
+      6500.0,
+      4700.0,
+      3600.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Galactic Bar",
+    "category": "Galactic structures",
+    "classification": "Elongated stellar structure",
+    "location": "Milky Way",
+    "distance": "26,700 ly to center",
+    "size": "About 30,000 ly long",
+    "xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "zoom": 44000.0,
+    "text": "A bar is a collective pattern of stellar orbits through the galaxy’s middle. Its gravity changes the paths of gas, which can gather along lanes and flow toward the center. Turn the galaxy face on to compare the bar with the inner arms.\n\nInfrared star counts from Spitzer helped establish the length and orientation of this feature.\n\nTry turning the disk edge on and then face on. The bar becomes difficult to separate from the bulge in one of these projections. A real observer cannot fly around our galaxy, so the reconstruction depends on many individual distance measurements.",
+    "aliases": [
+      "Central bar"
+    ],
+    "axes": [
+      15000.0,
+      3400.0,
+      1800.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Perseus Arm",
+    "category": "Galactic structures",
+    "classification": "Outer spiral arm",
+    "location": "Milky Way",
+    "distance": "Varies by segment",
+    "size": "Tens of thousands of ly long",
+    "xyz": [
+      25188.475175207514,
+      28941.46676294286,
+      308.5901828045366
+    ],
+    "zoom": 89000.0,
+    "text": "Look outward from the Solar System through Cassiopeia and Perseus. Young clusters and glowing clouds trace a major lane beyond our local segment. The Double Cluster is a useful signpost in this direction.\n\nRadio astronomers use bright natural microwave sources called masers to measure distances across the arm. Repeating measurements as Earth moves reveals tiny apparent shifts.\n\nA spiral arm is a region of enhanced density. Young blue stars mark recent births in cold gas. These stars live so briefly that they seldom stray far from their birthplaces. The line in this atlas follows an illustrative logarithmic spiral. Real tracers show gaps, branches and bends.",
+    "aliases": [
+      "Perseus spiral arm"
+    ],
+    "axes": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Sagittarius-Carina Arm",
+    "category": "Galactic structures",
+    "classification": "Spiral arm",
+    "location": "Milky Way",
+    "distance": "Varies by segment",
+    "size": "Tens of thousands of ly long",
+    "xyz": [
+      -34894.86126367099,
+      19320.671222738325,
+      -286.33830107627796
+    ],
+    "zoom": 83000.0,
+    "text": "This lane passes inward of the Sun’s neighborhood. It is named for two directions where observers look through long stretches of star-forming material. The Lagoon Nebula is one remarkable sight in the Sagittarius direction.\n\nSurveys of ionized hydrogen helped map this feature. It stands out more strongly in tracers of gas than in counts of old stars.\n\nA spiral arm is a region of enhanced density. Young blue stars mark recent births in cold gas. These stars live so briefly that they seldom stray far from their birthplaces. The line in this atlas follows an illustrative logarithmic spiral. Real tracers show gaps, branches and bends.",
+    "aliases": [
+      "Carina-Sagittarius Arm",
+      "Sagittarius Arm",
+      "Carina Arm"
+    ],
+    "axes": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Scutum-Centaurus Arm",
+    "category": "Galactic structures",
+    "classification": "Inner spiral arm",
+    "location": "Milky Way",
+    "distance": "Varies by segment",
+    "size": "Tens of thousands of ly long",
+    "xyz": [
+      -31713.54379504017,
+      -13203.288346658672,
+      188.0565221898851
+    ],
+    "zoom": 80000.0,
+    "text": "One of the strongest arms in infrared maps of older stars runs from near the bar toward the directions of Scutum and Centaurus. Its inner stretches contain unusually rich groups of massive stars.\n\nSpitzer researchers counted stars in different directions. An increase where our line of sight runs along an arm helped distinguish this feature from its surroundings.\n\nA spiral arm is a region of enhanced density. Young blue stars mark recent births in cold gas. These stars live so briefly that they seldom stray far from their birthplaces. The line in this atlas follows an illustrative logarithmic spiral. Real tracers show gaps, branches and bends.",
+    "aliases": [
+      "Scutum-Crux Arm"
+    ],
+    "axes": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Norma Arm",
+    "category": "Galactic structures",
+    "classification": "Spiral arm",
+    "location": "Milky Way",
+    "distance": "Varies by segment",
+    "size": "Tens of thousands of ly long",
+    "xyz": [
+      25144.258974636698,
+      -29317.803097434138,
+      -330.01690544366636
+    ],
+    "zoom": 88000.0,
+    "text": "The inner Norma region is rich in dense molecular clouds. Looking through the plane toward the southern constellation Norma means peering past overlapping layers of dust and gas. Connections to distant outer segments remain uncertain.\n\nRadio surveys measure slight shifts in the wavelengths of molecules such as carbon monoxide. These shifts help separate clouds moving at different speeds.\n\nA spiral arm is a region of enhanced density. Young blue stars mark recent births in cold gas. These stars live so briefly that they seldom stray far from their birthplaces. The line in this atlas follows an illustrative logarithmic spiral. Real tracers show gaps, branches and bends.",
+    "aliases": [
+      "Norma-Cygnus Arm"
+    ],
+    "axes": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Orion Spur",
+    "category": "Galactic structures",
+    "classification": "Local spiral segment",
+    "location": "Milky Way",
+    "distance": "We are inside",
+    "size": "About 20,000 ly in model",
+    "xyz": [
+      26700.0,
+      0.0,
+      0.0
+    ],
+    "zoom": 28000.0,
+    "text": "The Sun sits in a star-forming lane between the Perseus and Sagittarius arms. The Orion Nebula and many of the bright stars we see in winter from northern latitudes belong to our wider neighborhood.\n\nRadio parallax surveys found that this feature extends farther than early maps suggested. Whether to describe it as a spur or an arm depends on the model.\n\nA spiral arm is a region of enhanced density. Young blue stars mark recent births in cold gas. These stars live so briefly that they seldom stray far from their birthplaces. The line in this atlas follows an illustrative logarithmic spiral. Real tracers show gaps, branches and bends.",
+    "aliases": [
+      "Local Arm",
+      "Orion Arm",
+      "Orion-Cygnus Arm",
+      "Orion-Cygnus spur"
+    ],
+    "axes": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Galactic Disk",
+    "category": "Galactic structures",
+    "classification": "Flattened stellar disk",
+    "location": "Milky Way",
+    "distance": "We are inside",
+    "size": "About 100,000 ly across",
+    "xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "zoom": 115000.0,
+    "text": "Most gas, dust and young stars occupy a thin rotating layer. Look along that layer from the Solar System and many faint stars merge into the pale band that gives our galaxy its name. Older stars form a thicker component.\n\nIn 1610 Galileo reported that his telescope resolved the Milky Way into a multitude of faint points.\n\nOur viewpoint inside the disk makes its geometry difficult to reconstruct. Astronomers compare infrared star counts, radio emission from gas and distances measured by parallax. The boundary shown here summarizes a region with a gradual edge. Different surveys trace different parts of it. The four arms trace a schematic gas-rich pattern. Infrared surveys of older stars emphasize two of these arms.",
+    "aliases": [
+      "Milky Way",
+      "Galactic plane",
+      "Thin disk"
+    ],
+    "axes": [
+      50000.0,
+      50000.0,
+      700.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Galactic Halo",
+    "category": "Galactic structures",
+    "classification": "Diffuse stellar population",
+    "location": "Milky Way",
+    "distance": "Surrounds the disk",
+    "size": "Hundreds of thousands of ly",
+    "xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "zoom": 288000.0,
+    "text": "Sparse old stars and globular clusters orbit far above and below the plane. Some stars form long streams left when gravity pulled smaller galaxies apart. This view samples the inner stellar halo. The more massive dark matter halo extends farther.\n\nIn the early twentieth century Harlow Shapley used globular clusters to infer that the Sun lies far from the Galactic Center.\n\nTry the satellite overview in the map. Even the space between the glowing disk and its companions is part of the wider gravitational environment. The stellar halo is easiest to trace with rare luminous stars that stand out against the foreground population.",
+    "aliases": [
+      "Stellar halo"
+    ],
+    "axes": [
+      108000.0,
+      108000.0,
+      92000.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Local Bubble",
+    "category": "Galactic structures",
+    "classification": "Low-density cavity",
+    "location": "Milky Way",
+    "distance": "We are inside",
+    "size": "About 1,000 ly across",
+    "xyz": [
+      26630.0,
+      55.0,
+      75.0
+    ],
+    "zoom": 1750.0,
+    "text": "The Sun is traveling through an irregular cavity in the gas between stars. Multiple past supernovae probably swept material into a surrounding shell. Several nearby star-forming clouds lie near its surface.\n\nAstronomers inferred the cavity from a shortage of absorbing material. Using Gaia distances, researchers later reconstructed the motions of young stellar groups around its edges.\n\nA cavity can contain hot gas even when the number of particles is small. Temperature describes the energy per particle. Density describes how many particles occupy a given volume. The two quantities need not rise and fall together.",
+    "aliases": [
+      "Local Cavity"
+    ],
+    "axes": [
+      550.0,
+      430.0,
+      540.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Great Rift",
+    "category": "Galactic structures",
+    "classification": "Foreground dust lanes",
+    "location": "Milky Way",
+    "distance": "Multiple distances",
+    "size": "Tens of degrees on sky",
+    "xyz": [
+      25780.0,
+      -1000.0,
+      0.0
+    ],
+    "zoom": 2750.0,
+    "text": "From a dark site the Milky Way appears split in two along part of its length. The dark gap comes from overlapping dust clouds blocking starlight. The outline marks one example section in the foreground.\n\nPhotographs and star counts by pioneers including Edward Barnard helped establish that many dark patches contain obscuring material.\n\nOur viewpoint inside the disk makes its geometry difficult to reconstruct. Astronomers compare infrared star counts, radio emission from gas and distances measured by parallax. The boundary shown here summarizes a region with a gradual edge. Different surveys trace different parts of it.",
+    "aliases": [
+      "Dark Rift",
+      "Cygnus Rift"
+    ],
+    "axes": [
+      740.0,
+      180.0,
+      135.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Fermi Bubbles",
+    "category": "Galactic structures",
+    "classification": "High-energy lobes",
+    "location": "Milky Way",
+    "distance": "Above and below center",
+    "size": "Each about 25,000 ly tall",
+    "xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "zoom": 78500.0,
+    "text": "Two enormous lobes of gamma-ray emission extend in opposite directions out of the disk. Rotate to an edge-on view to appreciate their scale. Their sharp boundaries suggest a large release of energy near the Galactic Center.\n\nResearchers identified them in Fermi satellite data in 2010. Past activity of the black hole and winds from star formation are possible energy sources.\n\nThese outlines mark emission invisible to human eyes. Detecting a gamma ray often means recording the particles produced when it strikes the detector material. Collect enough events from different directions and the individual measurements turn into a map of the high-energy sky.",
+    "aliases": [
+      "Gamma-ray bubbles"
+    ],
+    "axes": [
+      9400.0,
+      9400.0,
+      12500.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "North Polar Spur",
+    "category": "Galactic structures",
+    "classification": "Radio and X-ray arc",
+    "location": "Milky Way",
+    "distance": "Disputed",
+    "size": "Many tens of degrees",
+    "xyz": [
+      25500.0,
+      -600.0,
+      1450.0
+    ],
+    "zoom": 5100.0,
+    "text": "A striking arc climbs away from the Galactic plane in radio maps. Fast electrons spiraling around magnetic fields produce much of its radio glow. X-ray surveys also reveal hot gas in this direction.\n\nRadio mapping in the twentieth century exposed the larger loop. Nearby shells and much more distant outflows have both been proposed. The arc here shows direction at an arbitrary depth.\n\nA nearby small arc and a much larger, more distant one can cover the same angle. Comparing the absorption of X-rays with dust maps at known distances helps constrain which layers lie in front of the source. The physical extent remains model dependent.",
+    "aliases": [
+      "Loop I"
+    ],
+    "axes": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Large Magellanic Cloud",
+    "category": "Satellite galaxies",
+    "classification": "Barred dwarf galaxy",
+    "location": "Local Group",
+    "distance": "163,000 ly",
+    "size": "About 14,000 ly across",
+    "xyz": [
+      1827.63,
+      134601.39,
+      -88503.28
+    ],
+    "zoom": 24300.0,
+    "text": "The larger of the two bright southern companions has an off-center bar and extensive star-forming regions. Search for the Tarantula Nebula to find a factory for extremely massive stars. Supernova 1987A erupted in this galaxy.\n\nSouthern observers knew the Cloud long before European voyages recorded it. Interactions with its smaller neighbor have drawn gas into a trailing stream.\n\nThe distance to a neighboring galaxy puts its stars at almost the same distance from us compared with the wide range across our own sky. That makes a stellar population easier to compare. Pulsating stars and eclipsing binaries provide independent checks on the distance scale.",
+    "aliases": [
+      "LMC",
+      "Nubecula Major"
+    ],
+    "axes": [
+      7900.0,
+      5500.0,
+      3200.0
+    ],
+    "source": "Galaxy"
+  },
+  {
+    "name": "Small Magellanic Cloud",
+    "category": "Satellite galaxies",
+    "classification": "Irregular dwarf galaxy",
+    "location": "Local Group",
+    "distance": "200,000 ly",
+    "size": "About 7,000 ly across",
+    "xyz": [
+      -50832.84,
+      120327.75,
+      -139677.81
+    ],
+    "zoom": 14500.0,
+    "text": "This faint southern patch contains relatively little of the heavy elements produced by earlier generations of stars. That makes its gas a useful comparison for conditions in much younger galaxies.\n\nLong familiar to southern peoples, it became central to distance measurement when Henrietta Leavitt recognized a relationship between pulsation period and brightness in its Cepheid stars in the early twentieth century.\n\nThe distance to a neighboring galaxy puts its stars at almost the same distance from us compared with the wide range across our own sky. That makes a stellar population easier to compare. Pulsating stars and eclipsing binaries provide independent checks on the distance scale.",
+    "aliases": [
+      "SMC",
+      "Nubecula Minor"
+    ],
+    "axes": [
+      4000.0,
+      3100.0,
+      2700.0
+    ],
+    "source": "Galaxy"
+  }
+]

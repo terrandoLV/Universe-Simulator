@@ -1,0 +1,240 @@
+[
+  {
+    "name": "Pleiades",
+    "category": "Star clusters",
+    "classification": "Open cluster",
+    "location": "Taurus",
+    "distance": 444,
+    "size": "17 ly across",
+    "xyz": [
+      27095.981045008553,
+      -94.56819456068689,
+      -177.17750575048342
+    ],
+    "zoom": 39.95,
+    "text": "A tiny dipper of blue stars has inspired stories on many continents. The name Seven Sisters comes from Greek tradition. A telescope reveals many more members than the handful visible to the naked eye.\n\nGalileo drew dozens of these stars. The blue mist in photographs is largely reflected light from dust that the cluster is moving through.\n\nThe stars in an open cluster formed from much the same supply of gas at about the same time. Their different masses set different lifetimes. Comparing their colors and brightness reveals which stars have already left the hydrogen-burning stage and helps determine an age.",
+    "aliases": [
+      "M45",
+      "Seven Sisters",
+      "Melotte 22"
+    ],
+    "ra": 56.75,
+    "dec": 24.12,
+    "span": 17,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Hyades",
+    "category": "Star clusters",
+    "classification": "Open cluster",
+    "location": "Taurus",
+    "distance": 153,
+    "size": "20 ly across",
+    "xyz": [
+      26841.534491231832,
+      0.19105337589190968,
+      -58.11154177473356
+    ],
+    "zoom": 47.0,
+    "text": "This nearby group makes the V of the face of Taurus. The orange point Aldebaran appears in the same field but lies closer. The main body is shown here. Long streams of escaping members reach much farther.\n\nKnown since antiquity, the Hyades helped astronomers develop a distance method based on how moving cluster members seem to converge toward one place in the sky.\n\nTrace the sky motion of several members over many years. Their tracks appear to approach one another much as parallel railway lines seem to meet in the distance. Combining those angles with velocities measured from spectra gives a geometric distance estimate.",
+    "aliases": [
+      "Melotte 25",
+      "Caldwell 41"
+    ],
+    "ra": 66.75,
+    "dec": 15.87,
+    "span": 20,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Omega Centauri",
+    "category": "Star clusters",
+    "classification": "Globular cluster",
+    "location": "Centaurus",
+    "distance": 15800,
+    "size": "150 ly across",
+    "xyz": [
+      17073.01257697191,
+      11845.187321445475,
+      4080.7659155980823
+    ],
+    "zoom": 352.5,
+    "text": "Millions of stars share this huge southern cluster. Several groups differ in chemical composition. One possibility is that the cluster survived as the nucleus of a smaller galaxy pulled apart by the Milky Way.\n\nAncient catalogs treated it as a star. Edmond Halley recognized the hazy appearance in 1677, and later telescopes resolved individual points.\n\nGlobular clusters can preserve evidence of much earlier stages in the history of a galaxy. Most of their massive stars have already evolved. The bright giants that remain are easier to see individually than the much more numerous faint stars crowded around them.",
+    "aliases": [
+      "NGC 5139",
+      "Caldwell 80"
+    ],
+    "ra": 201.697,
+    "dec": -47.48,
+    "span": 150,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Hercules Globular Cluster",
+    "category": "Star clusters",
+    "classification": "Globular cluster",
+    "location": "Hercules",
+    "distance": 25000,
+    "size": "150 ly across",
+    "xyz": [
+      16971.603326121225,
+      -16195.687991697472,
+      16372.47655791504
+    ],
+    "zoom": 352.5,
+    "text": "A fuzzy spot along one side of the Keystone in Hercules resolves into hundreds of thousands of stars. Close encounters in dense clusters can change the orbits of binary stars.\n\nEdmond Halley discovered M13 in 1714. In 1974 the Arecibo telescope sent a brief coded radio demonstration toward the cluster. Even at light speed the trip takes many thousands of years.\n\nGlobular clusters can preserve evidence of much earlier stages in the history of a galaxy. Most of their massive stars have already evolved. The bright giants that remain are easier to see individually than the much more numerous faint stars crowded around them.",
+    "aliases": [
+      "M13",
+      "NGC 6205",
+      "Great Hercules Cluster"
+    ],
+    "ra": 250.423,
+    "dec": 36.46,
+    "span": 150,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Beehive Cluster",
+    "category": "Star clusters",
+    "classification": "Open cluster",
+    "location": "Cancer",
+    "distance": 590,
+    "size": "23 ly across",
+    "xyz": [
+      27147.633178806,
+      217.51191084221742,
+      316.8802705679976
+    ],
+    "zoom": 54.050000000000004,
+    "text": "The soft glow between Gemini and Leo appears in ancient descriptions of Cancer. Its Latin name means manger. Binoculars separate the haze into a swarm of stars spread over an area much larger than the full Moon.\n\nGalileo counted dozens of members through his telescope. The Beehive and Hyades have similar ages and motions through space.\n\nThe stars in an open cluster formed from much the same supply of gas at about the same time. Their different masses set different lifetimes. Comparing their colors and brightness reveals which stars have already left the hydrogen-burning stage and helps determine an age.",
+    "aliases": [
+      "M44",
+      "Praesepe",
+      "NGC 2632"
+    ],
+    "ra": 130.1,
+    "dec": 19.67,
+    "span": 23,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Double Cluster",
+    "category": "Star clusters",
+    "classification": "Pair of open clusters",
+    "location": "Perseus",
+    "distance": 7500,
+    "size": "140 ly across",
+    "xyz": [
+      31974.64257455885,
+      -5310.1921520172555,
+      -479.588380188316
+    ],
+    "zoom": 329.0,
+    "text": "Two neighboring swarms of young stars lie toward the Perseus Arm. They share similar distances and ages. Blue stars dominate the view, with a few striking red supergiants. The span here covers the pair.\n\nAncient observers described a misty patch in this direction. Telescopes later separated the two centers and revealed hundreds of individual points in each.\n\nTry the comparison with the Pleiades. Here two clusters occupy a small patch of the sky because they lie far down the Perseus Arm. Bright blue stars are easy to recognize even at that distance, but their faint neighbors require much deeper observations.",
+    "aliases": [
+      "NGC 869",
+      "NGC 884",
+      "h Persei",
+      "Chi Persei",
+      "Caldwell 14"
+    ],
+    "ra": 35.1,
+    "dec": 57.14,
+    "span": 140,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Westerlund 1",
+    "category": "Star clusters",
+    "classification": "Massive young cluster",
+    "location": "Ara",
+    "distance": 13000,
+    "size": "13 ly across",
+    "xyz": [
+      14519.553149820304,
+      4541.842673859283,
+      -91.54034194033201
+    ],
+    "zoom": 30.55,
+    "text": "An exceptional variety of evolved massive stars occupies a small region behind heavy dust. Yellow hypergiants, red supergiants and hot stars with powerful winds share the cluster. The adopted distance is uncertain.\n\nBengt Westerlund discovered the cluster in 1961. X-ray observations revealed a magnetar, a highly magnetized neutron star left after the death of a massive member.\n\nWhere have all the extremely massive stars gone in an ancient globular cluster? The short lives of the brightest stars make a place like Westerlund 1 a particularly valuable laboratory. Its population catches several rare stages before supernovae remove those stars from view.",
+    "aliases": [
+      "Wd 1",
+      "Ara Cluster"
+    ],
+    "ra": 251.767,
+    "dec": -45.85,
+    "span": 13,
+    "source": "Deep sky",
+    "mass": "50,000–90,000 Suns"
+  },
+  {
+    "name": "R136",
+    "category": "Star clusters",
+    "classification": "Young compact cluster",
+    "location": "Dorado · Large Magellanic Cloud",
+    "distance": 163000,
+    "size": "10 ly across",
+    "xyz": [
+      3887.36279912405,
+      136835.6196136674,
+      -85583.85823085567
+    ],
+    "zoom": 23.5,
+    "text": "The bright heart of the Tarantula Nebula once seemed to demand one impossibly massive star. High-resolution observations broke the central source into many stars. Several members still challenge models of how heavy a newborn star can become.\n\nIts designation comes from the Radcliffe catalog. Hubble ultraviolet spectra help separate the contributions of hot stars packed into the central region.\n\nThe size here describes a compact central region. Try moving outward toward the larger Tarantula Nebula. The contrast in scale helps explain how a few exceptionally powerful members concentrated in a tiny volume can affect gas hundreds of light-years away.",
+    "aliases": [
+      "RMC 136",
+      "Radcliffe 136"
+    ],
+    "ra": 84.67664,
+    "dec": -69.10084,
+    "span": 10,
+    "source": "Deep sky"
+  },
+  {
+    "name": "47 Tucanae",
+    "category": "Star clusters",
+    "classification": "Globular cluster",
+    "location": "Tucana",
+    "distance": 14500,
+    "size": "120 ly across",
+    "xyz": [
+      20677.09463797113,
+      8321.936585617143,
+      -10233.278187469616
+    ],
+    "zoom": 282.0,
+    "text": "This compact ball appears beside the Small Magellanic Cloud in our sky. Traveling between them reveals that the cluster lies much closer, inside the Milky Way’s halo.\n\nLacaille recorded it in the eighteenth century. Radio surveys have found many rapidly spinning neutron stars. Some were spun up when matter from a companion transferred angular momentum to them.\n\nThe pulses from these stars arrive with remarkable regularity. A systematic change in their spacing can reveal acceleration along our line of sight. Measuring many clocks in one cluster gives astronomers a way to probe its gravitational field, including matter too faint to see directly.",
+    "aliases": [
+      "NGC 104",
+      "Caldwell 106",
+      "47 Tuc"
+    ],
+    "ra": 6.024,
+    "dec": -72.081,
+    "span": 120,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Arches Cluster",
+    "category": "Star clusters",
+    "classification": "Massive young cluster",
+    "location": "Sagittarius",
+    "distance": 26700,
+    "size": "3 ly across",
+    "xyz": [
+      0.06034282042674022,
+      -56.22351325961686,
+      7.8192951956122485
+    ],
+    "zoom": 7.050000000000001,
+    "text": "Very young, massive stars crowd into a few light-years close to the Galactic Center. Their winds help illuminate the nearby arched filaments that gave this region its name.\n\nInfrared observations in the 1990s exposed the cluster through the dust. The strong tidal field near the center may tear clusters like this apart far faster than it would in quieter parts of the disk.\n\nGravity is stronger on the side of a cluster nearest the Galactic Center. The difference in pull across the cluster can stretch it and help remove outer members. This differential force is a tide, and its effect depends on the cluster’s orbit.",
+    "aliases": [
+      "Arches",
+      "G0.121+0.017"
+    ],
+    "ra": 266.4604,
+    "dec": -28.82444,
+    "span": 3,
+    "source": "Deep sky"
+  }
+]

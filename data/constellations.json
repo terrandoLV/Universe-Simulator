@@ -1,0 +1,3129 @@
+[
+  {
+    "name": "Orion",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "252–2,330 ly",
+    "size": "21° guide field",
+    "xyz": [
+      27091.946888409053,
+      177.92995148952556,
+      -131.21954515009168
+    ],
+    "zoom": 2969.668905844015,
+    "text": "In one Greek story a giant hunter meets his end through a scorpion. Orion and Scorpius now occupy opposite parts of the sky. The three nearly aligned Belt stars make a useful starting point. Look for the orange shoulder Betelgeuse across from the blue foot Rigel.\n\nAmong the brightest points shown are Rigel (860 ly), Betelgeuse (550 ly), Bellatrix (252 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Hunter",
+      "Ori"
+    ],
+    "members": {
+      "27989": {
+        "name": "Betelgeuse",
+        "hip": "27989",
+        "ra": 88.792935,
+        "dec": 7.407063,
+        "distance": 550.0,
+        "mag": 0.45
+      },
+      "26207": {
+        "name": "Meissa",
+        "hip": "26207",
+        "ra": 83.784495,
+        "dec": 9.934158,
+        "distance": 1098.17,
+        "mag": 3.39
+      },
+      "25336": {
+        "name": "Bellatrix",
+        "hip": "25336",
+        "ra": 81.282765,
+        "dec": 6.349702,
+        "distance": 252.44,
+        "mag": 1.64
+      },
+      "25930": {
+        "name": "Mintaka",
+        "hip": "25930",
+        "ra": 83.001675,
+        "dec": -0.299092,
+        "distance": 1200.0,
+        "mag": 2.25
+      },
+      "26311": {
+        "name": "Alnilam",
+        "hip": "26311",
+        "ra": 84.053385,
+        "dec": -1.20192,
+        "distance": 2000.0,
+        "mag": 1.69
+      },
+      "26727": {
+        "name": "Alnitak",
+        "hip": "26727",
+        "ra": 85.189695,
+        "dec": -1.942572,
+        "distance": 1260.0,
+        "mag": 1.74
+      },
+      "24436": {
+        "name": "Rigel",
+        "hip": "24436",
+        "ra": 78.63447,
+        "dec": -8.20164,
+        "distance": 860.0,
+        "mag": 0.18
+      },
+      "27366": {
+        "name": "Saiph",
+        "hip": "27366",
+        "ra": 86.939115,
+        "dec": -9.669605,
+        "distance": 647.13,
+        "mag": 2.07
+      },
+      "26241": {
+        "name": "Hatysa",
+        "hip": "26241",
+        "ra": 83.858265,
+        "dec": -5.909901,
+        "distance": 2329.69,
+        "mag": 2.75
+      }
+    },
+    "lines": [
+      [
+        "27989",
+        "26207",
+        "25336",
+        "25930",
+        "26311",
+        "26727",
+        "27989"
+      ],
+      [
+        "25336",
+        "25930",
+        "24436",
+        "27366",
+        "26727"
+      ],
+      [
+        "26311",
+        "26241"
+      ]
+    ],
+    "direction": [
+      0.8709930853534497,
+      0.39539989219894567,
+      -0.29159898922242594
+    ],
+    "center": [
+      27771.075738135492,
+      576.1212474964423,
+      -425.1241382333244
+    ],
+    "angle": 20.662029488662338,
+    "source": "Constellations"
+  },
+  {
+    "name": "Ursa Major",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "80–123 ly",
+    "size": "29° guide field",
+    "xyz": [
+      26845.40692357478,
+      -169.86931695719923,
+      390.5140736683026
+    ],
+    "zoom": 93.73762974429985,
+    "text": "Greek accounts connect the Great Bear to Callisto. The seven stars shown here form the Big Dipper, a familiar part of the larger constellation. Extend a line from Merak through Dubhe to find Polaris. Several Dipper stars really do share a common motion through space.\n\nAmong the brightest points shown are Alioth (83 ly), Dubhe (123 ly), Alkaid (104 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Great Bear",
+      "Big Dipper",
+      "Plough",
+      "UMa"
+    ],
+    "members": {
+      "54061": {
+        "name": "Dubhe",
+        "hip": "54061",
+        "ra": 165.932325,
+        "dec": 61.751033,
+        "distance": 122.89,
+        "mag": 1.81
+      },
+      "53910": {
+        "name": "Merak",
+        "hip": "53910",
+        "ra": 165.460155,
+        "dec": 56.382427,
+        "distance": 79.74,
+        "mag": 2.34
+      },
+      "58001": {
+        "name": "Phecda",
+        "hip": "58001",
+        "ra": 178.45752,
+        "dec": 53.69476,
+        "distance": 83.18,
+        "mag": 2.41
+      },
+      "59774": {
+        "name": "Megrez",
+        "hip": "59774",
+        "ra": 183.85629,
+        "dec": 57.032617,
+        "distance": 80.51,
+        "mag": 3.32
+      },
+      "62956": {
+        "name": "Alioth",
+        "hip": "62956",
+        "ra": 193.50708,
+        "dec": 55.959821,
+        "distance": 82.55,
+        "mag": 1.76
+      },
+      "65378": {
+        "name": "Mizar",
+        "hip": "65378",
+        "ra": 200.981205,
+        "dec": 54.925362,
+        "distance": 85.81,
+        "mag": 2.23
+      },
+      "67301": {
+        "name": "Alkaid",
+        "hip": "67301",
+        "ra": 206.88531,
+        "dec": 49.313265,
+        "distance": 103.94,
+        "mag": 1.85
+      }
+    },
+    "lines": [
+      [
+        "54061",
+        "53910",
+        "58001",
+        "59774",
+        "54061"
+      ],
+      [
+        "59774",
+        "62956",
+        "65378",
+        "67301"
+      ]
+    ],
+    "direction": [
+      0.32312649683284544,
+      -0.3774873710159983,
+      0.8678090525962281
+    ],
+    "center": [
+      26734.84158629338,
+      -35.12694375920835,
+      80.33878175847295
+    ],
+    "angle": 28.857508203142924,
+    "source": "Constellations"
+  },
+  {
+    "name": "Ursa Minor",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "97–487 ly",
+    "size": "21° guide field",
+    "xyz": [
+      26855.290058513416,
+      -338.6695498353652,
+      252.36468402137945
+    ],
+    "zoom": 607.3208711912517,
+    "text": "The Little Bear is sometimes identified with Arcas, the son of Callisto. Mariners valued its proximity to the north celestial pole. Polaris marks the tip of the handle. Kochab and Pherkad make a conspicuous pair on the far side of the small bowl.\n\nAmong the brightest points shown are Polaris (447 ly), Kochab (131 ly), Pherkad (487 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Little Bear",
+      "Little Dipper",
+      "UMi"
+    ],
+    "members": {
+      "11767": {
+        "name": "Polaris",
+        "hip": "11767",
+        "ra": 37.94625,
+        "dec": 89.264109,
+        "distance": 447.0,
+        "mag": 1.97
+      },
+      "85822": {
+        "name": "Yildun",
+        "hip": "85822",
+        "ra": 263.05377,
+        "dec": 86.58646,
+        "distance": 172.11,
+        "mag": 4.35
+      },
+      "82080": {
+        "name": "22Eps UMi",
+        "hip": "82080",
+        "ra": 251.492385,
+        "dec": 82.037262,
+        "distance": 303.97,
+        "mag": 4.21
+      },
+      "77055": {
+        "name": "16Zet UMi",
+        "hip": "77055",
+        "ra": 236.014485,
+        "dec": 77.794493,
+        "distance": 368.95,
+        "mag": 4.29
+      },
+      "79822": {
+        "name": "21Eta UMi",
+        "hip": "79822",
+        "ra": 244.376865,
+        "dec": 75.75533,
+        "distance": 96.98,
+        "mag": 4.95
+      },
+      "75097": {
+        "name": "Pherkad",
+        "hip": "75097",
+        "ra": 230.182245,
+        "dec": 71.834016,
+        "distance": 486.8,
+        "mag": 3.0
+      },
+      "72607": {
+        "name": "Kochab",
+        "hip": "72607",
+        "ra": 222.676575,
+        "dec": 74.155505,
+        "distance": 130.93,
+        "mag": 2.07
+      }
+    },
+    "lines": [
+      [
+        "11767",
+        "85822",
+        "82080",
+        "77055",
+        "79822",
+        "75097",
+        "72607",
+        "77055"
+      ]
+    ],
+    "direction": [
+      0.34508901891870386,
+      -0.7525989996341449,
+      0.5608104089363988
+    ],
+    "center": [
+      26822.854193484724,
+      -212.01412148191235,
+      187.20082027887014
+    ],
+    "angle": 21.36315042546126,
+    "source": "Constellations"
+  },
+  {
+    "name": "Cassiopeia",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "55–549 ly",
+    "size": "14° guide field",
+    "xyz": [
+      26950.848667661936,
+      -373.0837885313826,
+      -19.58143680383618
+    ],
+    "zoom": 705.6182382829123,
+    "text": "Greek storytellers placed a boastful queen on a throne that turns upside down as the sky revolves. The familiar W or M lies across the north celestial pole from the Big Dipper. Its middle point, Gamma Cassiopeiae, varies as hot gas gathers around a rapidly spinning star.\n\nAmong the brightest points shown are Cih (549 ly), Schedar (228 ly), Caph (55 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Queen",
+      "Cas"
+    ],
+    "members": {
+      "746": {
+        "name": "Caph",
+        "hip": "746",
+        "ra": 2.293305,
+        "dec": 59.14978,
+        "distance": 54.74,
+        "mag": 2.28
+      },
+      "3179": {
+        "name": "Schedar",
+        "hip": "3179",
+        "ra": 10.12674,
+        "dec": 56.537331,
+        "distance": 228.24,
+        "mag": 2.24
+      },
+      "4427": {
+        "name": "Cih",
+        "hip": "4427",
+        "ra": 14.177145,
+        "dec": 60.71674,
+        "distance": 549.08,
+        "mag": 2.15
+      },
+      "6686": {
+        "name": "Ruchbah",
+        "hip": "6686",
+        "ra": 21.45324,
+        "dec": 60.235283,
+        "distance": 99.41,
+        "mag": 2.66
+      },
+      "8886": {
+        "name": "Segin",
+        "hip": "8886",
+        "ra": 28.59876,
+        "dec": 63.670101,
+        "distance": 411.81,
+        "mag": 3.35
+      }
+    },
+    "lines": [
+      [
+        "746",
+        "3179",
+        "4427",
+        "6686",
+        "8886"
+      ]
+    ],
+    "direction": [
+      0.5574414836931891,
+      -0.8290750856252946,
+      -0.043514304008524844
+    ],
+    "center": [
+      26864.357924756154,
+      -252.8025416609813,
+      -6.610868445656744
+    ],
+    "angle": 14.461810255158868,
+    "source": "Constellations"
+  },
+  {
+    "name": "Cygnus",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "73–2,600 ly",
+    "size": "26° guide field",
+    "xyz": [
+      26584.00044828479,
+      -434.25830611429,
+      21.536656486505404
+    ],
+    "zoom": 3623.247879988146,
+    "text": "One Greek tale connects the swan with Zeus in disguise. Deneb marks the tail while Albireo marks the beak. Follow the long axis of the Northern Cross through the summer Milky Way. A small telescope splits Albireo into stars of contrasting colors.\n\nAmong the brightest points shown are Deneb (2,600 ly), Sadr (1,832 ly), Aljanah (73 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Swan",
+      "Northern Cross",
+      "Cyg"
+    ],
+    "members": {
+      "102098": {
+        "name": "Deneb",
+        "hip": "102098",
+        "ra": 310.35798,
+        "dec": 45.280338,
+        "distance": 2600.0,
+        "mag": 1.25
+      },
+      "100453": {
+        "name": "Sadr",
+        "hip": "100453",
+        "ra": 305.557095,
+        "dec": 40.256679,
+        "distance": 1832.34,
+        "mag": 2.23
+      },
+      "98110": {
+        "name": "21Eta Cyg",
+        "hip": "98110",
+        "ra": 299.07657,
+        "dec": 35.083424,
+        "distance": 134.94,
+        "mag": 3.89
+      },
+      "95947": {
+        "name": "Albireo",
+        "hip": "95947",
+        "ra": 292.680345,
+        "dec": 27.959681,
+        "distance": 434.3,
+        "mag": 3.05
+      },
+      "97165": {
+        "name": "Fawaris",
+        "hip": "97165",
+        "ra": 296.24361,
+        "dec": 45.13081,
+        "distance": 164.98,
+        "mag": 2.86
+      },
+      "102488": {
+        "name": "Aljanah",
+        "hip": "102488",
+        "ra": 311.55267,
+        "dec": 33.970256,
+        "distance": 72.71,
+        "mag": 2.48
+      }
+    },
+    "lines": [
+      [
+        "102098",
+        "100453",
+        "98110",
+        "95947"
+      ],
+      [
+        "97165",
+        "100453",
+        "102488"
+      ]
+    ],
+    "direction": [
+      -0.257776781589357,
+      -0.9650184580317556,
+      0.047859236636678675
+    ],
+    "center": [
+      26503.16088119459,
+      -1327.8440217582724,
+      41.693242235126576
+    ],
+    "angle": 26.072948622553344,
+    "source": "Constellations"
+  },
+  {
+    "name": "Scorpius",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "64–1,930 ly",
+    "size": "35° guide field",
+    "xyz": [
+      26260.807704670522,
+      83.24148242472312,
+      51.778212859855174
+    ],
+    "zoom": 2707.9693559915304,
+    "text": "The scorpion that threatened Orion in Greek tradition curls along a rich stretch of the Milky Way. Reddish Antares marks its heart. Follow the hook to Shaula and Lesath at the stinger. Observers far north see only part of the figure above the horizon.\n\nAmong the brightest points shown are Antares (550 ly), Shaula (571 ly), Sargas (300 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Scorpion",
+      "Scorpio",
+      "Sco"
+    ],
+    "members": {
+      "78820": {
+        "name": "Acrab",
+        "hip": "78820",
+        "ra": 241.3593,
+        "dec": -19.805453,
+        "distance": 404.16,
+        "mag": 2.56
+      },
+      "78401": {
+        "name": "Dschubba",
+        "hip": "78401",
+        "ra": 240.083355,
+        "dec": -22.62171,
+        "distance": 491.2,
+        "mag": 2.29
+      },
+      "78265": {
+        "name": "Fang",
+        "hip": "78265",
+        "ra": 239.712975,
+        "dec": -26.114105,
+        "distance": 585.56,
+        "mag": 2.89
+      },
+      "80112": {
+        "name": "Alniyat",
+        "hip": "80112",
+        "ra": 245.297145,
+        "dec": -25.592796,
+        "distance": 696.91,
+        "mag": 2.9
+      },
+      "80763": {
+        "name": "Antares",
+        "hip": "80763",
+        "ra": 247.35192,
+        "dec": -26.432002,
+        "distance": 550.0,
+        "mag": 1.06
+      },
+      "81266": {
+        "name": "Paikauhale",
+        "hip": "81266",
+        "ra": 248.970645,
+        "dec": -28.216016,
+        "distance": 474.06,
+        "mag": 2.82
+      },
+      "82396": {
+        "name": "Larawag",
+        "hip": "82396",
+        "ra": 252.5412,
+        "dec": -34.293232,
+        "distance": 63.71,
+        "mag": 2.29
+      },
+      "82514": {
+        "name": "Xamidimura",
+        "hip": "82514",
+        "ra": 252.967635,
+        "dec": -38.04738,
+        "distance": 501.01,
+        "mag": 3.0
+      },
+      "82729": {
+        "name": "Zet2Sco",
+        "hip": "82729",
+        "ra": 253.645965,
+        "dec": -42.361313,
+        "distance": 132.31,
+        "mag": 3.62
+      },
+      "84143": {
+        "name": "Eta Sco",
+        "hip": "84143",
+        "ra": 258.03828,
+        "dec": -43.239189,
+        "distance": 73.48,
+        "mag": 3.32
+      },
+      "86228": {
+        "name": "Sargas",
+        "hip": "86228",
+        "ra": 264.3297,
+        "dec": -42.997824,
+        "distance": 300.33,
+        "mag": 1.86
+      },
+      "87073": {
+        "name": "Iot1Sco",
+        "hip": "87073",
+        "ra": 266.89617,
+        "dec": -40.126997,
+        "distance": 1929.92,
+        "mag": 2.99
+      },
+      "86670": {
+        "name": "Kap Sco",
+        "hip": "86670",
+        "ra": 265.62198,
+        "dec": -39.029983,
+        "distance": 483.19,
+        "mag": 2.39
+      },
+      "85927": {
+        "name": "Shaula",
+        "hip": "85927",
+        "ra": 263.402175,
+        "dec": -37.103821,
+        "distance": 571.2,
+        "mag": 1.62
+      },
+      "85696": {
+        "name": "Lesath",
+        "hip": "85696",
+        "ra": 262.69098,
+        "dec": -37.295811,
+        "distance": 576.25,
+        "mag": 2.7
+      }
+    },
+    "lines": [
+      [
+        "78820",
+        "78401",
+        "78265"
+      ],
+      [
+        "78401",
+        "80112",
+        "80763",
+        "81266",
+        "82396",
+        "82514",
+        "82729",
+        "84143",
+        "86228",
+        "87073",
+        "86670",
+        "85927",
+        "85696"
+      ]
+    ],
+    "direction": [
+      -0.9759828785099476,
+      0.18498107205494027,
+      0.1150626952441226
+    ],
+    "center": [
+      25722.366333585385,
+      162.70435601960307,
+      -1.110068212816003
+    ],
+    "angle": 34.81217880533942,
+    "source": "Constellations"
+  },
+  {
+    "name": "Sagittarius",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "78–348 ly",
+    "size": "15° guide field",
+    "xyz": [
+      26259.270034879195,
+      -42.733278603553146,
+      -80.19329613131812
+    ],
+    "zoom": 385.80887926002265,
+    "text": "An archer often pictured with a horse’s body points toward Scorpius. Modern observers pick out a teapot instead. Follow its spout toward the brightest star clouds of the Milky Way. Dust hides the Galactic Center from ordinary optical telescopes even in a very dark sky.\n\nAmong the brightest points shown are Kaus Australis (143 ly), Nunki (228 ly), Ascella (88 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Archer",
+      "Teapot",
+      "Sgr"
+    ],
+    "members": {
+      "88635": {
+        "name": "Alnasl",
+        "hip": "88635",
+        "ra": 271.452045,
+        "dec": -30.424091,
+        "distance": 96.87,
+        "mag": 2.98
+      },
+      "89931": {
+        "name": "Kaus Media",
+        "hip": "89931",
+        "ra": 275.2485,
+        "dec": -29.828103,
+        "distance": 347.71,
+        "mag": 2.72
+      },
+      "90496": {
+        "name": "Kaus Borealis",
+        "hip": "90496",
+        "ra": 276.992685,
+        "dec": -25.4217,
+        "distance": 78.18,
+        "mag": 2.82
+      },
+      "92041": {
+        "name": "27Phi Sgr",
+        "hip": "92041",
+        "ra": 281.4141,
+        "dec": -26.990778,
+        "distance": 239.29,
+        "mag": 3.17
+      },
+      "92855": {
+        "name": "Nunki",
+        "hip": "92855",
+        "ra": 283.81635,
+        "dec": -26.296722,
+        "distance": 227.76,
+        "mag": 2.05
+      },
+      "93864": {
+        "name": "40Tau Sgr",
+        "hip": "93864",
+        "ra": 286.73505,
+        "dec": -27.670423,
+        "distance": 121.61,
+        "mag": 3.32
+      },
+      "93506": {
+        "name": "Ascella",
+        "hip": "93506",
+        "ra": 285.65298,
+        "dec": -29.880105,
+        "distance": 88.2,
+        "mag": 2.6
+      },
+      "90185": {
+        "name": "Kaus Australis",
+        "hip": "90185",
+        "ra": 276.04302,
+        "dec": -34.384616,
+        "distance": 143.3,
+        "mag": 1.79
+      }
+    },
+    "lines": [
+      [
+        "88635",
+        "89931",
+        "90496",
+        "92041",
+        "92855",
+        "93864",
+        "93506",
+        "92041"
+      ],
+      [
+        "89931",
+        "90185",
+        "93506"
+      ],
+      [
+        "92855",
+        "93864"
+      ]
+    ],
+    "direction": [
+      -0.9793999224906773,
+      -0.09496284134122922,
+      -0.1782073247362625
+    ],
+    "center": [
+      26489.244769701516,
+      -17.468337590823936,
+      -28.354516342401975
+    ],
+    "angle": 14.665492648230599,
+    "source": "Constellations"
+  },
+  {
+    "name": "Andromeda",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "97–618 ly",
+    "size": "29° guide field",
+    "xyz": [
+      26925.5778218622,
+      -334.458178491921,
+      -199.37997172176358
+    ],
+    "zoom": 747.3294664897666,
+    "text": "In a Greek rescue tale the chained princess is saved by Perseus. Her brightest corner star, Alpheratz, also forms part of the Great Square of Pegasus. Follow the chain toward Mirach, then look beyond the branch through Mu Andromedae toward the Andromeda Galaxy.\n\nAmong the brightest points shown are Alpheratz (97 ly), Mirach (197 ly), Almach (393 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Princess",
+      "And"
+    ],
+    "members": {
+      "677": {
+        "name": "Alpheratz",
+        "hip": "677",
+        "ra": 2.096865,
+        "dec": 29.090432,
+        "distance": 97.01,
+        "mag": 2.07
+      },
+      "3092": {
+        "name": "31Del And",
+        "hip": "3092",
+        "ra": 9.83193,
+        "dec": 30.861024,
+        "distance": 105.52,
+        "mag": 3.27
+      },
+      "5447": {
+        "name": "Mirach",
+        "hip": "5447",
+        "ra": 17.43291,
+        "dec": 35.620558,
+        "distance": 197.43,
+        "mag": 2.07
+      },
+      "9640": {
+        "name": "Almach",
+        "hip": "9640",
+        "ra": 30.97476,
+        "dec": 42.329725,
+        "distance": 392.96,
+        "mag": 2.1
+      },
+      "4436": {
+        "name": "37Mu  And",
+        "hip": "4436",
+        "ra": 14.188275,
+        "dec": 38.499345,
+        "distance": 129.74,
+        "mag": 3.86
+      },
+      "3881": {
+        "name": "35Nu  And",
+        "hip": "3881",
+        "ra": 12.45351,
+        "dec": 41.078911,
+        "distance": 617.72,
+        "mag": 4.53
+      }
+    },
+    "lines": [
+      [
+        "677",
+        "3092",
+        "5447",
+        "9640"
+      ],
+      [
+        "5447",
+        "4436",
+        "3881"
+      ]
+    ],
+    "direction": [
+      0.5012840485826701,
+      -0.7432403966487133,
+      -0.44306660382614127
+    ],
+    "center": [
+      26869.612284814502,
+      -279.4547197674158,
+      -140.96602218124994
+    ],
+    "angle": 28.50637683905516,
+    "source": "Constellations"
+  },
+  {
+    "name": "Leo",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "36–1,269 ly",
+    "size": "38° guide field",
+    "xyz": [
+      26888.96175521565,
+      153.15971191786775,
+      378.59682739169597
+    ],
+    "zoom": 1762.0812664480018,
+    "text": "The lion recalls the first labor of Heracles, who defeated the Nemean lion. Its head looks like a backward question mark called the Sickle. Regulus lies very close to the path of the Sun across the sky. Denebola marks the tail on the opposite side.\n\nAmong the brightest points shown are Regulus (79 ly), Algieba (130 ly), Denebola (36 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Lion",
+      "Sickle",
+      "Leo"
+    ],
+    "members": {
+      "49669": {
+        "name": "Regulus",
+        "hip": "49669",
+        "ra": 152.09298,
+        "dec": 11.967207,
+        "distance": 79.3,
+        "mag": 1.36
+      },
+      "49583": {
+        "name": "30Eta Leo",
+        "hip": "49583",
+        "ra": 151.833135,
+        "dec": 16.762664,
+        "distance": 1269.09,
+        "mag": 3.48
+      },
+      "50583": {
+        "name": "Algieba",
+        "hip": "50583",
+        "ra": 154.993095,
+        "dec": 19.841489,
+        "distance": 130.1,
+        "mag": 2.01
+      },
+      "50335": {
+        "name": "Adhafera",
+        "hip": "50335",
+        "ra": 154.172565,
+        "dec": 23.417311,
+        "distance": 274.08,
+        "mag": 3.43
+      },
+      "48455": {
+        "name": "Rasalas",
+        "hip": "48455",
+        "ra": 148.19097,
+        "dec": 26.006951,
+        "distance": 124.11,
+        "mag": 3.88
+      },
+      "47908": {
+        "name": "Ras Elased Australis",
+        "hip": "47908",
+        "ra": 146.46282,
+        "dec": 23.774255,
+        "distance": 246.71,
+        "mag": 2.97
+      },
+      "54872": {
+        "name": "Zosma",
+        "hip": "54872",
+        "ra": 168.52707,
+        "dec": 20.523717,
+        "distance": 58.43,
+        "mag": 2.56
+      },
+      "57632": {
+        "name": "Denebola",
+        "hip": "57632",
+        "ra": 177.264945,
+        "dec": 14.57206,
+        "distance": 35.88,
+        "mag": 2.14
+      },
+      "54879": {
+        "name": "Chertan",
+        "hip": "54879",
+        "ra": 168.560025,
+        "dec": 15.42957,
+        "distance": 165.06,
+        "mag": 3.33
+      }
+    },
+    "lines": [
+      [
+        "49669",
+        "49583",
+        "50583",
+        "50335",
+        "48455",
+        "47908"
+      ],
+      [
+        "50583",
+        "54872",
+        "57632",
+        "54879",
+        "54872"
+      ],
+      [
+        "54879",
+        "49669"
+      ]
+    ],
+    "direction": [
+      0.419915011590327,
+      0.34035491537303947,
+      0.8413262830926577
+    ],
+    "center": [
+      27011.613197175855,
+      261.1011643970621,
+      508.32951959884247
+    ],
+    "angle": 37.8619774323202,
+    "source": "Constellations"
+  },
+  {
+    "name": "Taurus",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "67–445 ly",
+    "size": "26° guide field",
+    "xyz": [
+      27130.776002567058,
+      -0.06143049914096324,
+      -130.12314105738562
+    ],
+    "zoom": 543.7801851984411,
+    "text": "The bull appears in ancient Near Eastern sky traditions. One Greek story tells of Zeus taking this form to carry Europa away. Look for the V of the face between the two long horns. Orange Aldebaran stands in front of the much more distant Hyades.\n\nAmong the brightest points shown are Aldebaran (67 ly), Elnath (134 ly), Tianguan (445 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Bull",
+      "Tau"
+    ],
+    "members": {
+      "26451": {
+        "name": "Tianguan",
+        "hip": "26451",
+        "ra": 84.411195,
+        "dec": 21.142549,
+        "distance": 444.96,
+        "mag": 2.97
+      },
+      "21421": {
+        "name": "Aldebaran",
+        "hip": "21421",
+        "ra": 68.980155,
+        "dec": 16.509301,
+        "distance": 66.64,
+        "mag": 0.87
+      },
+      "20894": {
+        "name": "Chamukuy",
+        "hip": "20894",
+        "ra": 67.165575,
+        "dec": 15.870883,
+        "distance": 150.37,
+        "mag": 3.4
+      },
+      "20205": {
+        "name": "Prima Hyadum",
+        "hip": "20205",
+        "ra": 64.948335,
+        "dec": 15.627642,
+        "distance": 161.54,
+        "mag": 3.65
+      },
+      "20455": {
+        "name": "Secunda Hyadum",
+        "hip": "20455",
+        "ra": 65.733705,
+        "dec": 17.542514,
+        "distance": 155.61,
+        "mag": 3.77
+      },
+      "20889": {
+        "name": "Ain",
+        "hip": "20889",
+        "ra": 67.154145,
+        "dec": 19.180431,
+        "distance": 146.65,
+        "mag": 3.53
+      },
+      "25428": {
+        "name": "Elnath",
+        "hip": "25428",
+        "ra": 81.57297,
+        "dec": 28.60745,
+        "distance": 133.89,
+        "mag": 1.65
+      }
+    },
+    "lines": [
+      [
+        "26451",
+        "21421",
+        "20894",
+        "20205",
+        "20455",
+        "20889",
+        "25428"
+      ]
+    ],
+    "direction": [
+      0.9572800057045721,
+      -0.00013651222031325165,
+      -0.28916253568307915
+    ],
+    "center": [
+      26951.57137610902,
+      19.046316606213814,
+      -36.98740858709736
+    ],
+    "angle": 26.417498007882244,
+    "source": "Constellations"
+  },
+  {
+    "name": "Gemini",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "34–1,376 ly",
+    "size": "25° guide field",
+    "xyz": [
+      27126.642088255245,
+      94.3158667709166,
+      107.61526752489455
+    ],
+    "zoom": 1916.758574473279,
+    "text": "Castor and Pollux represent brothers who shared immortality in Greek tradition. Two chains of stars suggest their bodies. Although the twins appear side by side, Castor is a complex multiple system and Pollux is an orange giant. Their light takes different times to reach us.\n\nAmong the brightest points shown are Pollux (34 ly), Castor (51 ly), Alhena (109 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Twins",
+      "Gem"
+    ],
+    "members": {
+      "36850": {
+        "name": "Castor",
+        "hip": "36850",
+        "ra": 113.64951,
+        "dec": 31.888276,
+        "distance": 50.87,
+        "mag": 1.58
+      },
+      "34693": {
+        "name": "46Tau Gem",
+        "hip": "34693",
+        "ra": 107.784885,
+        "dec": 30.245163,
+        "distance": 321.02,
+        "mag": 4.41
+      },
+      "32246": {
+        "name": "Mebsuta",
+        "hip": "32246",
+        "ra": 100.98303,
+        "dec": 25.131124,
+        "distance": 844.96,
+        "mag": 3.06
+      },
+      "30343": {
+        "name": "Tejat",
+        "hip": "30343",
+        "ra": 95.740095,
+        "dec": 22.513586,
+        "distance": 231.64,
+        "mag": 2.87
+      },
+      "29655": {
+        "name": "Propus",
+        "hip": "29655",
+        "ra": 93.719415,
+        "dec": 22.506799,
+        "distance": 384.62,
+        "mag": 3.31
+      },
+      "37826": {
+        "name": "Pollux",
+        "hip": "37826",
+        "ra": 116.329155,
+        "dec": 28.026199,
+        "distance": 33.78,
+        "mag": 1.16
+      },
+      "36962": {
+        "name": "69Ups Gem",
+        "hip": "36962",
+        "ra": 113.98062,
+        "dec": 26.895741,
+        "distance": 270.89,
+        "mag": 4.06
+      },
+      "35550": {
+        "name": "Wasat",
+        "hip": "35550",
+        "ra": 110.030745,
+        "dec": 21.98232,
+        "distance": 60.47,
+        "mag": 3.5
+      },
+      "34088": {
+        "name": "Mekbuda",
+        "hip": "34088",
+        "ra": 106.027215,
+        "dec": 20.570297,
+        "distance": 1376.19,
+        "mag": 4.01
+      },
+      "31681": {
+        "name": "Alhena",
+        "hip": "31681",
+        "ra": 99.42792,
+        "dec": 16.399252,
+        "distance": 109.3,
+        "mag": 1.93
+      },
+      "36046": {
+        "name": "60Iot Gem",
+        "hip": "36046",
+        "ra": 111.431685,
+        "dec": 27.79808,
+        "distance": 120.35,
+        "mag": 3.78
+      },
+      "33018": {
+        "name": "34The Gem",
+        "hip": "33018",
+        "ra": 103.19724,
+        "dec": 33.961254,
+        "distance": 189.08,
+        "mag": 3.6
+      },
+      "37740": {
+        "name": "77Kap Gem",
+        "hip": "37740",
+        "ra": 116.111895,
+        "dec": 24.397993,
+        "distance": 141.38,
+        "mag": 3.57
+      },
+      "35350": {
+        "name": "54Lam Gem",
+        "hip": "35350",
+        "ra": 109.52325,
+        "dec": 16.540383,
+        "distance": 100.88,
+        "mag": 3.58
+      },
+      "32362": {
+        "name": "Alzirr",
+        "hip": "32362",
+        "ra": 101.32236,
+        "dec": 12.895591,
+        "distance": 58.7,
+        "mag": 3.35
+      }
+    },
+    "lines": [
+      [
+        "36850",
+        "34693",
+        "32246",
+        "30343",
+        "29655"
+      ],
+      [
+        "37826",
+        "36962",
+        "35550",
+        "34088",
+        "31681"
+      ],
+      [
+        "36850",
+        "36046",
+        "33018"
+      ],
+      [
+        "37826",
+        "37740"
+      ],
+      [
+        "35550",
+        "34693"
+      ],
+      [
+        "34088",
+        "35350",
+        "32362"
+      ]
+    ],
+    "direction": [
+      0.9480935294560995,
+      0.20959081504648133,
+      0.2391450389442101
+    ],
+    "center": [
+      27363.18019989266,
+      185.7645546008755,
+      144.22832831823646
+    ],
+    "angle": 24.79358329016852,
+    "source": "Constellations"
+  },
+  {
+    "name": "Draco",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "26–490 ly",
+    "size": "55° guide field",
+    "xyz": [
+      26739.57076612242,
+      -348.64840303567803,
+      281.7418064987097
+    ],
+    "zoom": 678.6949578339605,
+    "text": "A long winding dragon guards golden apples in one Greek legend. Its body threads between the two bears. Thuban was close to the north celestial pole when the great pyramids were built. Earth’s slowly turning axis has since brought the pole close to Polaris.\n\nAmong the brightest points shown are Eltanin (154 ly), Athebyne (92 ly), Rastaban (380 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Dragon",
+      "Dra"
+    ],
+    "members": {
+      "56211": {
+        "name": "Giausar",
+        "hip": "56211",
+        "ra": 172.851105,
+        "dec": 69.331076,
+        "distance": 333.15,
+        "mag": 3.82
+      },
+      "61281": {
+        "name": "5Kap Dra",
+        "hip": "61281",
+        "ra": 188.37087,
+        "dec": 69.788238,
+        "distance": 490.46,
+        "mag": 3.85
+      },
+      "68756": {
+        "name": "Thuban",
+        "hip": "68756",
+        "ra": 211.097475,
+        "dec": 64.37585,
+        "distance": 303.12,
+        "mag": 3.67
+      },
+      "75458": {
+        "name": "Edasich",
+        "hip": "75458",
+        "ra": 231.23241,
+        "dec": 58.966065,
+        "distance": 101.2,
+        "mag": 3.29
+      },
+      "78527": {
+        "name": "13The Dra",
+        "hip": "78527",
+        "ra": 240.47298,
+        "dec": 58.565251,
+        "distance": 68.61,
+        "mag": 4.01
+      },
+      "80331": {
+        "name": "Athebyne",
+        "hip": "80331",
+        "ra": 245.9979,
+        "dec": 61.514213,
+        "distance": 92.08,
+        "mag": 2.73
+      },
+      "83895": {
+        "name": "Aldhibah",
+        "hip": "83895",
+        "ra": 257.19672,
+        "dec": 65.714683,
+        "distance": 328.46,
+        "mag": 3.17
+      },
+      "89937": {
+        "name": "44Chi Dra",
+        "hip": "89937",
+        "ra": 275.26104,
+        "dec": 72.732843,
+        "distance": 26.28,
+        "mag": 3.55
+      },
+      "94376": {
+        "name": "Altais",
+        "hip": "94376",
+        "ra": 288.138375,
+        "dec": 67.661541,
+        "distance": 97.42,
+        "mag": 3.07
+      },
+      "87585": {
+        "name": "Grumium",
+        "hip": "87585",
+        "ra": 268.38201,
+        "dec": 56.872643,
+        "distance": 112.55,
+        "mag": 3.73
+      },
+      "87833": {
+        "name": "Eltanin",
+        "hip": "87833",
+        "ra": 269.151555,
+        "dec": 51.488895,
+        "distance": 154.28,
+        "mag": 2.24
+      },
+      "85670": {
+        "name": "Rastaban",
+        "hip": "85670",
+        "ra": 262.608195,
+        "dec": 52.301387,
+        "distance": 380.14,
+        "mag": 2.79
+      },
+      "85829": {
+        "name": "25Nu 2Dra",
+        "hip": "85829",
+        "ra": 263.066505,
+        "dec": 55.172958,
+        "distance": 99.44,
+        "mag": 4.86
+      }
+    },
+    "lines": [
+      [
+        "56211",
+        "61281",
+        "68756",
+        "75458",
+        "78527",
+        "80331",
+        "83895",
+        "89937",
+        "94376",
+        "87585",
+        "87833",
+        "85670",
+        "85829",
+        "87585"
+      ]
+    ],
+    "direction": [
+      0.08793503582759474,
+      -0.7747742289681734,
+      0.626092903330466
+    ],
+    "center": [
+      26767.240014728523,
+      -167.50050280593504,
+      186.28851901986872
+    ],
+    "angle": 55.32645685528285,
+    "source": "Constellations"
+  },
+  {
+    "name": "Pegasus",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "92–690 ly",
+    "size": "40° guide field",
+    "xyz": [
+      26692.069220866073,
+      -373.3582101690653,
+      -251.07917006729357
+    ],
+    "zoom": 929.0461387563477,
+    "text": "The winged horse sprang from Medusa in Greek mythology. Three corners of the Great Square belong to Pegasus. The fourth, Alpheratz, belongs to Andromeda under modern boundaries. Follow the chain toward Enif, the nose of the upside-down horse, to leave the square.\n\nAmong the brightest points shown are Alpheratz (97 ly), Enif (690 ly), Scheat (196 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Winged Horse",
+      "Great Square",
+      "Peg"
+    ],
+    "members": {
+      "113963": {
+        "name": "Markab",
+        "hip": "113963",
+        "ra": 346.19022,
+        "dec": 15.205264,
+        "distance": 133.34,
+        "mag": 2.49
+      },
+      "113881": {
+        "name": "Scheat",
+        "hip": "113881",
+        "ra": 345.943515,
+        "dec": 28.082789,
+        "distance": 196.01,
+        "mag": 2.44
+      },
+      "677": {
+        "name": "Alpheratz",
+        "hip": "677",
+        "ra": 2.096865,
+        "dec": 29.090432,
+        "distance": 97.01,
+        "mag": 2.07
+      },
+      "1067": {
+        "name": "Algenib",
+        "hip": "1067",
+        "ra": 3.30897,
+        "dec": 15.183596,
+        "distance": 391.54,
+        "mag": 2.83
+      },
+      "112158": {
+        "name": "Matar",
+        "hip": "112158",
+        "ra": 340.75056,
+        "dec": 30.221245,
+        "distance": 214.29,
+        "mag": 2.93
+      },
+      "109410": {
+        "name": "29Pi 2Peg",
+        "hip": "109410",
+        "ra": 332.496855,
+        "dec": 33.178224,
+        "distance": 263.03,
+        "mag": 4.28
+      },
+      "112748": {
+        "name": "Sadalbari",
+        "hip": "112748",
+        "ra": 342.500775,
+        "dec": 24.601579,
+        "distance": 106.1,
+        "mag": 3.51
+      },
+      "112440": {
+        "name": "47Lam Peg",
+        "hip": "112440",
+        "ra": 341.632815,
+        "dec": 23.565654,
+        "distance": 365.24,
+        "mag": 3.97
+      },
+      "112029": {
+        "name": "Homam",
+        "hip": "112029",
+        "ra": 340.365495,
+        "dec": 10.831364,
+        "distance": 204.36,
+        "mag": 3.41
+      },
+      "109427": {
+        "name": "Biham",
+        "hip": "109427",
+        "ra": 332.54994,
+        "dec": 6.197865,
+        "distance": 92.29,
+        "mag": 3.52
+      },
+      "107315": {
+        "name": "Enif",
+        "hip": "107315",
+        "ra": 326.046495,
+        "dec": 9.875011,
+        "distance": 689.55,
+        "mag": 2.38
+      }
+    },
+    "lines": [
+      [
+        "113963",
+        "113881",
+        "677",
+        "1067",
+        "113963"
+      ],
+      [
+        "113881",
+        "112158",
+        "109410"
+      ],
+      [
+        "113881",
+        "112748",
+        "112440"
+      ],
+      [
+        "113963",
+        "112029",
+        "109427",
+        "107315"
+      ]
+    ],
+    "direction": [
+      -0.017623953630952267,
+      -0.8296849114868117,
+      -0.5579537112606524
+    ],
+    "center": [
+      26623.053763959182,
+      -301.016451946751,
+      -206.2329499815026
+    ],
+    "angle": 40.335960627193266,
+    "source": "Constellations"
+  },
+  {
+    "name": "Lyra",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "25–962 ly",
+    "size": "9° guide field",
+    "xyz": [
+      26524.797058438653,
+      -394.7928855232436,
+      126.26364008883472
+    ],
+    "zoom": 1335.5277927133268,
+    "text": "The lyre of the musician Orpheus became a small constellation in Greek tradition. Bright Vega and a compact parallelogram make the figure easy to recognize. Between the two stars at its far end lies the Ring Nebula, a shell of gas released by an aging star.\n\nAmong the brightest points shown are Vega (25 ly), Sulafat (620 ly), Sheliak (962 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Lyre",
+      "Lyr"
+    ],
+    "members": {
+      "91262": {
+        "name": "Vega",
+        "hip": "91262",
+        "ra": 279.2346,
+        "dec": 38.783692,
+        "distance": 25.04,
+        "mag": 0.03
+      },
+      "91926": {
+        "name": "5Eps2Lyr",
+        "hip": "91926",
+        "ra": 281.094915,
+        "dec": 39.612721,
+        "distance": 155.53,
+        "mag": 4.59
+      },
+      "91971": {
+        "name": "6Zet1Lyr",
+        "hip": "91971",
+        "ra": 281.193135,
+        "dec": 37.605115,
+        "distance": 156.13,
+        "mag": 4.34
+      },
+      "92791": {
+        "name": "12Del2Lyr",
+        "hip": "92791",
+        "ra": 283.62618,
+        "dec": 36.898613,
+        "distance": 736.24,
+        "mag": 4.22
+      },
+      "93194": {
+        "name": "Sulafat",
+        "hip": "93194",
+        "ra": 284.735925,
+        "dec": 32.689557,
+        "distance": 620.07,
+        "mag": 3.25
+      },
+      "92420": {
+        "name": "Sheliak",
+        "hip": "92420",
+        "ra": 282.519975,
+        "dec": 33.362667,
+        "distance": 962.11,
+        "mag": 3.52
+      }
+    },
+    "lines": [
+      [
+        "91262",
+        "91926",
+        "91971",
+        "91262"
+      ],
+      [
+        "91971",
+        "92791",
+        "93194",
+        "92420",
+        "91971"
+      ]
+    ],
+    "direction": [
+      -0.3893398701363235,
+      -0.8773175233849858,
+      0.28058586686407716
+    ],
+    "center": [
+      26485.659655741263,
+      -426.0406484911376,
+      126.87434139095554
+    ],
+    "angle": 8.7685482062346,
+    "source": "Constellations"
+  },
+  {
+    "name": "Canis Major",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "9–2,764 ly",
+    "size": "22° guide field",
+    "xyz": [
+      26968.49946102794,
+      353.66624619877905,
+      -72.99469657016876
+    ],
+    "zoom": 4005.782204830054,
+    "text": "One of Orion’s hunting dogs follows him across the sky. The brilliant Dog Star, Sirius, was associated with the seasonal flooding of the Nile in ancient Egypt. Several other stars in the figure are enormously luminous, although their greater distances make them look much dimmer.\n\nAmong the brightest points shown are Sirius (9 ly), Adhara (405 ly), Wezen (1,607 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Great Dog",
+      "CMa"
+    ],
+    "members": {
+      "32349": {
+        "name": "Sirius",
+        "hip": "32349",
+        "ra": 101.287215,
+        "dec": -16.716116,
+        "distance": 8.6,
+        "mag": -1.44
+      },
+      "30324": {
+        "name": "Mirzam",
+        "hip": "30324",
+        "ra": 95.674935,
+        "dec": -17.955918,
+        "distance": 492.68,
+        "mag": 1.98
+      },
+      "33347": {
+        "name": "20Iot CMa",
+        "hip": "33347",
+        "ra": 104.03427,
+        "dec": -17.054242,
+        "distance": 2508.89,
+        "mag": 4.36
+      },
+      "34045": {
+        "name": "Muliphein",
+        "hip": "34045",
+        "ra": 105.939555,
+        "dec": -15.633286,
+        "distance": 441.95,
+        "mag": 4.11
+      },
+      "33160": {
+        "name": "14The CMa",
+        "hip": "33160",
+        "ra": 103.547505,
+        "dec": -12.038628,
+        "distance": 260.72,
+        "mag": 4.08
+      },
+      "33977": {
+        "name": "24Omi2CMa",
+        "hip": "33977",
+        "ra": 105.756135,
+        "dec": -23.833291,
+        "distance": 2764.03,
+        "mag": 3.02
+      },
+      "34444": {
+        "name": "Wezen",
+        "hip": "34444",
+        "ra": 107.097855,
+        "dec": -26.3932,
+        "distance": 1606.68,
+        "mag": 1.83
+      },
+      "33579": {
+        "name": "Adhara",
+        "hip": "33579",
+        "ra": 104.656455,
+        "dec": -28.972084,
+        "distance": 405.16,
+        "mag": 1.5
+      },
+      "30122": {
+        "name": "Furud",
+        "hip": "30122",
+        "ra": 95.078295,
+        "dec": -30.063367,
+        "distance": 362.4,
+        "mag": 3.02
+      },
+      "35904": {
+        "name": "Aludra",
+        "hip": "35904",
+        "ra": 111.02376,
+        "dec": -29.303104,
+        "distance": 1988.76,
+        "mag": 2.45
+      }
+    },
+    "lines": [
+      [
+        "32349",
+        "30324"
+      ],
+      [
+        "32349",
+        "33347",
+        "34045",
+        "33160",
+        "32349"
+      ],
+      [
+        "32349",
+        "33977",
+        "34444",
+        "33579",
+        "30122"
+      ],
+      [
+        "34444",
+        "35904"
+      ]
+    ],
+    "direction": [
+      0.5966654689509749,
+      0.7859249915528423,
+      -0.16221043682259723
+    ],
+    "center": [
+      27525.154804931117,
+      1131.0875715205423,
+      -198.44819112291117
+    ],
+    "angle": 22.170244813359965,
+    "source": "Constellations"
+  },
+  {
+    "name": "Aquarius",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "92–782 ly",
+    "size": "50° guide field",
+    "xyz": [
+      26546.588943661558,
+      -248.33701514381775,
+      -342.48178740274994
+    ],
+    "zoom": 1010.5630642139777,
+    "text": "Water flows from the jar of a celestial figure in old Near Eastern traditions. Greek stories often identify the bearer as Ganymede, cupbearer of the gods. Start with the small group around Zeta Aquarii. The longer chain winding south suggests water pouring from the jar.\n\nAmong the brightest points shown are Sadalsuud (537 ly), Sadalmelik (524 ly), Skat (161 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Water Bearer",
+      "Aqr"
+    ],
+    "members": {
+      "102618": {
+        "name": "Albali",
+        "hip": "102618",
+        "ra": 311.91897,
+        "dec": -9.495776,
+        "distance": 207.74,
+        "mag": 3.78
+      },
+      "106278": {
+        "name": "Sadalsuud",
+        "hip": "106278",
+        "ra": 322.88973,
+        "dec": -5.571172,
+        "distance": 537.32,
+        "mag": 2.9
+      },
+      "109074": {
+        "name": "Sadalmelik",
+        "hip": "109074",
+        "ra": 331.445985,
+        "dec": -0.319851,
+        "distance": 523.52,
+        "mag": 2.95
+      },
+      "110395": {
+        "name": "Sadachbia",
+        "hip": "110395",
+        "ra": 335.41407,
+        "dec": -1.387331,
+        "distance": 163.73,
+        "mag": 3.86
+      },
+      "110960": {
+        "name": "55Zet1Aqr",
+        "hip": "110960",
+        "ra": 337.207965,
+        "dec": -0.019972,
+        "distance": 91.87,
+        "mag": 3.65
+      },
+      "111497": {
+        "name": "62Eta Aqr",
+        "hip": "111497",
+        "ra": 338.83908,
+        "dec": -0.117498,
+        "distance": 167.86,
+        "mag": 4.04
+      },
+      "110672": {
+        "name": "52Pi  Aqr",
+        "hip": "110672",
+        "ra": 336.31926,
+        "dec": 1.377401,
+        "distance": 782.15,
+        "mag": 4.8
+      },
+      "112961": {
+        "name": "73Lam Aqr",
+        "hip": "112961",
+        "ra": 343.15365,
+        "dec": -7.579599,
+        "distance": 385.07,
+        "mag": 3.73
+      },
+      "112716": {
+        "name": "71Tau2Aqr",
+        "hip": "112716",
+        "ra": 342.39792,
+        "dec": -13.592632,
+        "distance": 317.58,
+        "mag": 4.05
+      },
+      "113136": {
+        "name": "Skat",
+        "hip": "113136",
+        "ra": 343.662555,
+        "dec": -15.82082,
+        "distance": 160.59,
+        "mag": 3.27
+      },
+      "114724": {
+        "name": "90Phi Aqr",
+        "hip": "114724",
+        "ra": 348.580665,
+        "dec": -6.049003,
+        "distance": 202.08,
+        "mag": 4.22
+      },
+      "114855": {
+        "name": "91Psi1Aqr",
+        "hip": "114855",
+        "ra": 348.972885,
+        "dec": -9.087737,
+        "distance": 149.82,
+        "mag": 4.24
+      }
+    },
+    "lines": [
+      [
+        "102618",
+        "106278",
+        "109074",
+        "110395",
+        "110960",
+        "111497",
+        "110672",
+        "110395"
+      ],
+      [
+        "111497",
+        "112961",
+        "112716",
+        "113136"
+      ],
+      [
+        "112961",
+        "114724",
+        "114855"
+      ]
+    ],
+    "direction": [
+      -0.3409134585298722,
+      -0.5518600336529284,
+      -0.7610706386727777
+    ],
+    "center": [
+      26544.943640831134,
+      -282.6121503601179,
+      -308.4980878139783
+    ],
+    "angle": 49.816663686320055,
+    "source": "Constellations"
+  },
+  {
+    "name": "Pisces",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "45–446 ly",
+    "size": "49° guide field",
+    "xyz": [
+      26850.831089247327,
+      -230.26562421655962,
+      -355.988377367328
+    ],
+    "zoom": 592.416660546495,
+    "text": "Two fish tied by a cord recall a Greek story of Aphrodite and Eros escaping a monster. Alrescha marks the knot. A small loop called the Circlet helps locate one fish. The March equinox currently lies inside the official boundaries of Pisces.\n\nAmong the brightest points shown are Alpherg (350 ly), 6Gam Psc (138 ly), Alrescha (151 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Fishes",
+      "Psc"
+    ],
+    "members": {
+      "9487": {
+        "name": "Alrescha",
+        "hip": "9487",
+        "ra": 30.511755,
+        "dec": 2.763759,
+        "distance": 150.58,
+        "mag": 3.82
+      },
+      "8833": {
+        "name": "111Xi  Psc",
+        "hip": "8833",
+        "ra": 28.388955,
+        "dec": 3.187536,
+        "distance": 179.11,
+        "mag": 4.61
+      },
+      "7884": {
+        "name": "106Nu  Psc",
+        "hip": "7884",
+        "ra": 25.35789,
+        "dec": 5.487613,
+        "distance": 363.2,
+        "mag": 4.45
+      },
+      "7007": {
+        "name": "98Mu  Psc",
+        "hip": "7007",
+        "ra": 22.546305,
+        "dec": 6.14382,
+        "distance": 303.97,
+        "mag": 4.84
+      },
+      "4906": {
+        "name": "71Eps Psc",
+        "hip": "4906",
+        "ra": 15.73587,
+        "dec": 7.890135,
+        "distance": 181.8,
+        "mag": 4.27
+      },
+      "3786": {
+        "name": "63Del Psc",
+        "hip": "3786",
+        "ra": 12.170595,
+        "dec": 7.585079,
+        "distance": 311.22,
+        "mag": 4.44
+      },
+      "118268": {
+        "name": "28Ome Psc",
+        "hip": "118268",
+        "ra": 359.827875,
+        "dec": 6.863321,
+        "distance": 104.34,
+        "mag": 4.03
+      },
+      "116771": {
+        "name": "17Iot Psc",
+        "hip": "116771",
+        "ra": 354.98766,
+        "dec": 5.626292,
+        "distance": 44.73,
+        "mag": 4.13
+      },
+      "115830": {
+        "name": "10The Psc",
+        "hip": "115830",
+        "ra": 351.99207,
+        "dec": 6.378992,
+        "distance": 148.52,
+        "mag": 4.27
+      },
+      "114971": {
+        "name": "6Gam Psc",
+        "hip": "114971",
+        "ra": 349.29141,
+        "dec": 3.282289,
+        "distance": 137.97,
+        "mag": 3.7
+      },
+      "115738": {
+        "name": "8Kap Psc",
+        "hip": "115738",
+        "ra": 351.73314,
+        "dec": 1.255608,
+        "distance": 153.49,
+        "mag": 4.95
+      },
+      "116928": {
+        "name": "18Lam Psc",
+        "hip": "116928",
+        "ra": 355.511685,
+        "dec": 1.780041,
+        "distance": 106.62,
+        "mag": 4.49
+      },
+      "8198": {
+        "name": "Torcular",
+        "hip": "8198",
+        "ra": 26.34846,
+        "dec": 9.157736,
+        "distance": 279.48,
+        "mag": 4.26
+      },
+      "7097": {
+        "name": "Alpherg",
+        "hip": "7097",
+        "ra": 22.870875,
+        "dec": 15.345823,
+        "distance": 349.58,
+        "mag": 3.62
+      },
+      "6706": {
+        "name": "93Rho Psc",
+        "hip": "6706",
+        "ra": 21.563595,
+        "dec": 19.172346,
+        "distance": 82.24,
+        "mag": 5.35
+      },
+      "7535": {
+        "name": "102Pi  Psc",
+        "hip": "7535",
+        "ra": 24.27465,
+        "dec": 12.141535,
+        "distance": 114.44,
+        "mag": 5.54
+      },
+      "5742": {
+        "name": "85Phi Psc",
+        "hip": "5742",
+        "ra": 18.43728,
+        "dec": 24.583713,
+        "distance": 446.18,
+        "mag": 4.67
+      },
+      "6193": {
+        "name": "90Ups Psc",
+        "hip": "6193",
+        "ra": 19.866645,
+        "dec": 27.264059,
+        "distance": 307.98,
+        "mag": 4.74
+      },
+      "5586": {
+        "name": "83Tau Psc",
+        "hip": "5586",
+        "ra": 17.91513,
+        "dec": 30.089638,
+        "distance": 168.82,
+        "mag": 4.51
+      }
+    },
+    "lines": [
+      [
+        "9487",
+        "8833",
+        "7884",
+        "7007",
+        "4906",
+        "3786",
+        "118268",
+        "116771",
+        "115830",
+        "114971",
+        "115738",
+        "116928",
+        "116771"
+      ],
+      [
+        "9487",
+        "8198",
+        "7097",
+        "6706",
+        "7535",
+        "5742",
+        "6193",
+        "5586"
+      ]
+    ],
+    "direction": [
+      0.3351801983273923,
+      -0.5117013871479102,
+      -0.7910852830385067
+    ],
+    "center": [
+      26805.95288551358,
+      -149.33941224284868,
+      -167.00272160776828
+    ],
+    "angle": 49.32776429881223,
+    "source": "Constellations"
+  },
+  {
+    "name": "Aries",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "59–166 ly",
+    "size": "20° guide field",
+    "xyz": [
+      26999.273841699825,
+      -203.10064483155546,
+      -267.74109834546044
+    ],
+    "zoom": 180.49904495023335,
+    "text": "The ram with a golden fleece carried Phrixus to safety in Greek mythology. The short bent chain begins with a close visual double, Mesarthim. Hamal is the most conspicuous point. The traditional first point of Aries has moved into Pisces as Earth’s axis slowly shifts.\n\nAmong the brightest points shown are Hamal (66 ly), Sheratan (59 ly), Bharani (166 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Ram",
+      "Ari"
+    ],
+    "members": {
+      "8832": {
+        "name": "Mesarthim",
+        "hip": "8832",
+        "ra": 28.38255,
+        "dec": 19.293852,
+        "distance": 164.06,
+        "mag": 3.88
+      },
+      "8903": {
+        "name": "Sheratan",
+        "hip": "8903",
+        "ra": 28.66002,
+        "dec": 20.808035,
+        "distance": 58.66,
+        "mag": 2.64
+      },
+      "9884": {
+        "name": "Hamal",
+        "hip": "9884",
+        "ra": 31.793325,
+        "dec": 23.462423,
+        "distance": 65.81,
+        "mag": 2.01
+      },
+      "13209": {
+        "name": "Bharani",
+        "hip": "13209",
+        "ra": 42.495945,
+        "dec": 27.260507,
+        "distance": 165.65,
+        "mag": 3.61
+      }
+    },
+    "lines": [
+      [
+        "8832",
+        "8903",
+        "9884",
+        "13209"
+      ]
+    ],
+    "direction": [
+      0.66505298155517,
+      -0.4513347662923455,
+      -0.5949802185454677
+    ],
+    "center": [
+      26782.62299374878,
+      -51.35245971513019,
+      -72.76094549174714
+    ],
+    "angle": 19.856136254962944,
+    "source": "Constellations"
+  },
+  {
+    "name": "Virgo",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "36–316 ly",
+    "size": "35° guide field",
+    "xyz": [
+      26573.427267432926,
+      163.9504184741921,
+      399.4991910538008
+    ],
+    "zoom": 403.5986899523041,
+    "text": "The maiden holding an ear of grain has been associated with harvest and justice in different traditions. Spica marks the grain. Virgo occupies a large part of the zodiac. In a telescope, rich fields of distant galaxies appear through gaps between the foreground stars.\n\nAmong the brightest points shown are Spica (250 ly), Porrima (38 ly), Vindemiatrix (110 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Maiden",
+      "Vir"
+    ],
+    "members": {
+      "65474": {
+        "name": "Spica",
+        "hip": "65474",
+        "ra": 201.298245,
+        "dec": -11.161322,
+        "distance": 250.0,
+        "mag": 0.98
+      },
+      "64238": {
+        "name": "51The Vir",
+        "hip": "64238",
+        "ra": 197.487465,
+        "dec": -5.53901,
+        "distance": 315.74,
+        "mag": 4.38
+      },
+      "61941": {
+        "name": "Porrima",
+        "hip": "61941",
+        "ra": 190.415175,
+        "dec": -1.449375,
+        "distance": 38.11,
+        "mag": 2.74
+      },
+      "60129": {
+        "name": "Zaniah",
+        "hip": "60129",
+        "ra": 184.97649,
+        "dec": -0.666803,
+        "distance": 265.38,
+        "mag": 3.89
+      },
+      "57757": {
+        "name": "Zavijava",
+        "hip": "57757",
+        "ra": 177.67383,
+        "dec": 1.764718,
+        "distance": 35.65,
+        "mag": 3.59
+      },
+      "63090": {
+        "name": "Minelauva",
+        "hip": "63090",
+        "ra": 193.900875,
+        "dec": 3.39747,
+        "distance": 198.39,
+        "mag": 3.39
+      },
+      "63608": {
+        "name": "Vindemiatrix",
+        "hip": "63608",
+        "ra": 195.54417,
+        "dec": 10.95915,
+        "distance": 109.6,
+        "mag": 2.85
+      },
+      "66249": {
+        "name": "Heze",
+        "hip": "66249",
+        "ra": 203.6733,
+        "dec": -0.59582,
+        "distance": 74.08,
+        "mag": 3.38
+      },
+      "68520": {
+        "name": "93Tau Vir",
+        "hip": "68520",
+        "ra": 210.411645,
+        "dec": 1.544532,
+        "distance": 224.94,
+        "mag": 4.23
+      }
+    },
+    "lines": [
+      [
+        "65474",
+        "64238",
+        "61941",
+        "60129",
+        "57757"
+      ],
+      [
+        "61941",
+        "63090",
+        "63608"
+      ],
+      [
+        "63090",
+        "66249",
+        "68520"
+      ],
+      [
+        "65474",
+        "66249"
+      ]
+    ],
+    "direction": [
+      -0.2812727390379424,
+      0.36433426327598245,
+      0.8877759801195574
+    ],
+    "center": [
+      26643.0366573085,
+      72.5165048500778,
+      147.99520293587273
+    ],
+    "angle": 34.943817190203745,
+    "source": "Constellations"
+  },
+  {
+    "name": "Libra",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "76–380 ly",
+    "size": "18° guide field",
+    "xyz": [
+      26334.003871621066,
+      89.85410443071311,
+      245.9127364098587
+    ],
+    "zoom": 434.27343918090116,
+    "text": "The Romans pictured scales here. Earlier observers also saw the claws of the neighboring scorpion. The names Zubenelgenubi and Zubeneschamali preserve Arabic references to the southern and northern claws. A broad quadrilateral links the principal stars in this relatively faint zodiac constellation.\n\nAmong the brightest points shown are Zubeneschamali (185 ly), Zubenelgenubi (76 ly), Brachium (288 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Scales",
+      "Lib"
+    ],
+    "members": {
+      "72622": {
+        "name": "Zubenelgenubi",
+        "hip": "72622",
+        "ra": 222.719655,
+        "dec": -16.041778,
+        "distance": 75.8,
+        "mag": 2.75
+      },
+      "74785": {
+        "name": "Zubeneschamali",
+        "hip": "74785",
+        "ra": 229.251735,
+        "dec": -9.382917,
+        "distance": 185.11,
+        "mag": 2.61
+      },
+      "76333": {
+        "name": "Zubenelhakrabi",
+        "hip": "76333",
+        "ra": 233.881575,
+        "dec": -14.789537,
+        "distance": 163.16,
+        "mag": 3.91
+      },
+      "73714": {
+        "name": "Brachium",
+        "hip": "73714",
+        "ra": 226.017585,
+        "dec": -25.281965,
+        "distance": 288.38,
+        "mag": 3.25
+      },
+      "77853": {
+        "name": "46The Lib",
+        "hip": "77853",
+        "ra": 238.456395,
+        "dec": -16.729293,
+        "distance": 168.47,
+        "mag": 4.13
+      },
+      "74392": {
+        "name": "24Iot1Lib",
+        "hip": "74392",
+        "ra": 228.05538,
+        "dec": -19.79171,
+        "distance": 379.69,
+        "mag": 4.54
+      }
+    },
+    "lines": [
+      [
+        "72622",
+        "74785",
+        "76333",
+        "73714",
+        "72622"
+      ],
+      [
+        "76333",
+        "77853"
+      ],
+      [
+        "72622",
+        "74392"
+      ]
+    ],
+    "direction": [
+      -0.8133247297309666,
+      0.19967578762380692,
+      0.5464727475774638
+    ],
+    "center": [
+      26518.178783927113,
+      57.38662322270633,
+      123.9420773320949
+    ],
+    "angle": 17.853219206910236,
+    "source": "Constellations"
+  },
+  {
+    "name": "Capricornus",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "39–843 ly",
+    "size": "26° guide field",
+    "xyz": [
+      26388.367880689024,
+      -173.93678055514633,
+      -274.10111014707974
+    ],
+    "zoom": 1149.375422504787,
+    "text": "A goat with the tail of a fish appears in ancient Mesopotamian sky lore. The modern figure resembles a broad folded triangle. Its western tip includes two apparent neighbors called Alpha Capricorni. Their striking alignment offers another example of perspective in the night sky.\n\nAmong the brightest points shown are Deneb Algedi (39 ly), Dabih (327 ly), Algedi (106 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Sea Goat",
+      "Capricorn",
+      "Cap"
+    ],
+    "members": {
+      "100064": {
+        "name": "Algedi",
+        "hip": "100064",
+        "ra": 304.51356,
+        "dec": -12.544852,
+        "distance": 105.83,
+        "mag": 3.58
+      },
+      "100345": {
+        "name": "Dabih",
+        "hip": "100345",
+        "ra": 305.252805,
+        "dec": -14.781367,
+        "distance": 326.81,
+        "mag": 3.05
+      },
+      "102485": {
+        "name": "16Psi Cap",
+        "hip": "102485",
+        "ra": 311.5239,
+        "dec": -25.270898,
+        "distance": 47.87,
+        "mag": 4.13
+      },
+      "102978": {
+        "name": "18Ome Cap",
+        "hip": "102978",
+        "ra": 312.95538,
+        "dec": -26.919133,
+        "distance": 842.78,
+        "mag": 4.12
+      },
+      "105881": {
+        "name": "34Zet Cap",
+        "hip": "105881",
+        "ra": 321.66678,
+        "dec": -22.411332,
+        "distance": 385.53,
+        "mag": 3.77
+      },
+      "107556": {
+        "name": "Deneb Algedi",
+        "hip": "107556",
+        "ra": 326.760165,
+        "dec": -16.127286,
+        "distance": 38.7,
+        "mag": 2.85
+      },
+      "106985": {
+        "name": "Nashira",
+        "hip": "106985",
+        "ra": 325.022715,
+        "dec": -16.662308,
+        "distance": 157.03,
+        "mag": 3.69
+      },
+      "105515": {
+        "name": "32Iot Cap",
+        "hip": "105515",
+        "ra": 320.56164,
+        "dec": -16.834542,
+        "distance": 196.72,
+        "mag": 4.28
+      },
+      "104139": {
+        "name": "23The Cap",
+        "hip": "104139",
+        "ra": 316.48677,
+        "dec": -17.232861,
+        "distance": 162.19,
+        "mag": 4.08
+      }
+    },
+    "lines": [
+      [
+        "100064",
+        "100345",
+        "102485",
+        "102978",
+        "105881",
+        "107556",
+        "106985",
+        "105515",
+        "104139",
+        "100064"
+      ]
+    ],
+    "direction": [
+      -0.692515820691054,
+      -0.38652617901143627,
+      -0.6091135781046216
+    ],
+    "center": [
+      26370.910504239397,
+      -112.99181602376215,
+      -268.57301150395466
+    ],
+    "angle": 25.642624944908636,
+    "source": "Constellations"
+  },
+  {
+    "name": "Perseus",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "34–879 ly",
+    "size": "30° guide field",
+    "xyz": [
+      27079.08879599652,
+      -230.25034248238367,
+      -76.00305610076646
+    ],
+    "zoom": 1262.547274414053,
+    "text": "The Greek hero who defeated Medusa also rescued Andromeda. Algol traditionally marks the monster’s head. It fades regularly when one star passes in front of another. The Perseid meteor shower takes its name from the direction in which its streaks seem to converge.\n\nAmong the brightest points shown are Mirfak (506 ly), Algol (90 ly), 44Zet Per (752 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Hero",
+      "Per"
+    ],
+    "members": {
+      "13268": {
+        "name": "Miram",
+        "hip": "13268",
+        "ra": 42.674175,
+        "dec": 55.895496,
+        "distance": 879.13,
+        "mag": 3.77
+      },
+      "14328": {
+        "name": "23Gam Per",
+        "hip": "14328",
+        "ra": 46.19913,
+        "dec": 53.50644,
+        "distance": 243.22,
+        "mag": 2.91
+      },
+      "15863": {
+        "name": "Mirfak",
+        "hip": "15863",
+        "ra": 51.08067,
+        "dec": 49.86118,
+        "distance": 506.45,
+        "mag": 1.79
+      },
+      "17358": {
+        "name": "39Del Per",
+        "hip": "17358",
+        "ra": 55.73124,
+        "dec": 47.787551,
+        "distance": 516.07,
+        "mag": 3.01
+      },
+      "18532": {
+        "name": "45Eps Per",
+        "hip": "18532",
+        "ra": 59.46345,
+        "dec": 40.010215,
+        "distance": 638.27,
+        "mag": 2.9
+      },
+      "18246": {
+        "name": "44Zet Per",
+        "hip": "18246",
+        "ra": 58.533,
+        "dec": 31.883635,
+        "distance": 751.51,
+        "mag": 2.84
+      },
+      "14576": {
+        "name": "Algol",
+        "hip": "14576",
+        "ra": 47.04222,
+        "dec": 40.955648,
+        "distance": 89.92,
+        "mag": 2.09
+      },
+      "14354": {
+        "name": "25Rho Per",
+        "hip": "14354",
+        "ra": 46.29405,
+        "dec": 38.840274,
+        "distance": 307.69,
+        "mag": 3.32
+      },
+      "14668": {
+        "name": "Misam",
+        "hip": "14668",
+        "ra": 47.37387,
+        "dec": 44.857544,
+        "distance": 112.74,
+        "mag": 3.79
+      },
+      "14632": {
+        "name": "Iot Per",
+        "hip": "14632",
+        "ra": 47.265075,
+        "dec": 49.613278,
+        "distance": 34.38,
+        "mag": 4.05
+      }
+    },
+    "lines": [
+      [
+        "13268",
+        "14328",
+        "15863",
+        "17358",
+        "18532",
+        "18246"
+      ],
+      [
+        "15863",
+        "14576",
+        "14354"
+      ],
+      [
+        "15863",
+        "14668",
+        "14632"
+      ]
+    ],
+    "direction": [
+      0.8424195466589264,
+      -0.5116674277386304,
+      -0.16889568022392545
+    ],
+    "center": [
+      27056.761018447924,
+      -296.97496976803944,
+      -110.12505744738343
+    ],
+    "angle": 29.838768240509165,
+    "source": "Constellations"
+  },
+  {
+    "name": "Hercules",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "35–753 ly",
+    "size": "39° guide field",
+    "xyz": [
+      26497.658774588832,
+      -304.1130243422081,
+      262.8179920107112
+    ],
+    "zoom": 1025.7062052880408,
+    "text": "Ancient observers described a kneeling figure later identified with the hero Heracles. Four stars make the Keystone at the center. Look along the side between Eta and Zeta for the Hercules Globular Cluster, a huge distant swarm well beyond the stars that mark the figure.\n\nAmong the brightest points shown are Kornephoros (139 ly), Rasalgethi (360 ly), 40Zet Her (35 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Kneeling Hero",
+      "Keystone",
+      "Her"
+    ],
+    "members": {
+      "81833": {
+        "name": "44Eta Her",
+        "hip": "81833",
+        "ra": 250.723995,
+        "dec": 38.922254,
+        "distance": 108.65,
+        "mag": 3.48
+      },
+      "81693": {
+        "name": "40Zet Her",
+        "hip": "81693",
+        "ra": 250.321695,
+        "dec": 31.602726,
+        "distance": 34.95,
+        "mag": 2.81
+      },
+      "83207": {
+        "name": "58Eps Her",
+        "hip": "83207",
+        "ra": 255.072405,
+        "dec": 30.926405,
+        "distance": 155.02,
+        "mag": 3.92
+      },
+      "84380": {
+        "name": "67Pi  Her",
+        "hip": "84380",
+        "ra": 258.76182,
+        "dec": 36.809162,
+        "distance": 376.62,
+        "mag": 3.16
+      },
+      "81126": {
+        "name": "35Sig Her",
+        "hip": "81126",
+        "ra": 248.52576,
+        "dec": 42.437041,
+        "distance": 314.82,
+        "mag": 4.2
+      },
+      "79992": {
+        "name": "22Tau Her",
+        "hip": "79992",
+        "ra": 244.935165,
+        "dec": 46.313366,
+        "distance": 307.4,
+        "mag": 3.91
+      },
+      "85112": {
+        "name": "75Rho Her",
+        "hip": "85112",
+        "ra": 260.92062,
+        "dec": 37.145946,
+        "distance": 393.43,
+        "mag": 4.15
+      },
+      "87808": {
+        "name": "91The Her",
+        "hip": "87808",
+        "ra": 269.06325,
+        "dec": 37.250539,
+        "distance": 753.25,
+        "mag": 3.86
+      },
+      "86414": {
+        "name": "85Iot Her",
+        "hip": "86414",
+        "ra": 264.866205,
+        "dec": 46.006332,
+        "distance": 454.89,
+        "mag": 3.82
+      },
+      "80816": {
+        "name": "Kornephoros",
+        "hip": "80816",
+        "ra": 247.55502,
+        "dec": 21.489613,
+        "distance": 139.14,
+        "mag": 2.78
+      },
+      "84345": {
+        "name": "Rasalgethi",
+        "hip": "84345",
+        "ra": 258.661905,
+        "dec": 14.390333,
+        "distance": 359.6,
+        "mag": 2.78
+      },
+      "84379": {
+        "name": "Sarin",
+        "hip": "84379",
+        "ra": 258.757965,
+        "dec": 24.839204,
+        "distance": 75.13,
+        "mag": 3.12
+      },
+      "85693": {
+        "name": "Maasym",
+        "hip": "85693",
+        "ra": 262.68462,
+        "dec": 26.110645,
+        "distance": 369.37,
+        "mag": 4.41
+      }
+    },
+    "lines": [
+      [
+        "81833",
+        "81693",
+        "83207",
+        "84380",
+        "81833"
+      ],
+      [
+        "81833",
+        "81126",
+        "79992"
+      ],
+      [
+        "84380",
+        "85112",
+        "87808",
+        "86414"
+      ],
+      [
+        "81693",
+        "80816",
+        "84345"
+      ],
+      [
+        "83207",
+        "84379",
+        "85693"
+      ]
+    ],
+    "direction": [
+      -0.4496471675803745,
+      -0.6758067207604624,
+      0.5840399822460248
+    ],
+    "center": [
+      26540.132210135907,
+      -311.80559961870233,
+      178.87789555602458
+    ],
+    "angle": 38.685945335332164,
+    "source": "Constellations"
+  },
+  {
+    "name": "Aquila",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "17–395 ly",
+    "size": "26° guide field",
+    "xyz": [
+      26375.65101695556,
+      -308.2394393226531,
+      -47.81406952031636
+    ],
+    "zoom": 544.0813577403366,
+    "text": "An eagle carried the thunderbolts of Zeus in Greek tradition. Bright Altair sits between two fainter points and forms one corner of the Summer Triangle. In East Asian traditions Altair and Vega are lovers separated by the shining river of the Milky Way.\n\nAmong the brightest points shown are Altair (17 ly), Tarazed (395 ly), Okab (83 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Eagle",
+      "Aql"
+    ],
+    "members": {
+      "97278": {
+        "name": "Tarazed",
+        "hip": "97278",
+        "ra": 296.56491,
+        "dec": 10.613261,
+        "distance": 394.86,
+        "mag": 2.72
+      },
+      "97649": {
+        "name": "Altair",
+        "hip": "97649",
+        "ra": 297.69582,
+        "dec": 8.868322,
+        "distance": 16.73,
+        "mag": 0.76
+      },
+      "98036": {
+        "name": "Alshain",
+        "hip": "98036",
+        "ra": 298.828305,
+        "dec": 6.406763,
+        "distance": 44.68,
+        "mag": 3.71
+      },
+      "95501": {
+        "name": "30Del Aql",
+        "hip": "95501",
+        "ra": 291.37458,
+        "dec": 3.114775,
+        "distance": 50.64,
+        "mag": 3.36
+      },
+      "93747": {
+        "name": "Okab",
+        "hip": "93747",
+        "ra": 286.352535,
+        "dec": 13.863478,
+        "distance": 83.03,
+        "mag": 2.99
+      },
+      "93244": {
+        "name": "13Eps Aql",
+        "hip": "93244",
+        "ra": 284.905665,
+        "dec": 15.068298,
+        "distance": 154.94,
+        "mag": 4.02
+      },
+      "99473": {
+        "name": "65The Aql",
+        "hip": "99473",
+        "ra": 302.826195,
+        "dec": -0.821461,
+        "distance": 286.35,
+        "mag": 3.24
+      },
+      "93805": {
+        "name": "16Lam Aql",
+        "hip": "93805",
+        "ra": 286.56225,
+        "dec": -4.882554,
+        "distance": 123.68,
+        "mag": 3.43
+      }
+    },
+    "lines": [
+      [
+        "97278",
+        "97649",
+        "98036"
+      ],
+      [
+        "97649",
+        "95501",
+        "93747",
+        "93244"
+      ],
+      [
+        "95501",
+        "99473"
+      ],
+      [
+        "95501",
+        "93805"
+      ]
+    ],
+    "direction": [
+      -0.7207755178765347,
+      -0.6849765318281179,
+      -0.10625348782292525
+    ],
+    "center": [
+      26565.19950116387,
+      -153.36611314041966,
+      -37.63718992760729
+    ],
+    "angle": 26.452319235063342,
+    "source": "Constellations"
+  },
+  {
+    "name": "Crux",
+    "category": "Constellations",
+    "classification": "Apparent star pattern",
+    "location": "Sky seen from the Sun",
+    "distance": "89–345 ly",
+    "size": "7° guide field",
+    "xyz": [
+      26473.645913852193,
+      388.181160306934,
+      24.066874889645717
+    ],
+    "zoom": 366.9737086786062,
+    "text": "Southern peoples have long recognized patterns in these bright stars. European astronomers separated the Cross from Centaurus in the early modern era. Extend its long axis from Gacrux through Acrux to estimate the direction of the south celestial pole, where there is no bright pole star.\n\nAmong the brightest points shown are Acrux (322 ly), Mimosa (279 ly), Gacrux (89 ly).\n\nThese lines connect apparent neighbors as seen from Earth. Choose Explore in 3D and rotate to see their depth. The stars need not be close together. The official constellation is an area of sky, and different cultures draw different patterns.",
+    "aliases": [
+      "Southern Cross",
+      "Cru"
+    ],
+    "members": {
+      "60718": {
+        "name": "Acrux",
+        "hip": "60718",
+        "ra": 186.649665,
+        "dec": -63.099092,
+        "distance": 321.97,
+        "mag": 0.77
+      },
+      "61084": {
+        "name": "Gacrux",
+        "hip": "61084",
+        "ra": 187.791435,
+        "dec": -57.113212,
+        "distance": 88.56,
+        "mag": 1.59
+      },
+      "62434": {
+        "name": "Mimosa",
+        "hip": "62434",
+        "ra": 191.930385,
+        "dec": -59.688764,
+        "distance": 278.53,
+        "mag": 1.25
+      },
+      "59747": {
+        "name": "Imai",
+        "hip": "59747",
+        "ra": 183.786405,
+        "dec": -58.748928,
+        "distance": 345.14,
+        "mag": 2.79
+      }
+    },
+    "lines": [
+      [
+        "60718",
+        "61084"
+      ],
+      [
+        "62434",
+        "59747"
+      ]
+    ],
+    "direction": [
+      -0.5030090803284588,
+      0.8626248006820755,
+      0.053481944199212705
+    ],
+    "center": [
+      26596.408540322496,
+      189.80865170515978,
+      10.390814523334145
+    ],
+    "angle": 6.861167109594642,
+    "source": "Constellations"
+  }
+]

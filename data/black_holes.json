@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Sagittarius A*",
+    "category": "Black holes",
+    "classification": "Supermassive black hole",
+    "location": "Galactic Center · Sagittarius",
+    "distance": 26700,
+    "size": "12.7 million km radius",
+    "xyz": [
+      0,
+      0,
+      0
+    ],
+    "zoom": 1.65,
+    "text": "An extraordinary mass occupies a tiny region at the heart of the Milky Way. Inside its event horizon, even light cannot escape. Gas outside can orbit, heat up and radiate as it loses energy and spirals inward. The orange disk here is an illustration, greatly enlarged. The actual source is relatively faint.\n\nBruce Balick and Robert Brown identified a compact radio source in 1974. Following the orbits of nearby stars, including S2 with a period of about sixteen years, revealed how much mass must be hidden there. In 2022 the Event Horizon Telescope team released a ring image made with radio telescopes across Earth.\n\nFor a nonrotating black hole of this mass, the Schwarzschild radius is about 12.7 million kilometers. The observed bright ring is larger than the horizon. Stellar orbits here test Einstein’s theory of gravity.",
+    "aliases": [
+      "Sgr A*",
+      "Sgr A",
+      "Sagittarius A",
+      "Milky Way black hole"
+    ],
+    "mass": "4.3 million Suns",
+    "source": "Black hole"
+  }
+]

@@ -1,0 +1,3320 @@
+{
+  "Sun": {
+    "file": "001.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Sun in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Sirius": {
+    "file": "002.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Sirius in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Betelgeuse": {
+    "file": "003.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Betelgeuse in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Rigel": {
+    "file": "004.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Rigel in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Polaris": {
+    "file": "005.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Polaris in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Antares": {
+    "file": "006.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Antares in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Vega": {
+    "file": "007.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Vega in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Deneb": {
+    "file": "008.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Deneb in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Arcturus": {
+    "file": "009.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Stellar surface illustration. Color and granulation are approximate.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Aldebaran": {
+    "file": "010.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Stellar surface illustration. Color and granulation are approximate.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "VY Canis Majoris": {
+    "file": "011.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "VY Canis Majoris in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "UY Scuti": {
+    "file": "012.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "UY Scuti in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Stephenson 2-18": {
+    "file": "013.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Stephenson 2-18 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "WOH G64": {
+    "file": "014.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "WOH G64 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "R136a1": {
+    "file": "015.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "R136a1 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Eta Carinae": {
+    "file": "016.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Eta Carinae in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Pistol Star": {
+    "file": "017.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Pistol Star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Mu Cephei": {
+    "file": "018.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Mu Cephei in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "VV Cephei A": {
+    "file": "019.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "VV Cephei A in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Canopus": {
+    "file": "020.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Canopus in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Alpha Centauri": {
+    "file": "021.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Alpha Centauri in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Proxima+Cen"
+  },
+  "Proxima Centauri": {
+    "file": "022.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Proxima Centauri in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Proxima+Cen"
+  },
+  "Alnilam": {
+    "file": "023.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Alnilam in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Alnitak": {
+    "file": "024.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Alnitak in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Mintaka": {
+    "file": "025.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Mintaka in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Bellatrix": {
+    "file": "026.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Bellatrix in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Spica": {
+    "file": "027.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Spica in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Capella": {
+    "file": "028.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Capella in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Altair": {
+    "file": "029.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Altair in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Pollux": {
+    "file": "030.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Pollux in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#stars-and-constellations"
+  },
+  "Galactic Center": {
+    "file": "031.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Galactic Center in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Galactic Bulge": {
+    "file": "032.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Galactic Bulge in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Galactic Bar": {
+    "file": "033.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Perseus Arm": {
+    "file": "034.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Sagittarius-Carina Arm": {
+    "file": "035.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Scutum-Centaurus Arm": {
+    "file": "036.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Norma Arm": {
+    "file": "037.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Orion Spur": {
+    "file": "038.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Galactic Disk": {
+    "file": "039.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Galactic Halo": {
+    "file": "040.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Local Bubble": {
+    "file": "041.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Hot, low-density cavity surrounded by a shell of interstellar material.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Great Rift": {
+    "file": "042.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Great Rift in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Fermi Bubbles": {
+    "file": "043.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Fermi Bubbles in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "North Polar Spur": {
+    "file": "044.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative arc on the sky. The distance to this radio feature is debated.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Large Magellanic Cloud": {
+    "file": "045.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Large Magellanic Cloud in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Small Magellanic Cloud": {
+    "file": "046.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Small Magellanic Cloud in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#galaxy-and-coordinate-system"
+  },
+  "Orion Nebula": {
+    "file": "047.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Orion Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Eagle Nebula": {
+    "file": "048.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Eagle Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Carina Nebula": {
+    "file": "049.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Carina Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Crab Nebula": {
+    "file": "050.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Crab Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Horsehead Nebula": {
+    "file": "051.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Horsehead Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Lagoon Nebula": {
+    "file": "052.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Lagoon Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "North America Nebula": {
+    "file": "053.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "North America Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Rosette Nebula": {
+    "file": "054.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Rosette Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Cygnus Loop": {
+    "file": "055.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Cygnus Loop in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Tarantula Nebula": {
+    "file": "056.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Tarantula Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "California Nebula": {
+    "file": "057.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "California Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Trifid Nebula": {
+    "file": "058.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Trifid Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Heart Nebula": {
+    "file": "059.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Heart Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Soul Nebula": {
+    "file": "060.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Soul Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Pleiades": {
+    "file": "061.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Pleiades in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Hyades": {
+    "file": "062.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Hyades in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Omega Centauri": {
+    "file": "063.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Omega Centauri in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Hercules Globular Cluster": {
+    "file": "064.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Hercules Globular Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Beehive Cluster": {
+    "file": "065.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Beehive Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Double Cluster": {
+    "file": "066.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Double Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Westerlund 1": {
+    "file": "067.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Westerlund 1 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "R136": {
+    "file": "068.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "R136 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "47 Tucanae": {
+    "file": "069.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "47 Tucanae in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Arches Cluster": {
+    "file": "070.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Arches Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#deep-sky"
+  },
+  "Sagittarius A*": {
+    "file": "071.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Sagittarius A* in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "SOURCES.md#black-hole"
+  },
+  "Orion": {
+    "file": "072.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Ursa Major": {
+    "file": "073.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Ursa Minor": {
+    "file": "074.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Cassiopeia": {
+    "file": "075.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Cygnus": {
+    "file": "076.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Scorpius": {
+    "file": "077.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Sagittarius": {
+    "file": "078.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Andromeda": {
+    "file": "079.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Leo": {
+    "file": "080.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Taurus": {
+    "file": "081.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Gemini": {
+    "file": "082.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Draco": {
+    "file": "083.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Pegasus": {
+    "file": "084.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Lyra": {
+    "file": "085.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Canis Major": {
+    "file": "086.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Aquarius": {
+    "file": "087.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Pisces": {
+    "file": "088.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Aries": {
+    "file": "089.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Virgo": {
+    "file": "090.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Libra": {
+    "file": "091.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Capricornus": {
+    "file": "092.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Perseus": {
+    "file": "093.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Hercules": {
+    "file": "094.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Aquila": {
+    "file": "095.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Crux": {
+    "file": "096.jpg",
+    "kind": "Star chart",
+    "credit": "Meridian · HYG / Astronexus",
+    "caption": "View from the Solar System. Connecting lines are guides.",
+    "source": "https://github.com/astronexus/HYG-Database"
+  },
+  "Solar System": {
+    "file": "097.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Solar System in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+  },
+  "Mercury": {
+    "file": "098.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Mercury in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+  },
+  "Venus": {
+    "file": "099.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Venus in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+  },
+  "Earth": {
+    "file": "100.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Earth in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+  },
+  "Mars": {
+    "file": "101.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Mars in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+  },
+  "Jupiter": {
+    "file": "102.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Jupiter in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+  },
+  "Saturn": {
+    "file": "103.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Saturn in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+  },
+  "Uranus": {
+    "file": "104.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Uranus in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+  },
+  "Neptune": {
+    "file": "105.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Neptune in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+  },
+  "Moon": {
+    "file": "106.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Moon in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Phobos": {
+    "file": "107.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Phobos in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Deimos": {
+    "file": "108.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Deimos in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Io": {
+    "file": "109.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Io in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Europa": {
+    "file": "110.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Europa in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Ganymede": {
+    "file": "111.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Ganymede in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Callisto": {
+    "file": "112.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Callisto in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Titan": {
+    "file": "113.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Titan in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Enceladus": {
+    "file": "114.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Enceladus in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Rhea": {
+    "file": "115.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Rhea in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Iapetus": {
+    "file": "116.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Iapetus in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Dione": {
+    "file": "117.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Dione in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Tethys": {
+    "file": "118.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Tethys in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Mimas": {
+    "file": "119.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Mimas in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Titania": {
+    "file": "120.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Titania in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Oberon": {
+    "file": "121.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Oberon in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Ariel": {
+    "file": "122.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Ariel in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Umbriel": {
+    "file": "123.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Umbriel in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Miranda": {
+    "file": "124.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Miranda in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Triton": {
+    "file": "125.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Triton in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Proteus": {
+    "file": "126.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Proteus in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Nereid": {
+    "file": "127.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Nereid in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Pluto": {
+    "file": "128.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Pluto in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+  },
+  "Ceres": {
+    "file": "129.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Ceres in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+  },
+  "Eris": {
+    "file": "130.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Eris in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+  },
+  "Haumea": {
+    "file": "131.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+  },
+  "Makemake": {
+    "file": "132.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Makemake in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+  },
+  "Sedna": {
+    "file": "133.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Sedna in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+  },
+  "Vesta": {
+    "file": "134.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Vesta in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+  },
+  "Pallas": {
+    "file": "135.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Pallas in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+  },
+  "Hygiea": {
+    "file": "136.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Hygiea in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+  },
+  "Halley's Comet": {
+    "file": "137.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Halley's Comet in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+  },
+  "67P/Churyumov–Gerasimenko": {
+    "file": "138.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "67P/Churyumov–Gerasimenko in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+  },
+  "Arrokoth": {
+    "file": "139.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Arrokoth in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+  },
+  "Charon": {
+    "file": "140.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Charon in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ssd.jpl.nasa.gov/sats/elem/"
+  },
+  "Main asteroid belt": {
+    "file": "141.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative particle distribution. Sizes and spacing are exaggerated.",
+    "source": "https://science.nasa.gov/solar-system/"
+  },
+  "Kuiper Belt": {
+    "file": "142.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative particle distribution. Sizes and spacing are exaggerated.",
+    "source": "https://science.nasa.gov/solar-system/"
+  },
+  "Scattered disk": {
+    "file": "143.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative particle distribution. Sizes and spacing are exaggerated.",
+    "source": "https://science.nasa.gov/solar-system/"
+  },
+  "Oort Cloud": {
+    "file": "144.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Hypothetical shell of distant icy bodies. Sizes and spacing are exaggerated.",
+    "source": "https://science.nasa.gov/solar-system/"
+  },
+  "Heliosphere": {
+    "file": "145.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Conceptual view of the solar wind cavity and its outer boundary.",
+    "source": "https://science.nasa.gov/solar-system/"
+  },
+  "Heliopause": {
+    "file": "146.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Conceptual view of the solar wind cavity and its outer boundary.",
+    "source": "https://science.nasa.gov/solar-system/"
+  },
+  "Alpha Centauri system": {
+    "file": "147.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Proxima is a distant companion of the close A and B pair.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Proxima+Cen"
+  },
+  "Alpha Centauri B": {
+    "file": "148.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Alpha Centauri B in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Proxima+Cen"
+  },
+  "TRAPPIST-1": {
+    "file": "149.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative comparison. Distances are semimajor axes.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TRAPPIST-1"
+  },
+  "TRAPPIST-1 star": {
+    "file": "150.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "TRAPPIST-1 star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TRAPPIST-1"
+  },
+  "TRAPPIST-1 b": {
+    "file": "151.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TRAPPIST-1"
+  },
+  "TRAPPIST-1 c": {
+    "file": "152.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TRAPPIST-1"
+  },
+  "TRAPPIST-1 d": {
+    "file": "153.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TRAPPIST-1"
+  },
+  "TRAPPIST-1 e": {
+    "file": "154.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TRAPPIST-1"
+  },
+  "TRAPPIST-1 f": {
+    "file": "155.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TRAPPIST-1"
+  },
+  "TRAPPIST-1 g": {
+    "file": "156.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TRAPPIST-1"
+  },
+  "TRAPPIST-1 h": {
+    "file": "157.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TRAPPIST-1"
+  },
+  "Proxima Centauri system": {
+    "file": "158.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative comparison. Distances are semimajor axes.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Proxima+Cen"
+  },
+  "Proxima Centauri d": {
+    "file": "159.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Proxima+Cen"
+  },
+  "Proxima Centauri b": {
+    "file": "160.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Proxima+Cen"
+  },
+  "Kepler-90": {
+    "file": "161.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative comparison. Distances are semimajor axes.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/KOI-351"
+  },
+  "Kepler-90 star": {
+    "file": "162.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Kepler-90 star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/KOI-351"
+  },
+  "Kepler-90 b": {
+    "file": "163.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/KOI-351"
+  },
+  "Kepler-90 c": {
+    "file": "164.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/KOI-351"
+  },
+  "Kepler-90 i": {
+    "file": "165.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/KOI-351"
+  },
+  "Kepler-90 d": {
+    "file": "166.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/KOI-351"
+  },
+  "Kepler-90 e": {
+    "file": "167.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/KOI-351"
+  },
+  "Kepler-90 f": {
+    "file": "168.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/KOI-351"
+  },
+  "Kepler-90 g": {
+    "file": "169.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/KOI-351"
+  },
+  "Kepler-90 h": {
+    "file": "170.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/KOI-351"
+  },
+  "Kepler-186": {
+    "file": "171.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative comparison. Distances are semimajor axes.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-186"
+  },
+  "Kepler-186 star": {
+    "file": "172.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Kepler-186 star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-186"
+  },
+  "Kepler-186 b": {
+    "file": "173.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-186"
+  },
+  "Kepler-186 c": {
+    "file": "174.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-186"
+  },
+  "Kepler-186 d": {
+    "file": "175.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-186"
+  },
+  "Kepler-186 e": {
+    "file": "176.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-186"
+  },
+  "Kepler-186 f": {
+    "file": "177.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-186"
+  },
+  "Kepler-452": {
+    "file": "178.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative comparison. Distances are semimajor axes.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-452"
+  },
+  "Kepler-452 star": {
+    "file": "179.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Kepler-452 star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-452"
+  },
+  "Kepler-452 b": {
+    "file": "180.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-452"
+  },
+  "Kepler-16": {
+    "file": "181.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative comparison. Distances are semimajor axes.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-16"
+  },
+  "Kepler-16 A": {
+    "file": "182.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Kepler-16 A in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-16"
+  },
+  "Kepler-16 B": {
+    "file": "183.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Kepler-16 B in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-16"
+  },
+  "Kepler-16 b": {
+    "file": "184.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-16"
+  },
+  "55 Cancri": {
+    "file": "185.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative comparison. Distances are semimajor axes.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/55+Cnc"
+  },
+  "55 Cancri A": {
+    "file": "186.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "55 Cancri A in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/55+Cnc"
+  },
+  "55 Cancri B": {
+    "file": "187.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "55 Cancri B in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/55+Cnc"
+  },
+  "55 Cancri e": {
+    "file": "188.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/55+Cnc"
+  },
+  "55 Cancri b": {
+    "file": "189.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/55+Cnc"
+  },
+  "55 Cancri c": {
+    "file": "190.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/55+Cnc"
+  },
+  "55 Cancri f": {
+    "file": "191.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/55+Cnc"
+  },
+  "55 Cancri d": {
+    "file": "192.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/55+Cnc"
+  },
+  "HR 8799": {
+    "file": "193.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "HR 8799 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/HR+8799"
+  },
+  "HR 8799 star": {
+    "file": "194.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "HR 8799 star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/HR+8799"
+  },
+  "HR 8799 debris disk": {
+    "file": "195.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative particle distribution. Sizes and spacing are exaggerated.",
+    "source": "https://science.nasa.gov/solar-system/"
+  },
+  "HR 8799 e": {
+    "file": "196.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/HR+8799"
+  },
+  "HR 8799 d": {
+    "file": "197.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/HR+8799"
+  },
+  "HR 8799 c": {
+    "file": "198.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/HR+8799"
+  },
+  "HR 8799 b": {
+    "file": "199.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/HR+8799"
+  },
+  "Beta Pictoris": {
+    "file": "200.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative comparison. Distances are semimajor axes.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/bet+Pic"
+  },
+  "Beta Pictoris star": {
+    "file": "201.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Beta Pictoris star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/bet+Pic"
+  },
+  "Beta Pictoris debris disk": {
+    "file": "202.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative particle distribution. Sizes and spacing are exaggerated.",
+    "source": "https://science.nasa.gov/solar-system/"
+  },
+  "Beta Pictoris c": {
+    "file": "203.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/bet+Pic"
+  },
+  "Beta Pictoris b": {
+    "file": "204.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Beta Pictoris b in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/bet+Pic"
+  },
+  "Beta Pictoris d": {
+    "file": "205.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Beta Pictoris d in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/bet+Pic"
+  },
+  "TOI-700": {
+    "file": "206.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative comparison. Distances are semimajor axes.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-700"
+  },
+  "TOI-700 star": {
+    "file": "207.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "TOI-700 star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-700"
+  },
+  "TOI-700 b": {
+    "file": "208.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-700"
+  },
+  "TOI-700 c": {
+    "file": "209.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-700"
+  },
+  "TOI-700 e": {
+    "file": "210.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-700"
+  },
+  "TOI-700 d": {
+    "file": "211.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-700"
+  },
+  "Kepler-11": {
+    "file": "212.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative comparison. Distances are semimajor axes.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-11"
+  },
+  "Kepler-11 star": {
+    "file": "213.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Kepler-11 star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-11"
+  },
+  "Kepler-11 b": {
+    "file": "214.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-11"
+  },
+  "Kepler-11 c": {
+    "file": "215.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-11"
+  },
+  "Kepler-11 d": {
+    "file": "216.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-11"
+  },
+  "Kepler-11 e": {
+    "file": "217.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-11"
+  },
+  "Kepler-11 f": {
+    "file": "218.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-11"
+  },
+  "Kepler-11 g": {
+    "file": "219.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-11"
+  },
+  "WASP-12": {
+    "file": "220.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative comparison. Distances are semimajor axes.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/WASP-12"
+  },
+  "WASP-12 star": {
+    "file": "221.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "WASP-12 star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/WASP-12"
+  },
+  "WASP-12 b": {
+    "file": "222.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/WASP-12"
+  },
+  "HD 209458": {
+    "file": "223.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative comparison. Distances are semimajor axes.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/HD+209458"
+  },
+  "HD 209458 star": {
+    "file": "224.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "HD 209458 star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/HD+209458"
+  },
+  "HD 209458 b": {
+    "file": "225.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/HD+209458"
+  },
+  "PSR B1257+12": {
+    "file": "226.jpg",
+    "kind": "System guide",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative comparison. Distances are semimajor axes.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/PSR+B1257+12"
+  },
+  "PSR B1257+12 star": {
+    "file": "227.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic magnetic field and beams. Geometry and scale are illustrative.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/PSR+B1257+12"
+  },
+  "PSR B1257+12 b": {
+    "file": "228.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/PSR+B1257+12"
+  },
+  "PSR B1257+12 c": {
+    "file": "229.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/PSR+B1257+12"
+  },
+  "PSR B1257+12 d": {
+    "file": "230.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustrative surface and lighting. The actual appearance is uncertain.",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/PSR+B1257+12"
+  },
+  "WR 104": {
+    "file": "231.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "WR 104 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WR+104"
+  },
+  "WR 102": {
+    "file": "232.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "WR 102 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WR+102"
+  },
+  "S Doradus": {
+    "file": "233.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "S Doradus in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=S+Doradus"
+  },
+  "Tabby's Star": {
+    "file": "234.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Tabby's Star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Tabby's+Star"
+  },
+  "Methuselah Star": {
+    "file": "235.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Methuselah Star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Methuselah+Star"
+  },
+  "Barnard's Star": {
+    "file": "236.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Barnard's Star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Barnard's+Star"
+  },
+  "Wolf 359": {
+    "file": "237.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Wolf 359 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Wolf+359"
+  },
+  "Luyten's Star": {
+    "file": "238.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Luyten's Star in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Luyten's+Star"
+  },
+  "Cygnus X-1": {
+    "file": "239.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Cygnus X-1 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cygnus+X-1"
+  },
+  "Gaia BH1": {
+    "file": "240.jpg",
+    "kind": "Binary diagram",
+    "credit": "Meridian Atlas",
+    "caption": "The companion reveals a dark mass through its motion. Sizes and path are schematic.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Gaia+BH1"
+  },
+  "Gaia BH2": {
+    "file": "241.jpg",
+    "kind": "Binary diagram",
+    "credit": "Meridian Atlas",
+    "caption": "The companion reveals a dark mass through its motion. Sizes and path are schematic.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Gaia+BH2"
+  },
+  "Gaia BH3": {
+    "file": "242.jpg",
+    "kind": "Binary diagram",
+    "credit": "Meridian Atlas",
+    "caption": "The companion reveals a dark mass through its motion. Sizes and path are schematic.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Gaia+BH3"
+  },
+  "V404 Cygni": {
+    "file": "243.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "V404 Cygni in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V404+Cygni"
+  },
+  "GRO J1655-40": {
+    "file": "244.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Accretion disk illustration. The glow, scale and viewing angle are artistic.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=GRO+J1655-40"
+  },
+  "A0620-00": {
+    "file": "245.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Accretion disk illustration. The glow, scale and viewing angle are artistic.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=A0620-00"
+  },
+  "GRS 1915+105": {
+    "file": "246.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Accretion disk illustration. The glow, scale and viewing angle are artistic.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=GRS+1915+105"
+  },
+  "Crab Pulsar": {
+    "file": "247.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Crab Pulsar in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Crab+Pulsar"
+  },
+  "Vela Pulsar": {
+    "file": "248.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Vela Pulsar in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Vela+Pulsar"
+  },
+  "PSR B1919+21": {
+    "file": "249.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic magnetic field and beams. Geometry and scale are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=PSR+B1919+21"
+  },
+  "PSR J0437-4715": {
+    "file": "250.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic magnetic field and beams. Geometry and scale are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=PSR+J0437-4715"
+  },
+  "Magnetar SGR 1806-20": {
+    "file": "251.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic magnetic field and beams. Geometry and scale are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Magnetar+SGR+1806-20"
+  },
+  "Magnetar SGR 1935+2154": {
+    "file": "252.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic magnetic field and beams. Geometry and scale are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Magnetar+SGR+1935+2154"
+  },
+  "Pillars of Creation": {
+    "file": "253.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Pillars of Creation in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Pillars+of+Creation"
+  },
+  "Butterfly Nebula": {
+    "file": "254.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Butterfly Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Butterfly+Nebula"
+  },
+  "Cat's Eye Nebula": {
+    "file": "255.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Cat's Eye Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cat's+Eye+Nebula"
+  },
+  "Helix Nebula": {
+    "file": "256.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Helix Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Helix+Nebula"
+  },
+  "Ring Nebula": {
+    "file": "257.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Ring Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Ring+Nebula"
+  },
+  "Dumbbell Nebula": {
+    "file": "258.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Dumbbell Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Dumbbell+Nebula"
+  },
+  "Pelican Nebula": {
+    "file": "259.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Pelican Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Pelican+Nebula"
+  },
+  "Bubble Nebula": {
+    "file": "260.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Bubble Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Bubble+Nebula"
+  },
+  "Wizard Nebula": {
+    "file": "261.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Wizard Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Wizard+Nebula"
+  },
+  "Elephant's Trunk Nebula": {
+    "file": "262.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Elephant's Trunk Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Elephant's+Trunk+Nebula"
+  },
+  "Witch Head Nebula": {
+    "file": "263.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Witch Head Nebula in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Witch+Head+Nebula"
+  },
+  "Cassiopeia A": {
+    "file": "264.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Cassiopeia A in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cassiopeia+A"
+  },
+  "Tycho's Supernova Remnant": {
+    "file": "265.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Tycho's Supernova Remnant in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Tycho's+Supernova+Remnant"
+  },
+  "Kepler's Supernova Remnant": {
+    "file": "266.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Kepler's Supernova Remnant in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Kepler's+Supernova+Remnant"
+  },
+  "SN 1006": {
+    "file": "267.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "SN 1006 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=SN+1006"
+  },
+  "Westerlund 2": {
+    "file": "268.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Westerlund 2 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Westerlund+2"
+  },
+  "Quintuplet Cluster": {
+    "file": "269.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Quintuplet Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Quintuplet+Cluster"
+  },
+  "Messier 15": {
+    "file": "270.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Messier 15 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Messier+15"
+  },
+  "Messier 22": {
+    "file": "271.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Messier 22 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Messier+22"
+  },
+  "Messier 3": {
+    "file": "272.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Messier 3 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Messier+3"
+  },
+  "Messier 5": {
+    "file": "273.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Messier 5 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Messier+5"
+  },
+  "Messier 67": {
+    "file": "274.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Messier 67 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Messier+67"
+  },
+  "Wild Duck Cluster": {
+    "file": "275.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Wild Duck Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Wild+Duck+Cluster"
+  },
+  "Central Molecular Zone": {
+    "file": "276.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Central Molecular Zone in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Central+Molecular+Zone"
+  },
+  "Radcliffe Wave": {
+    "file": "277.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "A wave-like arrangement of nearby clouds. Horizontal scale is compressed.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Radcliffe+Wave"
+  },
+  "Gould Belt": {
+    "file": "278.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "An apparent tilted belt of stars. Its physical unity is debated.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Gould+Belt"
+  },
+  "Orion Molecular Cloud Complex": {
+    "file": "279.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Orion Molecular Cloud Complex in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Orion+Molecular+Cloud+Complex"
+  },
+  "Sagittarius B2": {
+    "file": "280.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Sagittarius B2 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Sagittarius+B2"
+  },
+  "Smith Cloud": {
+    "file": "281.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Smith+Cloud"
+  },
+  "Magellanic Stream": {
+    "file": "282.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Magellanic+Stream"
+  },
+  "Galactic Warp": {
+    "file": "283.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Galactic+Warp"
+  },
+  "Sagittarius Stellar Stream": {
+    "file": "284.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Sagittarius+Stellar+Stream"
+  },
+  "Milky Way": {
+    "file": "285.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic view of the Milky Way from above its disk.",
+    "source": "https://science.nasa.gov/universe/galaxies/"
+  },
+  "Andromeda Galaxy": {
+    "file": "286.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Andromeda Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://science.nasa.gov/universe/galaxies/"
+  },
+  "Triangulum Galaxy": {
+    "file": "287.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Triangulum Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://science.nasa.gov/universe/galaxies/"
+  },
+  "Messier 32": {
+    "file": "288.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Messier 32 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "Messier 110": {
+    "file": "289.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Messier 110 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "NGC 147": {
+    "file": "290.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 147 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "NGC 185": {
+    "file": "291.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 185 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "Andromeda I": {
+    "file": "292.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Andromeda I in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "Andromeda II": {
+    "file": "293.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Andromeda II in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "Andromeda III": {
+    "file": "294.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Andromeda III in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "Andromeda V": {
+    "file": "295.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Andromeda V in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "Andromeda VI": {
+    "file": "296.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Andromeda VI in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "Andromeda VII": {
+    "file": "297.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Andromeda VII in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "Andromeda XIX": {
+    "file": "298.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Andromeda XIX in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "Fornax Dwarf": {
+    "file": "299.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Fornax Dwarf in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "Sculptor Dwarf": {
+    "file": "300.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Sculptor Dwarf in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "Sagittarius Dwarf": {
+    "file": "301.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Sagittarius Dwarf in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html"
+  },
+  "M31*": {
+    "file": "302.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Accretion disk illustration. The glow, scale and viewing angle are artistic.",
+    "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/"
+  },
+  "M31 double nucleus": {
+    "file": "303.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "M31 double nucleus in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/"
+  },
+  "M31 bulge": {
+    "file": "304.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "M31 bulge in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/"
+  },
+  "M31 nuclear stellar disk": {
+    "file": "305.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Illustration of the central stellar disk of Andromeda.",
+    "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/"
+  },
+  "M31 inner dust": {
+    "file": "306.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "M31 inner dust in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/"
+  },
+  "M31 star-forming ring": {
+    "file": "307.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "M31 star-forming ring in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/"
+  },
+  "M31 Giant Stellar Stream": {
+    "file": "308.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/"
+  },
+  "M31 stellar halo": {
+    "file": "309.jpg",
+    "kind": "Illustration",
+    "credit": "Meridian Atlas",
+    "caption": "Schematic projection. Extent and orientation are approximate.",
+    "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/"
+  },
+  "M31 dust lanes": {
+    "file": "310.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "M31 dust lanes in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/"
+  },
+  "Mayall II": {
+    "file": "311.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Mayall II in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://adventuresindeepspace.com/gcm31.htm"
+  },
+  "B037": {
+    "file": "312.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "B037 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://adventuresindeepspace.com/gcm31.htm"
+  },
+  "G76": {
+    "file": "313.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "G76 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://adventuresindeepspace.com/gcm31.htm"
+  },
+  "G78": {
+    "file": "314.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "G78 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://adventuresindeepspace.com/gcm31.htm"
+  },
+  "G213": {
+    "file": "315.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "G213 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://adventuresindeepspace.com/gcm31.htm"
+  },
+  "G280": {
+    "file": "316.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "G280 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://adventuresindeepspace.com/gcm31.htm"
+  },
+  "G35": {
+    "file": "317.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "G35 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://adventuresindeepspace.com/gcm31.htm"
+  },
+  "G52": {
+    "file": "318.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "G52 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://adventuresindeepspace.com/gcm31.htm"
+  },
+  "G64": {
+    "file": "319.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "G64 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://adventuresindeepspace.com/gcm31.htm"
+  },
+  "G73": {
+    "file": "320.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "G73 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://adventuresindeepspace.com/gcm31.htm"
+  },
+  "Hubble’s Variable Number One": {
+    "file": "321.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Hubble’s Variable Number One in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://science.nasa.gov/asset/hubble/m31-cepheid-variable-star-v1/"
+  },
+  "AE Andromedae": {
+    "file": "322.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "AE Andromedae in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://uisacad5.uis.edu/~jmart5/M31M33photcat/lbv_index.html"
+  },
+  "AF Andromedae": {
+    "file": "323.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "AF Andromedae in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://uisacad5.uis.edu/~jmart5/M31M33photcat/lbv_index.html"
+  },
+  "Var 15": {
+    "file": "324.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Var 15 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://uisacad5.uis.edu/~jmart5/M31M33photcat/lbv_index.html"
+  },
+  "Var A-1": {
+    "file": "325.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Var A-1 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://uisacad5.uis.edu/~jmart5/M31M33photcat/lbv_index.html"
+  },
+  "S Andromedae": {
+    "file": "326.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "S Andromedae in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://science.nasa.gov/asset/hubble/m31-cepheid-variable-star-v1/"
+  },
+  "NGC 206": {
+    "file": "327.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 206 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://science.nasa.gov/asset/hubble/m31-cepheid-variable-star-v1/"
+  },
+  "Observable Universe": {
+    "file": "328.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • WMAP sky colors courtesy NASA",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1807.06209"
+  },
+  "Cosmic Web": {
+    "file": "329.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • WMAP sky colors courtesy NASA",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1807.06209"
+  },
+  "Local Group": {
+    "file": "330.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1409.0880"
+  },
+  "Laniakea Supercluster": {
+    "file": "331.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1409.0880"
+  },
+  "Virgo Supercluster": {
+    "file": "332.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1409.0880"
+  },
+  "Shapley Supercluster": {
+    "file": "333.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1407.4628"
+  },
+  "Perseus-Pisces Supercluster": {
+    "file": "334.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2105.14051"
+  },
+  "Coma Supercluster": {
+    "file": "335.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1805.09029"
+  },
+  "Hercules Supercluster": {
+    "file": "336.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/astro-ph/0508471"
+  },
+  "Horologium-Reticulum Supercluster": {
+    "file": "337.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/astro-ph/0512169"
+  },
+  "Corona Borealis Supercluster": {
+    "file": "338.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2103.02326"
+  },
+  "Saraswati Supercluster": {
+    "file": "339.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1707.01368"
+  },
+  "Vela Supercluster": {
+    "file": "340.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1611.04615"
+  },
+  "Sloan Great Wall": {
+    "file": "341.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/astro-ph/0310571"
+  },
+  "CfA2 Great Wall": {
+    "file": "342.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/astro-ph/0508471"
+  },
+  "South Pole Wall": {
+    "file": "343.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2007.04414"
+  },
+  "BOSS Great Wall": {
+    "file": "344.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1602.08457"
+  },
+  "Huge-LQG": {
+    "file": "345.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1603.03260"
+  },
+  "Giant Arc": {
+    "file": "346.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2505.11072"
+  },
+  "Big Ring": {
+    "file": "347.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2402.07591"
+  },
+  "Hercules-Corona Borealis Great Wall": {
+    "file": "348.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2504.05354"
+  },
+  "Giant GRB Ring": {
+    "file": "349.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1710.01621"
+  },
+  "King Ghidorah Supercluster": {
+    "file": "350.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2211.11970"
+  },
+  "Great Attractor": {
+    "file": "351.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/astro-ph/0603692"
+  },
+  "Dipole Repeller": {
+    "file": "352.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1702.02483"
+  },
+  "Boötes Void": {
+    "file": "353.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://articles.adsabs.harvard.edu/pdf/1987ApJ...314..493K"
+  },
+  "Local Void": {
+    "file": "354.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/0708.0864"
+  },
+  "KBC Void": {
+    "file": "355.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1801.01890"
+  },
+  "Eridanus Supervoid": {
+    "file": "356.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1511.09008"
+  },
+  "Northern Local Supervoid": {
+    "file": "357.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/astro-ph/9503044"
+  },
+  "Southern Local Supervoid": {
+    "file": "358.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2507.06866"
+  },
+  "Sculptor Void": {
+    "file": "359.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/astro-ph/9908004"
+  },
+  "Canes Venatici Void": {
+    "file": "360.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/0608448"
+  },
+  "Cosmic Microwave Background": {
+    "file": "361.jpg",
+    "kind": "Microwave map",
+    "credit": "NASA / WMAP Science Team",
+    "caption": "Nine-year WMAP sky, shown in a Mollweide projection.",
+    "source": "https://science.nasa.gov/mission/wmap/wmap-overview/"
+  },
+  "CMB Cold Spot": {
+    "file": "362.jpg",
+    "kind": "Microwave map",
+    "credit": "NASA / WMAP Science Team • locator by Meridian",
+    "caption": "Approximate direction of the Cold Spot in the WMAP sky.",
+    "source": "https://science.nasa.gov/mission/wmap/wmap-overview/"
+  },
+  "Whirlpool Galaxy": {
+    "file": "363.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Whirlpool Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?M51"
+  },
+  "Pinwheel Galaxy": {
+    "file": "364.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Pinwheel Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?M101"
+  },
+  "Sombrero Galaxy": {
+    "file": "365.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Sombrero Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?M104"
+  },
+  "Black Eye Galaxy": {
+    "file": "366.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Black Eye Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?M64"
+  },
+  "Bode's Galaxy": {
+    "file": "367.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Bode's Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?M81"
+  },
+  "Southern Pinwheel Galaxy": {
+    "file": "368.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Southern Pinwheel Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?M83"
+  },
+  "Sculptor Galaxy": {
+    "file": "369.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Sculptor Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%20253"
+  },
+  "Sunflower Galaxy": {
+    "file": "370.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Sunflower Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?M63"
+  },
+  "NGC 1300": {
+    "file": "371.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 1300 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%201300"
+  },
+  "NGC 1365": {
+    "file": "372.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 1365 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%201365"
+  },
+  "Fireworks Galaxy": {
+    "file": "373.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Fireworks Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%206946"
+  },
+  "Rubin's Galaxy": {
+    "file": "374.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Rubin's Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?UGC%202885"
+  },
+  "Condor Galaxy": {
+    "file": "375.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Condor Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%206872"
+  },
+  "M87": {
+    "file": "376.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "M87 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?M87"
+  },
+  "IC 1101": {
+    "file": "377.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "IC 1101 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?IC%201101"
+  },
+  "Messier 49": {
+    "file": "378.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Messier 49 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?M49"
+  },
+  "Messier 60": {
+    "file": "379.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Messier 60 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?M60"
+  },
+  "NGC 4889": {
+    "file": "380.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 4889 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%204889"
+  },
+  "NGC 4874": {
+    "file": "381.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 4874 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%204874"
+  },
+  "NGC 1277": {
+    "file": "382.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 1277 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://arxiv.org/abs/1601.05151"
+  },
+  "NGC 1600": {
+    "file": "383.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 1600 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%201600"
+  },
+  "Holmberg 15A": {
+    "file": "384.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1907.10608"
+  },
+  "ESO 325-G004": {
+    "file": "385.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "ESO 325-G004 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?ESO%20325-G004"
+  },
+  "Cartwheel Galaxy": {
+    "file": "386.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Cartwheel Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Cartwheel%20Galaxy"
+  },
+  "Antennae Galaxies": {
+    "file": "387.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Antennae Galaxies in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%204038"
+  },
+  "Tadpole Galaxy": {
+    "file": "388.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Tadpole Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?UGC%2010214"
+  },
+  "Hoag's Object": {
+    "file": "389.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Hoag's Object in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Hoag%27s%20Object"
+  },
+  "Cigar Galaxy": {
+    "file": "390.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Cigar Galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?M82"
+  },
+  "Centaurus A": {
+    "file": "391.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Centaurus A in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%205128"
+  },
+  "NGC 6240": {
+    "file": "392.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 6240 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%206240"
+  },
+  "The Mice Galaxies": {
+    "file": "393.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "The Mice Galaxies in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%204676"
+  },
+  "Arp 220": {
+    "file": "394.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Arp 220 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Arp%20220"
+  },
+  "Stephan's Quintet": {
+    "file": "395.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Stephan's Quintet in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?HCG%2092"
+  },
+  "NGC 1427A": {
+    "file": "396.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 1427A in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%201427A"
+  },
+  "Jellyfish galaxy": {
+    "file": "397.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Jellyfish galaxy in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?ESO%20137-001"
+  },
+  "2MASX J23453268-0449256": {
+    "file": "398.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "2MASX J23453268-0449256 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?2MASX%20J23453268-0449256"
+  },
+  "Malin 1": {
+    "file": "399.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Malin 1 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Malin%201"
+  },
+  "GN-z11": {
+    "file": "400.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2306.09142"
+  },
+  "JADES-GS-z14-0": {
+    "file": "401.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2405.18462"
+  },
+  "JADES-GS-z13-0": {
+    "file": "402.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2212.04480"
+  },
+  "Maisie's Galaxy": {
+    "file": "403.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2303.14123"
+  },
+  "MACS0647-JD": {
+    "file": "404.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1211.3663"
+  },
+  "Sunrise Arc": {
+    "file": "405.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2205.00991"
+  },
+  "TON 618": {
+    "file": "406.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "TON 618 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?TON%20618"
+  },
+  "3C 273": {
+    "file": "407.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "3C 273 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?3C%20273"
+  },
+  "3C 279": {
+    "file": "408.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "3C 279 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?3C%20279"
+  },
+  "ULAS J1120+0641": {
+    "file": "409.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1106.6088"
+  },
+  "ULAS J1342+0928": {
+    "file": "410.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1712.01860"
+  },
+  "J0313-1806": {
+    "file": "411.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2101.03179"
+  },
+  "J0529-4351": {
+    "file": "412.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://www.nature.com/articles/s41550-024-02195-x"
+  },
+  "SMSS J215728.21-360215.1": {
+    "file": "413.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "SMSS J215728.21-360215.1 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?SMSS%20J215728.21-360215.1"
+  },
+  "APM 08279+5255": {
+    "file": "414.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "APM 08279+5255 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?APM%2008279%2B5255"
+  },
+  "S5 0014+81": {
+    "file": "415.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "S5 0014+81 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?S5%200014%2B81"
+  },
+  "OJ 287": {
+    "file": "416.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "OJ 287 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?OJ%20287"
+  },
+  "PKS 2155-304": {
+    "file": "417.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "PKS 2155-304 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?PKS%202155-304"
+  },
+  "Markarian 421": {
+    "file": "418.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Markarian 421 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Markarian%20421"
+  },
+  "Markarian 501": {
+    "file": "419.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Markarian 501 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Markarian%20501"
+  },
+  "Virgo Cluster": {
+    "file": "420.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Virgo Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Virgo%20Cluster"
+  },
+  "Coma Cluster": {
+    "file": "421.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Coma Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Abell%201656"
+  },
+  "Fornax Cluster": {
+    "file": "422.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Fornax Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Fornax%20Cluster"
+  },
+  "Perseus Cluster": {
+    "file": "423.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Perseus Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Abell%20426"
+  },
+  "Centaurus Cluster": {
+    "file": "424.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Centaurus Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Abell%203526"
+  },
+  "Norma Cluster": {
+    "file": "425.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Norma Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Abell%203627"
+  },
+  "Phoenix Cluster": {
+    "file": "426.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Phoenix Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?SPT-CL%20J2344-4243"
+  },
+  "Bullet Cluster": {
+    "file": "427.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Bullet Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?1E%200657-56"
+  },
+  "Pandora's Cluster": {
+    "file": "428.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Pandora's Cluster in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Abell%202744"
+  },
+  "El Gordo": {
+    "file": "429.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "El Gordo in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?ACT-CL%20J0102-4915"
+  },
+  "Abell 1689": {
+    "file": "430.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Abell 1689 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Abell%201689"
+  },
+  "Abell 2029": {
+    "file": "431.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Abell 2029 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Abell%202029"
+  },
+  "Abell 2199": {
+    "file": "432.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Abell 2199 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Abell%202199"
+  },
+  "Abell 2261": {
+    "file": "433.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Abell 2261 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Abell%202261"
+  },
+  "Abell 370": {
+    "file": "434.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Abell 370 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Abell%20370"
+  },
+  "Abell 520": {
+    "file": "435.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Abell 520 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Abell%20520"
+  },
+  "Abell 2218": {
+    "file": "436.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Abell 2218 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Abell%202218"
+  },
+  "SMACS 0723": {
+    "file": "437.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?SMACS%20J0723.3-7327"
+  },
+  "MACS J0416": {
+    "file": "438.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "MACS J0416 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?MACS%20J0416.1-2403"
+  },
+  "MACS J1149": {
+    "file": "439.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "MACS J1149 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?MACS%20J1149.5%2B2223"
+  },
+  "NGC 1399": {
+    "file": "440.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 1399 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%201399"
+  },
+  "NGC 4696": {
+    "file": "441.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 4696 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%204696"
+  },
+  "NGC 6166": {
+    "file": "442.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 6166 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%206166"
+  },
+  "NGC 1275": {
+    "file": "443.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "NGC 1275 in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?NGC%201275"
+  },
+  "Einstein Cross": {
+    "file": "444.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?QSO%202237%2B0305"
+  },
+  "Cosmic Horseshoe": {
+    "file": "445.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/0706.2326"
+  },
+  "Twin Quasar": {
+    "file": "446.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?QSO%200957%2B561"
+  },
+  "Sunburst Arc": {
+    "file": "447.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Sunburst%20Arc"
+  },
+  "Cosmic Eye": {
+    "file": "448.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Cosmic%20Eye"
+  },
+  "MACS J1149 Lensed Star 1": {
+    "file": "449.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1710.00148"
+  },
+  "Earendel": {
+    "file": "450.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2208.09007"
+  },
+  "Supernova Refsdal": {
+    "file": "451.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?SN%20Refsdal"
+  },
+  "SS 433": {
+    "file": "452.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?SS%20433"
+  },
+  "SN 1987A": {
+    "file": "453.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?SN%201987A"
+  },
+  "SN 2006gy": {
+    "file": "454.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?SN%202006gy"
+  },
+  "SN 2016aps": {
+    "file": "455.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?SN%202016aps"
+  },
+  "GRB 221009A": {
+    "file": "456.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?GRB%20221009A"
+  },
+  "GRB 090423": {
+    "file": "457.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?GRB%20090423"
+  },
+  "FRB 121102": {
+    "file": "458.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?FRB%20121102"
+  },
+  "FRB 180916": {
+    "file": "459.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?FRB%20180916"
+  },
+  "Alcyoneus": {
+    "file": "460.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2202.05427"
+  },
+  "Porphyrion": {
+    "file": "461.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://www.nature.com/articles/s41586-024-07879-y"
+  },
+  "Cygnus A": {
+    "file": "462.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Cygnus A in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Cygnus%20A"
+  },
+  "Hercules A": {
+    "file": "463.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator • model",
+    "caption": "Hercules A in the simulation. Colors and apparent sizes are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Hercules%20A"
+  },
+  "J1420-0545": {
+    "file": "464.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/0808.2742"
+  },
+  "Comet Galaxy": {
+    "file": "465.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://www.spitzer.caltech.edu/image/sig07-004-comet-galaxy-in-abell-2667"
+  },
+  "Abell 2667": {
+    "file": "466.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/SNV?Abell%202667"
+  },
+  "Centaurus A radio lobes": {
+    "file": "467.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://www.nasa.gov/universe/radio-telescopes-capture-best-ever-snapshot-of-black-hole-jets/"
+  },
+  "M87*": {
+    "file": "468.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1906.11241"
+  },
+  "Holmberg 15A black hole": {
+    "file": "469.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1907.10608"
+  },
+  "NGC 4889 black hole": {
+    "file": "470.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1112.1078"
+  },
+  "NGC 1600 black hole": {
+    "file": "471.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1604.01400"
+  },
+  "NGC 1277 black hole": {
+    "file": "472.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/1601.05151"
+  },
+  "Centaurus A black hole": {
+    "file": "473.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://www.nasa.gov/universe/radio-telescopes-capture-best-ever-snapshot-of-black-hole-jets/"
+  },
+  "Phoenix A black hole": {
+    "file": "474.jpg",
+    "kind": "3D illustration",
+    "credit": "Meridian • educational model",
+    "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
+    "source": "https://arxiv.org/abs/2502.08619"
+  }
+}

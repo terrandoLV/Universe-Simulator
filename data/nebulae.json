@@ -1,0 +1,335 @@
+[
+  {
+    "name": "Orion Nebula",
+    "category": "Nebulae",
+    "classification": "Emission nebula",
+    "location": "Orion",
+    "distance": 1344,
+    "size": "24 ly across",
+    "xyz": [
+      27808.72701699684,
+      614.9213894930144,
+      -446.0180337785632
+    ],
+    "zoom": 56.400000000000006,
+    "text": "The hazy patch below Orion’s Belt is a nearby stellar nursery. Four bright members of the Trapezium cluster illuminate the visible cavity. Behind it lies a much larger reservoir of cold molecular gas.\n\nNicolas-Claude Fabri de Peiresc recorded a telescopic observation in 1610. Hubble later revealed tiny silhouettes of dusty disks surrounding young stars against this bright backdrop.\n\nA cloud begins to glow when energetic starlight frees electrons from atoms. As the electrons fall back into bound states they give off specific colors. Hydrogen contributes a strong red line. Dark patches can be cooler material in front of a much brighter region.",
+    "aliases": [
+      "M42",
+      "NGC 1976",
+      "Great Orion Nebula"
+    ],
+    "ra": 83.822,
+    "dec": -5.391,
+    "span": 24,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Eagle Nebula",
+    "category": "Nebulae",
+    "classification": "Star-forming complex",
+    "location": "Serpens",
+    "distance": 7000,
+    "size": "70 ly across",
+    "xyz": [
+      20004.761816213646,
+      -2040.6931335453035,
+      96.73259032976357
+    ],
+    "zoom": 164.5,
+    "text": "The famous Pillars of Creation are just one part of this region. Their dense tips shield gas behind them from the radiation of hot cluster stars. Some small globules shelter objects that are still growing.\n\nJean-Philippe de Chéseaux noted the cluster in the 1740s. Charles Messier later described the surrounding haze. Infrared cameras can peer deeper into the pillars.\n\nUltraviolet light can have two effects. It heats exposed gas until it flows away, but the pressure of that flow can also squeeze a denser pocket. Observations of newly forming stars help researchers test which process wins in different parts of a pillar.",
+    "aliases": [
+      "M16",
+      "NGC 6611",
+      "Pillars of Creation",
+      "IC 4703"
+    ],
+    "ra": 274.7,
+    "dec": -13.81,
+    "span": 70,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Carina Nebula",
+    "category": "Nebulae",
+    "classification": "Star-forming complex",
+    "location": "Carina",
+    "distance": 7500,
+    "size": "300 ly across",
+    "xyz": [
+      24436.73837634452,
+      7149.482227212567,
+      -112.02993531341986
+    ],
+    "zoom": 705.0,
+    "text": "Several generations of massive stars share this immense southern complex. Winds excavate cavities and expose pillars of denser material. One prominent resident, Eta Carinae, ejected a pair of expanding lobes during a historic eruption.\n\nNicolas-Louis de Lacaille cataloged the region in the eighteenth century. The bright edges of clouds show where radiation is eating into cooler gas.\n\nCompare Carina with the Orion Nebula. The bright region in Carina extends across a much larger physical distance, yet it is also much farther away. Estimating how much sky either cloud covers requires dividing its width by its distance.",
+    "aliases": [
+      "NGC 3372",
+      "Eta Carinae Nebula"
+    ],
+    "ra": 161.0,
+    "dec": -59.87,
+    "span": 300,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Crab Nebula",
+    "category": "Nebulae",
+    "classification": "Pulsar wind nebula",
+    "location": "Taurus",
+    "distance": 6500,
+    "size": "11 ly across",
+    "xyz": [
+      33146.44913163877,
+      513.8944615175681,
+      -655.1382076578109
+    ],
+    "zoom": 25.85,
+    "text": "In 1054 observers in East Asia recorded a brilliant guest star. Its remains include a neutron star rotating about thirty times a second. A wind of fast particles from that pulsar powers the blue interior.\n\nJohn Bevis observed the nebula in 1731. Charles Messier later made it the first entry in his list of objects easily mistaken for comets.\n\nA supernova launches a shock wave that sweeps into surrounding gas. Faster shocks can heat the gas enough to emit X-rays. Optical filaments often mark places where the moving material meets denser gas and cools. Their apparent motion helps measure the expansion.",
+    "aliases": [
+      "M1",
+      "NGC 1952",
+      "Taurus A"
+    ],
+    "ra": 83.633,
+    "dec": 22.014,
+    "span": 11,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Horsehead Nebula",
+    "category": "Nebulae",
+    "classification": "Dark nebula",
+    "location": "Orion",
+    "distance": 1375,
+    "size": "3 ly across",
+    "xyz": [
+      27873.458801343673,
+      596.7569204933219,
+      -396.86347691678907
+    ],
+    "zoom": 7.050000000000001,
+    "text": "A pillar of cold gas and dust stands in front of the glowing sheet IC 434. Its silhouette resembles a horse viewed in profile. The dark core blocks visible light much more efficiently than infrared radiation.\n\nWilliamina Fleming identified this feature on a photographic plate in 1888. The colored haze in this model represents the illuminated background around the dark notch.\n\nThe silhouette depends on viewpoint. A cloud with little light of its own is easy to see in front of glowing gas. Move the bright background out of alignment and an observer could miss the cloud entirely. The model uses a dark patch to demonstrate this effect.",
+    "aliases": [
+      "Barnard 33",
+      "B33",
+      "IC 434 silhouette"
+    ],
+    "ra": 85.245,
+    "dec": -2.458,
+    "span": 3,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Lagoon Nebula",
+    "category": "Nebulae",
+    "classification": "Emission nebula",
+    "location": "Sagittarius",
+    "distance": 4100,
+    "size": "110 ly across",
+    "xyz": [
+      22623.120746427576,
+      -426.5295614935681,
+      -84.4279775176651
+    ],
+    "zoom": 258.5,
+    "text": "A long dark channel divides the bright areas of this cloud. Near its center lies the compact Hourglass region, where intense radiation is sculpting the surrounding material. Nearby NGC 6530 contains many young stars.\n\nGiovanni Battista Hodierna recorded the region in the seventeenth century. Small dark knots called Bok globules are especially dense pockets of gas and dust.\n\nTo form a star, a dense clump must overcome the support of its own gas pressure and other forces. Cooling helps. As the particles lose energy, the gas can contract further under its own gravity and bring more mass into a small space.",
+    "aliases": [
+      "M8",
+      "NGC 6523"
+    ],
+    "ra": 270.925,
+    "dec": -24.38,
+    "span": 110,
+    "source": "Deep sky"
+  },
+  {
+    "name": "North America Nebula",
+    "category": "Nebulae",
+    "classification": "Emission nebula",
+    "location": "Cygnus",
+    "distance": 2600,
+    "size": "100 ly across",
+    "xyz": [
+      26498.984619392515,
+      -2591.798168008745,
+      -46.63768384187889
+    ],
+    "zoom": 235.0,
+    "text": "A foreground cloud carves a shape like the Gulf of Mexico into this luminous field. The neighboring Pelican Nebula belongs to the same broad complex. Their apparent division owes much to dust along the line of sight.\n\nWilliam Herschel observed the nebulosity in 1786. Wide photographic surveys made the continental outline particularly easy to recognize.\n\nA familiar outline on a photograph can have an unfamiliar cause. Compare the Great Rift. In both cases a dark edge can describe the shape of the foreground dust just as strongly as the shape of the bright material beyond it.",
+    "aliases": [
+      "NGC 7000",
+      "Caldwell 20"
+    ],
+    "ra": 314.8,
+    "dec": 44.35,
+    "span": 100,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Rosette Nebula",
+    "category": "Nebulae",
+    "classification": "Emission nebula",
+    "location": "Monoceros",
+    "distance": 5200,
+    "size": "130 ly across",
+    "xyz": [
+      31358.37063333681,
+      2303.092719078945,
+      -188.00789608317268
+    ],
+    "zoom": 305.5,
+    "text": "The apparent hole in the flower-shaped Rosette surrounds a young open cluster. Winds and energetic light from these stars have cleared much of the central gas. Dense knots persist around the rim.\n\nJohn Flamsteed recorded the central cluster in the late seventeenth century. Other observers mapped separate pieces of nebulosity, which explains the many catalog numbers associated with one complex.\n\nA hollow shell can look like a ring. Through its middle the eye crosses two thin layers. Near the edge the line of sight follows the gas for much farther. The extra emitting material along that path makes the rim appear brighter.",
+    "aliases": [
+      "NGC 2237",
+      "Caldwell 49",
+      "NGC 2244"
+    ],
+    "ra": 97.98,
+    "dec": 4.94,
+    "span": 130,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Cygnus Loop",
+    "category": "Nebulae",
+    "classification": "Supernova remnant",
+    "location": "Cygnus",
+    "distance": 2400,
+    "size": "130 ly across",
+    "xyz": [
+      26045.213868775212,
+      -2281.1338976453076,
+      -357.32794999682466
+    ],
+    "zoom": 305.5,
+    "text": "The Veil Nebula is the visible lacework of a much larger expanding shell. Its eastern and western arcs look separate in a telescope but belong to the same explosion thousands of years ago.\n\nWilliam Herschel observed the filaments in 1784. Looking along the edge of a thin sheet piles up more emission than looking straight through its face.\n\nCompare the Crab Nebula. Both record stellar explosions, but the visible patterns have different power sources. The Loop shines along a shock running through surrounding gas. Much of the Crab’s inner glow comes from particles supplied by a rapidly spinning stellar remnant.",
+    "aliases": [
+      "Veil Nebula",
+      "NGC 6960",
+      "NGC 6992",
+      "Witch's Broom"
+    ],
+    "ra": 312.75,
+    "dec": 30.67,
+    "span": 130,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Tarantula Nebula",
+    "category": "Nebulae",
+    "classification": "Giant star-forming complex",
+    "location": "Dorado · Large Magellanic Cloud",
+    "distance": 163000,
+    "size": "1,000 ly across",
+    "xyz": [
+      3889.818067099757,
+      136837.68760660855,
+      -85581.2061813722
+    ],
+    "zoom": 2350.0,
+    "text": "In another galaxy, a web of glowing filaments surrounds the crowded cluster R136. Several extraordinarily massive stars pour energy into this complex. Its size dwarfs the familiar Orion Nebula.\n\nLacaille recognized its nebulous nature in the eighteenth century. Modern images show overlapping cavities where winds and past stellar explosions have pushed material into thin shells.\n\nTry traveling to R136 and then to the individual star R136a1. The overall complex, its central cluster and one exceptionally powerful member occupy progressively smaller scales. Even in our neighboring galaxy, a bright point in a modest telescope can contain many distinct light sources.",
+    "aliases": [
+      "30 Doradus",
+      "NGC 2070",
+      "Caldwell 103",
+      "Tarantula",
+      "30 Dor"
+    ],
+    "ra": 84.68,
+    "dec": -69.1,
+    "span": 1000,
+    "source": "Deep sky"
+  },
+  {
+    "name": "California Nebula",
+    "category": "Nebulae",
+    "classification": "Emission nebula",
+    "location": "Perseus",
+    "distance": 1000,
+    "size": "100 ly across",
+    "xyz": [
+      27619.16764307131,
+      -329.8689400466804,
+      -215.2146049492194
+    ],
+    "zoom": 235.0,
+    "text": "A long ridge of faint red light resembles the coastline of California in photographs. The nearby hot star Xi Persei supplies much of the energy needed to keep the hydrogen glowing.\n\nEdward Barnard discovered this broad nebula in 1884. Its light is spread over such a large patch of sky that it can be hard to see through a telescope.\n\nThe human eye loses much of its sensitivity to red light in dim conditions. A camera can accumulate red photons over many minutes. That gives it an advantage when recording hydrogen emission from diffuse clouds that spread their light across a wide field.",
+    "aliases": [
+      "NGC 1499"
+    ],
+    "ra": 60.2,
+    "dec": 36.37,
+    "span": 100,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Trifid Nebula",
+    "category": "Nebulae",
+    "classification": "Emission and reflection nebula",
+    "location": "Sagittarius",
+    "distance": 5000,
+    "size": "40 ly across",
+    "xyz": [
+      21737.641042710908,
+      -611.7919739048308,
+      -26.535963866882042
+    ],
+    "zoom": 94.0,
+    "text": "Dust lanes divide the bright central region into three apparent lobes. Nearby blue light comes largely from starlight scattered by dust. Emission, reflection and absorption can all be studied in this small field.\n\nCharles Messier recorded the object in 1764. A narrow jet in one dense feature gives away the presence of a young star hidden within it.\n\nSpectra let astronomers tell these processes apart. A reflection carries much of the original pattern of the illuminating star. Glowing gas instead adds bright lines at particular wavelengths. Foreground dust tends to remove more blue than red light from a background source.",
+    "aliases": [
+      "M20",
+      "NGC 6514"
+    ],
+    "ra": 270.66,
+    "dec": -23.03,
+    "span": 40,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Heart Nebula",
+    "category": "Nebulae",
+    "classification": "Emission nebula",
+    "location": "Cassiopeia",
+    "distance": 7500,
+    "size": "200 ly across",
+    "xyz": [
+      31977.449892062697,
+      -5327.600162536987,
+      123.28479335403347
+    ],
+    "zoom": 470.0,
+    "text": "The cluster Melotte 15 sits inside an enormous heart-shaped glow. Light and winds from young stars erode darker columns near the middle. The neighboring Soul is another part of a broad chain of star-forming regions.\n\nObservers first cataloged individual bright patches. One, NGC 896, was recorded by William Herschel in 1787, well before wide-field images showed the full outline.\n\nTry finding the Soul Nebula next. The two appear close together in a flat image. Comparing the adopted distances shows why identifying exact neighbors is harder than drawing a line across a photograph. The distances to extended clouds also have considerable uncertainties.",
+    "aliases": [
+      "IC 1805",
+      "Sh2-190"
+    ],
+    "ra": 38.2,
+    "dec": 61.47,
+    "span": 200,
+    "source": "Deep sky"
+  },
+  {
+    "name": "Soul Nebula",
+    "category": "Nebulae",
+    "classification": "Emission nebula",
+    "location": "Cassiopeia",
+    "distance": 6500,
+    "size": "100 ly across",
+    "xyz": [
+      31441.856545963834,
+      -4445.017387733018,
+      81.34443126310653
+    ],
+    "zoom": 235.0,
+    "text": "Two large cavities in the W5 region contain stars that have swept gas toward the edges. Infrared surveys show many very young stars near those edges. Compression may have helped some of the clouds collapse.\n\nRadio observers mapped this complex as W5. Spitzer later revealed embedded stellar groups that are difficult to detect in visible light.\n\nFinding young stars near an expanding boundary is a clue to triggered star formation. To test it, astronomers also need ages and motions. A young group might otherwise have formed in a dense region before the expanding gas ever reached it.",
+    "aliases": [
+      "IC 1848",
+      "W5",
+      "Sh2-199"
+    ],
+    "ra": 42.0,
+    "dec": 60.4,
+    "span": 100,
+    "source": "Deep sky"
+  }
+]

@@ -1,0 +1,197 @@
+{
+ "tours": [
+  [
+   "Earth to the observable horizon",
+   [
+    "Earth",
+    "Sun",
+    "Solar System",
+    "Milky Way",
+    "Local Group",
+    "Virgo Cluster",
+    "Laniakea Supercluster",
+    "Cosmic Web",
+    "Observable Universe"
+   ]
+  ],
+  [
+   "Extreme black holes",
+   [
+    "Sagittarius A*",
+    "M87*",
+    "NGC 4889 black hole",
+    "Holmberg 15A black hole",
+    "TON 618"
+   ]
+  ],
+  [
+   "The largest structures",
+   [
+    "Local Group",
+    "Virgo Cluster",
+    "Laniakea Supercluster",
+    "Sloan Great Wall",
+    "Giant Arc",
+    "Big Ring",
+    "Cosmic Web"
+   ]
+  ],
+  [
+   "The early universe",
+   [
+    "Milky Way",
+    "GN-z11",
+    "JADES-GS-z14-0",
+    "J0313-1806",
+    "Cosmic Microwave Background"
+   ]
+  ],
+  [
+   "The strangest places",
+   [
+    "Boötes Void",
+    "Great Attractor",
+    "Bullet Cluster",
+    "Einstein Cross",
+    "Hoag's Object",
+    "Porphyrion",
+    "CMB Cold Spot"
+   ]
+  ]
+ ],
+ "epochs": [
+  [
+   3.168808781402895e-8,
+   "Early hot universe",
+   "An expanding plasma filled space. The earliest stages shown here have no visible galaxies."
+  ],
+  [
+   0.000005703855806525211,
+   "Formation of atomic nuclei",
+   "As the plasma cooled, protons and neutrons combined into light nuclei."
+  ],
+  [
+   380000,
+   "Recombination",
+   "Electrons joined nuclei. Light could travel freely and became the microwave background."
+  ],
+  [
+   10000000,
+   "Cosmic Dark Ages",
+   "Neutral gas collected in growing concentrations of dark matter. No stars yet illuminated the sky."
+  ],
+  [
+   150000000,
+   "First stars",
+   "The first stars likely formed in small dense pockets of gas. Their exact dates remain uncertain."
+  ],
+  [
+   200000000,
+   "Cosmic dawn",
+   "Ultraviolet light began changing the gas around young stars."
+  ],
+  [
+   300000000,
+   "First galaxies",
+   "Small stellar systems grew through star formation and mergers."
+  ],
+  [
+   600000000,
+   "Reionization",
+   "Growing bubbles of ionized gas overlapped. These early eras span broad, overlapping intervals."
+  ],
+  [
+   3000000000,
+   "Growing clusters",
+   "Gravity drew more groups together along the filaments of the cosmic web."
+  ],
+  [
+   9200000000,
+   "Birth of the Solar System",
+   "Our Sun formed from material enriched by earlier generations of stars."
+  ],
+  [
+   13800000000,
+   "Today",
+   "Clusters and filaments surround underdense voids. Expansion continues between unbound structures."
+  ]
+ ],
+ "pairs": [
+  [
+   "Earth",
+   "Sun"
+  ],
+  [
+   "Sun",
+   "Betelgeuse"
+  ],
+  [
+   "Sagittarius A*",
+   "TON 618"
+  ],
+  [
+   "Solar System",
+   "TON 618"
+  ],
+  [
+   "Milky Way",
+   "Andromeda Galaxy"
+  ],
+  [
+   "Milky Way",
+   "IC 1101"
+  ],
+  [
+   "Local Group",
+   "Virgo Cluster"
+  ],
+  [
+   "Laniakea Supercluster",
+   "Sloan Great Wall"
+  ],
+  [
+   "Boötes Void",
+   "Laniakea Supercluster"
+  ],
+  [
+   "Milky Way",
+   "Observable Universe"
+  ],
+  [
+   "M87*",
+   "Holmberg 15A black hole"
+  ]
+ ],
+ "sizes": {
+  "Solar System": [
+   0.0009519129473395907,
+   "Neptune orbit diameter"
+  ],
+  "Sagittarius A*": [
+   0.00000268478225253231,
+   "Nonrotating horizon"
+  ],
+  "Milky Way": [
+   100000,
+   "Stellar disk"
+  ],
+  "Andromeda Galaxy": [
+   152000,
+   "Stellar disk"
+  ],
+  "Virgo Cluster": [
+   10110000,
+   "Approx. virial diameter"
+  ],
+  "IC 1101": [
+   1696000,
+   "Main body • major axis"
+  ]
+ },
+ "sources": [
+  "https://science.nasa.gov/mission/wmap/wmap-overview/",
+  "https://arxiv.org/abs/2607.15340",
+  "https://arxiv.org/abs/1807.06209",
+  "https://science.nasa.gov/universe/overview/"
+ ]
+}
