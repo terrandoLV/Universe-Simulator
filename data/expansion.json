@@ -1,0 +1,2300 @@
+[
+ {
+  "name": "WR 104",
+  "category": "Stars",
+  "classification": "Wolf–Rayet binary",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 270.184,
+  "dec": -23.619,
+  "distance": 8000.0,
+  "xyz": [
+   18748.3720104834,
+   -877.8990294828203,
+   -30.093260780254358
+  ],
+  "zoom": 0.45,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WR+104",
+  "size": "Uncertain",
+  "text": "Colliding stellar winds make a spiral of dust. The pinwheel records how the stars orbit each other.",
+  "temperature": "?"
+ },
+ {
+  "name": "WR 102",
+  "category": "Stars",
+  "classification": "Oxygen-rich Wolf–Rayet star",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 266.44,
+  "dec": -30.22,
+  "distance": 9500.0,
+  "xyz": [
+   17202.38608955428,
+   179.06202850233905,
+   -115.1815437751218
+  ],
+  "zoom": 0.45,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WR+102",
+  "size": "Uncertain",
+  "text": "A very hot stripped star exposes the products of nuclear burning. Its wind produces strong oxygen emission lines.",
+  "temperature": "?"
+ },
+ {
+  "name": "S Doradus",
+  "category": "Stars",
+  "classification": "Luminous blue variable",
+  "location": "Large Magellanic Cloud",
+  "parent": "Large Magellanic Cloud",
+  "ra": 79.24,
+  "dec": -69.25,
+  "distance": 163000.0,
+  "xyz": [
+   3095.7538711051893,
+   133770.02031194977,
+   -90096.7326330824
+  ],
+  "zoom": 0.45,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=S+Doradus",
+  "size": "Uncertain",
+  "text": "Its name defines a family of massive stars whose color and apparent brightness change during episodes of expansion.",
+  "temperature": "?"
+ },
+ {
+  "name": "Tabby's Star",
+  "category": "Stars",
+  "classification": "F star · KIC 8462852",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 301.565,
+  "dec": 44.457,
+  "distance": 1470.0,
+  "xyz": [
+   26447.409825240367,
+   -1438.1258140991733,
+   169.97748851832185
+  ],
+  "zoom": 0.45,
+  "aliases": [
+   "KIC 8462852"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Tabby's+Star",
+  "size": "Uncertain",
+  "text": "Kepler measured irregular dips in its light. Stronger dimming at shorter wavelengths points to dust in at least some events.",
+  "temperature": "?"
+ },
+ {
+  "name": "Methuselah Star",
+  "category": "Stars",
+  "classification": "Metal-poor subgiant · HD 140283",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 235.763,
+  "dec": -10.933,
+  "distance": 190.0,
+  "xyz": [
+   26542.099029662575,
+   10.174231687994245,
+   105.1844502365978
+  ],
+  "zoom": 0.45,
+  "aliases": [
+   "HD 140283"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Methuselah+Star",
+  "size": "Uncertain",
+  "text": "Its low iron abundance marks an early generation. Age estimates depend on its composition, distance and stellar evolution models.",
+  "temperature": "?"
+ },
+ {
+  "name": "Barnard's Star",
+  "category": "Stars",
+  "classification": "Red dwarf",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 269.45,
+  "dec": 4.693,
+  "distance": 5.96,
+  "xyz": [
+   26695.044809057043,
+   -2.9782500523176556,
+   1.448347107490388
+  ],
+  "zoom": 0.45,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Barnard's+Star",
+  "size": "Uncertain",
+  "text": "Its rapid apparent motion across the sky reflects both its nearby location and its velocity relative to the Sun.",
+  "temperature": "?"
+ },
+ {
+  "name": "Wolf 359",
+  "category": "Stars",
+  "classification": "Flare star",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 164.12,
+  "dec": 7.01,
+  "distance": 7.86,
+  "xyz": [
+   26701.91680312453,
+   3.9405516745281,
+   6.5251450775885935
+  ],
+  "zoom": 0.45,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Wolf+359",
+  "size": "Uncertain",
+  "text": "A faint neighbor with powerful magnetic flares. Most of its steady light emerges in the infrared.",
+  "temperature": "?"
+ },
+ {
+  "name": "Luyten's Star",
+  "category": "Stars",
+  "classification": "Red dwarf · GJ 273",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 111.85,
+  "dec": 5.225,
+  "distance": 12.35,
+  "xyz": [
+   26710.263403501052,
+   6.499373808860757,
+   2.223328286191446
+  ],
+  "zoom": 0.45,
+  "aliases": [
+   "GJ 273"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Luyten's+Star",
+  "size": "Uncertain",
+  "text": "Willem Luyten studied the proper motion of nearby stars. This cool dwarf lies in Canis Minor.",
+  "temperature": "?"
+ },
+ {
+  "name": "Cygnus X-1",
+  "category": "Black holes",
+  "classification": "Stellar black hole",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 299.59,
+  "dec": 35.2,
+  "distance": 7200.0,
+  "xyz": [
+   24398.871547043098,
+   -6811.49645756569,
+   385.1283627546165
+  ],
+  "zoom": 1.65,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cygnus+X-1",
+  "size": "Uncertain",
+  "text": "A blue supergiant supplies gas through a stellar wind. Hot material near the compact companion emits X-rays. The disk is a teaching illustration. Dormant Gaia black holes have no such bright visible disk."
+ },
+ {
+  "name": "Gaia BH1",
+  "category": "Black holes",
+  "classification": "Stellar black hole",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 262.17,
+  "dec": -0.58,
+  "distance": 1560.0,
+  "xyz": [
+   25330.9086246589,
+   -570.6277736981476,
+   483.29364749126535
+  ],
+  "zoom": 1.65,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Gaia+BH1",
+  "size": "Uncertain",
+  "text": "Gaia detected the motion of a Sun-like companion. Its orbit reveals a massive invisible partner. The disk is a teaching illustration. Dormant Gaia black holes have no such bright visible disk."
+ },
+ {
+  "name": "Gaia BH2",
+  "category": "Black holes",
+  "classification": "Stellar black hole",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 207.57,
+  "dec": -59.24,
+  "distance": 3800.0,
+  "xyz": [
+   24239.881153671064,
+   2890.3211010370874,
+   184.0086785937524
+  ],
+  "zoom": 1.65,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Gaia+BH2",
+  "size": "Uncertain",
+  "text": "A red giant follows an orbit around a dark companion. Combining astrometry with radial velocity reveals the mass. The disk is a teaching illustration. Dormant Gaia black holes have no such bright visible disk."
+ },
+ {
+  "name": "Gaia BH3",
+  "category": "Black holes",
+  "classification": "Stellar black hole",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 294.83,
+  "dec": 14.93,
+  "distance": 1926.0,
+  "xyz": [
+   25507.77945333346,
+   -1508.0906150113997,
+   -117.2555552604679
+  ],
+  "zoom": 1.65,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Gaia+BH3",
+  "size": "Uncertain",
+  "text": "The companion is poor in heavy elements. The inferred black hole mass is about 33 Suns. The disk is a teaching illustration. Dormant Gaia black holes have no such bright visible disk."
+ },
+ {
+  "name": "V404 Cygni",
+  "category": "Black holes",
+  "classification": "Stellar black hole",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 306.016,
+  "dec": 33.868,
+  "distance": 7800.0,
+  "xyz": [
+   24436.56430281871,
+   -7458.944940789729,
+   -284.60361924304686
+  ],
+  "zoom": 1.65,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V404+Cygni",
+  "size": "Uncertain",
+  "text": "Long periods of faint emission alternate with intense outbursts as gas accumulates and drains inward. The disk is a teaching illustration. Dormant Gaia black holes have no such bright visible disk."
+ },
+ {
+  "name": "GRO J1655-40",
+  "category": "Black holes",
+  "classification": "Stellar black hole",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 253.5,
+  "dec": -39.85,
+  "distance": 11000.0,
+  "xyz": [
+   16085.63257427188,
+   2848.40887528523,
+   470.9256999582857
+  ],
+  "zoom": 1.65,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=GRO+J1655-40",
+  "size": "Uncertain",
+  "text": "Radio observations show opposing jets. Projection can make a jet appear to cross the sky faster than light. The disk is a teaching illustration. Dormant Gaia black holes have no such bright visible disk."
+ },
+ {
+  "name": "A0620-00",
+  "category": "Black holes",
+  "classification": "Stellar black hole",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 95.686,
+  "dec": -0.345,
+  "distance": 3500.0,
+  "xyz": [
+   29712.70805773097,
+   1736.296096203743,
+   -398.5800107015021
+  ],
+  "zoom": 1.65,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=A0620-00",
+  "size": "Uncertain",
+  "text": "One of the nearest known X-ray binaries containing a black hole. It flared dramatically in 1975. The disk is a teaching illustration. Dormant Gaia black holes have no such bright visible disk."
+ },
+ {
+  "name": "GRS 1915+105",
+  "category": "Black holes",
+  "classification": "Stellar black hole",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 288.8,
+  "dec": 10.946,
+  "distance": 28000.0,
+  "xyz": [
+   7028.309394294629,
+   -19925.184190881384,
+   -107.81328196436161
+  ],
+  "zoom": 1.65,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=GRS+1915+105",
+  "size": "Uncertain",
+  "text": "This microquasar launches radio jets and shows complex changes in the inner accretion flow. The disk is a teaching illustration. Dormant Gaia black holes have no such bright visible disk."
+ },
+ {
+  "name": "Crab Pulsar",
+  "category": "Neutron stars",
+  "classification": "Radio pulsar",
+  "location": "Crab Nebula",
+  "parent": "Crab Nebula",
+  "ra": 83.633,
+  "dec": 22.014,
+  "distance": 6500.0,
+  "xyz": [
+   33146.44913163877,
+   513.8944615175681,
+   -655.1382076578109
+  ],
+  "zoom": 0.9,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Crab+Pulsar",
+  "size": "Uncertain",
+  "text": "The remnant of the supernova seen in 1054 spins roughly thirty times a second and powers the Crab Nebula. The rotating beams illustrate a lighthouse effect. Their display rate is slowed for clarity."
+ },
+ {
+  "name": "Vela Pulsar",
+  "category": "Neutron stars",
+  "classification": "Radio pulsar",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 128.84,
+  "dec": -45.18,
+  "distance": 960.0,
+  "xyz": [
+   26807.607184998677,
+   952.8072071686787,
+   -46.68104297322306
+  ],
+  "zoom": 0.9,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Vela+Pulsar",
+  "size": "Uncertain",
+  "text": "Small sudden increases in rotation rate called glitches offer clues to the interior of a neutron star. The rotating beams illustrate a lighthouse effect. Their display rate is slowed for clarity."
+ },
+ {
+  "name": "PSR B1919+21",
+  "category": "Neutron stars",
+  "classification": "Radio pulsar",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 290.43,
+  "dec": 21.79,
+  "distance": 2300.0,
+  "xyz": [
+   25405.956854094326,
+   -1896.3545982215824,
+   138.89411316078218
+  ],
+  "zoom": 0.9,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=PSR+B1919+21",
+  "size": "Uncertain",
+  "text": "Jocelyn Bell Burnell recognized its regular signal in 1967. It was the first pulsar discovered. The rotating beams illustrate a lighthouse effect. Their display rate is slowed for clarity."
+ },
+ {
+  "name": "PSR J0437-4715",
+  "category": "Neutron stars",
+  "classification": "Radio pulsar",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 69.316,
+  "dec": -47.25,
+  "distance": 510.0,
+  "xyz": [
+   26808.395292972444,
+   363.39802144008974,
+   -341.01662493464073
+  ],
+  "zoom": 0.9,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=PSR+J0437-4715",
+  "size": "Uncertain",
+  "text": "A nearby millisecond pulsar with a white dwarf companion. Its regular pulses contribute to timing experiments. The rotating beams illustrate a lighthouse effect. Their display rate is slowed for clarity."
+ },
+ {
+  "name": "Magnetar SGR 1806-20",
+  "category": "Neutron stars",
+  "classification": "Magnetar",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 272.16,
+  "dec": -20.41,
+  "distance": 28000.0,
+  "xyz": [
+   -874.7960667956177,
+   -4859.739558569329,
+   -116.4183495656441
+  ],
+  "zoom": 0.9,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Magnetar+SGR+1806-20",
+  "size": "Uncertain",
+  "text": "A giant flare in December 2004 affected the upper atmosphere of Earth from across the galaxy. The rotating beams illustrate a lighthouse effect. Their display rate is slowed for clarity."
+ },
+ {
+  "name": "Magnetar SGR 1935+2154",
+  "category": "Neutron stars",
+  "classification": "Magnetar",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 293.73,
+  "dec": 21.9,
+  "distance": 30000.0,
+  "xyz": [
+   10471.979877515783,
+   -25228.280712922628,
+   430.36639678602717
+  ],
+  "zoom": 0.9,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Magnetar+SGR+1935+2154",
+  "size": "Uncertain",
+  "text": "A bright radio burst in 2020 linked Galactic magnetars to the study of fast radio bursts. The rotating beams illustrate a lighthouse effect. Their display rate is slowed for clarity."
+ },
+ {
+  "name": "Pillars of Creation",
+  "category": "Nebulae",
+  "classification": "Star-forming dust pillars",
+  "location": "Eagle Nebula",
+  "parent": "Eagle Nebula",
+  "ra": 274.72,
+  "dec": -13.83,
+  "distance": 7000.0,
+  "xyz": [
+   20004.419197842617,
+   -2039.7200699533473,
+   93.48665665694853
+  ],
+  "zoom": 11.75,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Pillars+of+Creation",
+  "size": "Illustrative extent",
+  "text": "Dense columns in the Eagle Nebula shield gas from ultraviolet radiation. Erosion gradually exposes embedded stars.",
+  "span": 5.0
+ },
+ {
+  "name": "Butterfly Nebula",
+  "category": "Nebulae",
+  "classification": "Bipolar planetary nebula",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 258.4359583333333,
+  "dec": -37.10313888888889,
+  "distance": 3800.0,
+  "xyz": [
+   22964.151733365186,
+   691.7652536866433,
+   69.98971805996644
+  ],
+  "zoom": 7.050000000000001,
+  "aliases": [
+   "NGC6302"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Butterfly+Nebula",
+  "size": "Illustrative extent",
+  "text": "A very hot remnant illuminates two lobes of gas separated by a dusty waist.",
+  "span": 3.0
+ },
+ {
+  "name": "Cat's Eye Nebula",
+  "category": "Nebulae",
+  "classification": "Planetary nebula",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 269.639125,
+  "dec": 66.63319444444444,
+  "distance": 3300.0,
+  "xyz": [
+   27022.091988089833,
+   -2840.9929627711786,
+   1647.7304807174448
+  ],
+  "zoom": 2.35,
+  "aliases": [
+   "NGC6543"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cat's+Eye+Nebula",
+  "size": "Illustrative extent",
+  "text": "Concentric shells preserve evidence of repeated mass loss late in the life of a star.",
+  "span": 1.0
+ },
+ {
+  "name": "Helix Nebula",
+  "category": "Nebulae",
+  "classification": "Planetary nebula",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 337.4107083333334,
+  "dec": -20.837333333333333,
+  "distance": 650.0,
+  "xyz": [
+   26415.092646645735,
+   -208.22348138620504,
+   -545.8670001109516
+  ],
+  "zoom": 7.050000000000001,
+  "aliases": [
+   "NGC7293"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Helix+Nebula",
+  "size": "Illustrative extent",
+  "text": "Small knots with trailing tails survive inside an expanding shell around a white dwarf.",
+  "span": 3.0
+ },
+ {
+  "name": "Ring Nebula",
+  "category": "Nebulae",
+  "classification": "Planetary nebula",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 283.395875,
+  "dec": 33.02858333333333,
+  "distance": 2300.0,
+  "xyz": [
+   25692.62737885429,
+   -1991.6181906254312,
+   555.5694243539309
+  ],
+  "zoom": 3.055,
+  "aliases": [
+   "M57",
+   "NGC6720"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Ring+Nebula",
+  "size": "Illustrative extent",
+  "text": "M57 resembles a ring because we look through a thick shell of glowing gas nearly along its axis.",
+  "span": 1.3
+ },
+ {
+  "name": "Dumbbell Nebula",
+  "category": "Nebulae",
+  "classification": "Bipolar planetary nebula",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 299.90158333333335,
+  "dec": 22.721027777777778,
+  "distance": 1360.0,
+  "xyz": [
+   26038.636129225873,
+   -1185.1203402200294,
+   -87.67901557842691
+  ],
+  "zoom": 7.050000000000001,
+  "aliases": [
+   "M27",
+   "NGC6853"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Dumbbell+Nebula",
+  "size": "Illustrative extent",
+  "text": "M27 was the first planetary nebula identified by Charles Messier. The central star shed the glowing envelope.",
+  "span": 3.0
+ },
+ {
+  "name": "Pelican Nebula",
+  "category": "Nebulae",
+  "classification": "Emission nebula",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 312.75300000000004,
+  "dec": 44.4015,
+  "distance": 2000.0,
+  "xyz": [
+   26513.85502776584,
+   -1991.3140729734646,
+   4.279297194818254
+  ],
+  "zoom": 82.25,
+  "aliases": [
+   "IC5070"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Pelican+Nebula",
+  "size": "Illustrative extent",
+  "text": "Dust separates this nebula from the apparent outline of North America in Cygnus.",
+  "span": 35.0
+ },
+ {
+  "name": "Bubble Nebula",
+  "category": "Nebulae",
+  "classification": "Stellar wind bubble",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 350.19,
+  "dec": 61.212361111111115,
+  "distance": 7100.0,
+  "xyz": [
+   29386.72959446357,
+   -6571.956671815795,
+   29.488808437628542
+  ],
+  "zoom": 16.45,
+  "aliases": [
+   "NGC7635"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Bubble+Nebula",
+  "size": "Illustrative extent",
+  "text": "A powerful stellar wind pushes against denser surrounding gas to form a curved bright wall.",
+  "span": 6.999999999999999
+ },
+ {
+  "name": "Wizard Nebula",
+  "category": "Nebulae",
+  "classification": "Emission nebula",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 343.5,
+  "dec": 58.3,
+  "distance": 8000.0,
+  "xyz": [
+   29171.574345596786,
+   -7607.011948633917,
+   -157.12882682185665
+  ],
+  "zoom": 211.5,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Wizard+Nebula",
+  "size": "Illustrative extent",
+  "text": "The young cluster NGC 7380 lights the surrounding cloud and sculpts ridges in the gas.",
+  "span": 90.0
+ },
+ {
+  "name": "Elephant's Trunk Nebula",
+  "category": "Nebulae",
+  "classification": "Dark globule",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 324.75,
+  "dec": 57.5,
+  "distance": 2400.0,
+  "xyz": [
+   27087.091046354857,
+   -2363.3903370037506,
+   156.67366410271404
+  ],
+  "zoom": 47.0,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Elephant's+Trunk+Nebula",
+  "size": "Illustrative extent",
+  "text": "A long dark globule inside IC 1396 contains young stars hidden at visible wavelengths.",
+  "span": 20.0
+ },
+ {
+  "name": "Witch Head Nebula",
+  "category": "Nebulae",
+  "classification": "Reflection nebula",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 76.2,
+  "dec": -7.2,
+  "distance": 900.0,
+  "xyz": [
+   27414.49382594412,
+   364.74514357621325,
+   -407.994550066097
+  ],
+  "zoom": 117.5,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Witch+Head+Nebula",
+  "size": "Illustrative extent",
+  "text": "Dust reflects blue light from Rigel. Its spectrum carries the imprint of the illuminating star.",
+  "span": 50.0
+ },
+ {
+  "name": "Cassiopeia A",
+  "category": "Nebulae",
+  "classification": "Supernova remnant",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 350.85,
+  "dec": 58.815,
+  "distance": 11000.0,
+  "xyz": [
+   30770.598082477405,
+   -10210.932940116538,
+   -408.75389047587936
+  ],
+  "zoom": 23.5,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cassiopeia+A",
+  "size": "Illustrative extent",
+  "text": "An expanding shell contains elements manufactured by a massive star before and during its explosion.",
+  "span": 10.0
+ },
+ {
+  "name": "Tycho's Supernova Remnant",
+  "category": "Nebulae",
+  "classification": "Supernova remnant",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 6.34,
+  "dec": 64.14,
+  "distance": 9000.0,
+  "xyz": [
+   31211.193645855914,
+   -7784.59632188357,
+   221.7926787152154
+  ],
+  "zoom": 47.0,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Tycho's+Supernova+Remnant",
+  "size": "Illustrative extent",
+  "text": "Observers saw this supernova in 1572. Reflected light preserved a spectrum consistent with a Type Ia event.",
+  "span": 20.0
+ },
+ {
+  "name": "Kepler's Supernova Remnant",
+  "category": "Nebulae",
+  "classification": "Supernova remnant",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 262.67,
+  "dec": -21.49,
+  "distance": 20000.0,
+  "xyz": [
+   6903.251096911401,
+   -1564.3332146110924,
+   2375.2040794048667
+  ],
+  "zoom": 32.9,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Kepler's+Supernova+Remnant",
+  "size": "Illustrative extent",
+  "text": "Johannes Kepler studied the star seen in 1604. Today X-rays reveal shocked ejecta.",
+  "span": 13.999999999999998
+ },
+ {
+  "name": "SN 1006",
+  "category": "Nebulae",
+  "classification": "Supernova remnant",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 225.72,
+  "dec": -41.94,
+  "distance": 7200.0,
+  "xyz": [
+   20817.486391237806,
+   3736.506614981319,
+   1809.5723120106493
+  ],
+  "zoom": 141.0,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=SN+1006",
+  "size": "Illustrative extent",
+  "text": "Records from several continents describe the brilliant event. The marker shows the remnant.",
+  "span": 60.0
+ },
+ {
+  "name": "Westerlund 2",
+  "category": "Star clusters",
+  "classification": "Massive young cluster",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 156.0,
+  "dec": -57.76,
+  "distance": 20000.0,
+  "xyz": [
+   21770.753205256267,
+   19382.69962014988,
+   -116.10978101229028
+  ],
+  "zoom": 28.200000000000003,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Westerlund+2",
+  "size": "Illustrative extent",
+  "text": "A young cluster inside RCW 49 contains exceptionally hot massive stars.",
+  "span": 12.0
+ },
+ {
+  "name": "Quintuplet Cluster",
+  "category": "Star clusters",
+  "classification": "Massive young cluster",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 266.56,
+  "dec": -28.827,
+  "distance": 26000.0,
+  "xyz": [
+   700.1201500579773,
+   -74.35838998764235,
+   -26.805679345940145
+  ],
+  "zoom": 28.200000000000003,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Quintuplet+Cluster",
+  "size": "Illustrative extent",
+  "text": "Five bright infrared sources gave this cluster its name. The Pistol Star lies in the same stellar group.",
+  "span": 12.0
+ },
+ {
+  "name": "Messier 15",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 322.49325,
+  "dec": 12.166833333333333,
+  "distance": 35000.0,
+  "xyz": [
+   13563.634452863009,
+   -28187.24822136478,
+   -16059.730321675688
+  ],
+  "zoom": 411.25,
+  "aliases": [
+   "M15",
+   "NGC7078"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Messier+15",
+  "size": "Illustrative extent",
+  "text": "The extraordinary central density reflects the redistribution of energy through stellar encounters.",
+  "span": 175.0
+ },
+ {
+  "name": "Messier 22",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 279.10083333333336,
+  "dec": -23.903416666666665,
+  "distance": 10600.0,
+  "xyz": [
+   16348.22284222374,
+   -1805.5395759222663,
+   -1393.1031933474019
+  ],
+  "zoom": 235.0,
+  "aliases": [
+   "M22",
+   "NGC6656"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Messier+22",
+  "size": "Illustrative extent",
+  "text": "Near the rich Sagittarius star clouds, this globular contains chemically distinct stellar populations.",
+  "span": 100.0
+ },
+ {
+  "name": "Messier 3",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 205.54679166666665,
+  "dec": 28.375444444444444,
+  "distance": 33900.0,
+  "xyz": [
+   21783.380254450458,
+   -4459.375610676119,
+   33243.80873794006
+  ],
+  "zoom": 423.0,
+  "aliases": [
+   "M3",
+   "NGC5272"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Messier+3",
+  "size": "Illustrative extent",
+  "text": "Large numbers of RR Lyrae variables provide clocks for measuring stellar distances.",
+  "span": 180.0
+ },
+ {
+  "name": "Messier 5",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 229.64062500000003,
+  "dec": 2.082694444444445,
+  "distance": 24500.0,
+  "xyz": [
+   9965.355348287922,
+   -1129.8923588500516,
+   17858.471703352898
+  ],
+  "zoom": 387.75,
+  "aliases": [
+   "M5",
+   "NGC5904"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Messier+5",
+  "size": "Illustrative extent",
+  "text": "A rich halo cluster containing many evolved giants and short-period variables.",
+  "span": 165.0
+ },
+ {
+  "name": "Messier 67",
+  "category": "Star clusters",
+  "classification": "Open cluster",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 132.833875,
+  "dec": 11.811944444444444,
+  "distance": 2700.0,
+  "xyz": [
+   28561.583542351254,
+   1337.0679933809695,
+   1427.1495703375226
+  ],
+  "zoom": 58.75,
+  "aliases": [
+   "M67",
+   "NGC2682"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Messier+67",
+  "size": "Illustrative extent",
+  "text": "An unusually old open cluster lets astronomers compare many stars of roughly solar age.",
+  "span": 25.0
+ },
+ {
+  "name": "Wild Duck Cluster",
+  "category": "Star clusters",
+  "classification": "Open cluster",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 282.77495833333336,
+  "dec": -6.270027777777778,
+  "distance": 6200.0,
+  "xyz": [
+   21197.49484354065,
+   -2841.1327712528173,
+   -300.66855252213236
+  ],
+  "zoom": 54.050000000000004,
+  "aliases": [
+   "M11",
+   "NGC6705"
+  ],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Wild+Duck+Cluster",
+  "size": "Illustrative extent",
+  "text": "M11 is a dense open cluster whose brightest stars reminded observers of a flying flock.",
+  "span": 23.0
+ },
+ {
+  "name": "Central Molecular Zone",
+  "category": "Galactic structures",
+  "classification": "Galactic formation",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 266.4,
+  "dec": -29,
+  "distance": 26700,
+  "xyz": [
+   0.016645661780785304,
+   26.447623682297092,
+   -13.759465462425862
+  ],
+  "zoom": 2475.0,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Central+Molecular+Zone",
+  "size": "Uncertain",
+  "text": "An unusually dense reservoir of turbulent molecular gas surrounds the Galactic Center. The boundary is a schematic guide to the region. Its shape and depth are approximate.",
+  "axes": [
+   750.0,
+   360.0,
+   165.0
+  ]
+ },
+ {
+  "name": "Radcliffe Wave",
+  "category": "Galactic structures",
+  "classification": "Galactic formation",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 85,
+  "dec": -5,
+  "distance": 1300,
+  "xyz": [
+   27778.217236962348,
+   602.7499928762571,
+   -405.14199479076717
+  ],
+  "zoom": 14850.0,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Radcliffe+Wave",
+  "size": "Uncertain",
+  "text": "Nearby molecular clouds trace an undulating structure through the disk. The boundary is a schematic guide to the region. Its shape and depth are approximate.",
+  "axes": [
+   4500.0,
+   2160.0,
+   990.0
+  ]
+ },
+ {
+  "name": "Gould Belt",
+  "category": "Galactic structures",
+  "classification": "Galactic formation",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 83,
+  "dec": -5,
+  "distance": 500,
+  "xyz": [
+   27114.060452448823,
+   222.4749937130425,
+   -170.4664743573599
+  ],
+  "zoom": 4950.0,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Gould+Belt",
+  "size": "Uncertain",
+  "text": "A tilted arrangement of nearby young stars. Its interpretation as one physical ring is debated. The boundary is a schematic guide to the region. Its shape and depth are approximate.",
+  "axes": [
+   1500.0,
+   720.0,
+   330.0
+  ]
+ },
+ {
+  "name": "Orion Molecular Cloud Complex",
+  "category": "Galactic structures",
+  "classification": "Galactic formation",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 84,
+  "dec": -5,
+  "distance": 1350,
+  "xyz": [
+   27819.004276356063,
+   613.3876197821602,
+   -440.55085668216424
+  ],
+  "zoom": 495.0,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Orion+Molecular+Cloud+Complex",
+  "size": "Uncertain",
+  "text": "A network of gas and dust links multiple generations of young stars across Orion. The boundary is a schematic guide to the region. Its shape and depth are approximate.",
+  "axes": [
+   150.0,
+   72.0,
+   33.0
+  ]
+ },
+ {
+  "name": "Sagittarius B2",
+  "category": "Galactic structures",
+  "classification": "Galactic formation",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 266.83,
+  "dec": -28.38,
+  "distance": 26700,
+  "xyz": [
+   1.8235126623003453,
+   -311.73747789005876,
+   -13.853468663107849
+  ],
+  "zoom": 247.5,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Sagittarius+B2",
+  "size": "Uncertain",
+  "text": "An exceptionally rich molecular cloud near the nucleus contains complex organic molecules. The boundary is a schematic guide to the region. Its shape and depth are approximate.",
+  "axes": [
+   75.0,
+   36.0,
+   16.5
+  ]
+ },
+ {
+  "name": "Smith Cloud",
+  "category": "Galactic structures",
+  "classification": "Galactic formation",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 300,
+  "dec": 0,
+  "distance": 40500,
+  "xyz": [
+   -2823.727605090786,
+   -25607.683192384316,
+   -10622.90308146737
+  ],
+  "zoom": 18150.0,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Smith+Cloud",
+  "size": "Uncertain",
+  "text": "This high-velocity cloud is approaching the Galactic disk. Absorption lines reveal heavy elements. The boundary is a schematic guide to the region. Its shape and depth are approximate.",
+  "axes": [
+   5500.0,
+   2640.0,
+   1210.0
+  ]
+ },
+ {
+  "name": "Magellanic Stream",
+  "category": "Galactic structures",
+  "classification": "Galactic formation",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 20,
+  "dec": -60,
+  "distance": 180000,
+  "xyz": [
+   -17195.483224321026,
+   88347.6819338008,
+   -150558.53894516156
+  ],
+  "zoom": 297000.0,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Magellanic+Stream",
+  "size": "Uncertain",
+  "text": "Hydrogen stripped from the Magellanic Clouds forms a long trail with uncertain distances. The boundary is a schematic guide to the region. Its shape and depth are approximate.",
+  "axes": [
+   90000.0,
+   43200.0,
+   19800.0
+  ]
+ },
+ {
+  "name": "Galactic Warp",
+  "category": "Galactic structures",
+  "classification": "Galactic formation",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 0,
+  "dec": 0,
+  "distance": 26700,
+  "xyz": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "zoom": 173250.0,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Galactic+Warp",
+  "size": "Uncertain",
+  "text": "The outer disk bends above and below the inner plane. The guide encloses the outer disk. The boundary is a schematic guide to the region. Its shape and depth are approximate.",
+  "axes": [
+   52500.0,
+   25200.0,
+   11550.0
+  ]
+ },
+ {
+  "name": "Sagittarius Stellar Stream",
+  "category": "Galactic structures",
+  "classification": "Galactic formation",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 284,
+  "dec": -30,
+  "distance": 80000,
+  "xyz": [
+   -50449.62732784268,
+   -8305.653243566645,
+   -19466.66707245355
+  ],
+  "zoom": 247500.0,
+  "aliases": [],
+  "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Sagittarius+Stellar+Stream",
+  "size": "Uncertain",
+  "text": "Tides pull stars from a dwarf galaxy into a long trail around the Milky Way. The boundary is a schematic guide to the region. Its shape and depth are approximate.",
+  "axes": [
+   75000.0,
+   36000.0,
+   16500.0
+  ]
+ },
+ {
+  "name": "Milky Way",
+  "category": "Galaxies",
+  "classification": "Barred spiral",
+  "location": "Local Group",
+  "parent": "Local Group",
+  "ra": 266.4,
+  "dec": -29,
+  "distance": 26700,
+  "xyz": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "zoom": 165000.0,
+  "aliases": [
+   "Our Galaxy"
+  ],
+  "source": "https://science.nasa.gov/universe/galaxies/",
+  "size": "100,000 ly disk",
+  "text": "The Solar System lies between major spiral arms. Travel to the Sun to inspect a small part of this disk or compare its bar with the tilted disk of M31.",
+  "galaxy": true,
+  "facts": {
+   "Stars": "100–400 billion",
+   "Total mass": "About 1 trillion Suns",
+   "Nucleus": "Sagittarius A*"
+  }
+ },
+ {
+  "name": "Andromeda Galaxy",
+  "category": "Galaxies",
+  "classification": "Spiral · M31",
+  "location": "Local Group",
+  "parent": "Local Group",
+  "ra": 10.6847,
+  "dec": 41.269,
+  "distance": 2537000,
+  "xyz": [
+   1247967.2598135055,
+   -2018592.7919664527,
+   -932822.8234808625
+  ],
+  "zoom": 250800.0,
+  "aliases": [
+   "M31",
+   "NGC 224",
+   "Andromeda"
+  ],
+  "source": "https://science.nasa.gov/universe/galaxies/",
+  "size": "152,000 ly disk",
+  "text": "Dark dust lanes cut across a bright bulge. Blue associations trace a prominent ring about ten kiloparsecs from the nucleus. Cepheids here helped establish the distances to other galaxies.",
+  "galaxy": true,
+  "facts": {
+   "Stars": "Roughly a trillion",
+   "Total mass": "Order of a trillion Suns",
+   "Nucleus": "M31*"
+  },
+  "frame": [
+   [
+    0.6965243042979424,
+    0.09259286542527309,
+    0.7115338746363448
+   ],
+   [
+    -0.5887399207422668,
+    0.6406076842910432,
+    0.4929575037461573
+   ],
+   [
+    -0.41016971992067575,
+    -0.7622652793040822,
+    0.5007119378805095
+   ]
+  ]
+ },
+ {
+  "name": "Triangulum Galaxy",
+  "category": "Galaxies",
+  "classification": "Spiral · M33",
+  "location": "Local Group",
+  "parent": "Local Group",
+  "ra": 23.462,
+  "dec": 30.66,
+  "distance": 2730000,
+  "xyz": [
+   1635128.8847843916,
+   -1688417.1821282841,
+   -1419543.5678472875
+  ],
+  "zoom": 99000.0,
+  "aliases": [
+   "M33",
+   "Triangulum"
+  ],
+  "source": "https://science.nasa.gov/universe/galaxies/",
+  "size": "60,000 ly disk",
+  "text": "The third large spiral of the Local Group has a small central concentration and many bright star-forming complexes.",
+  "galaxy": true,
+  "facts": {
+   "Stars": "Tens of billions",
+   "Total mass": "Uncertain",
+   "Nucleus": "Unconfirmed"
+  }
+ },
+ {
+  "name": "Messier 32",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.675,
+  "dec": 40.865,
+  "distance": 2490000,
+  "xyz": [
+   1221157.0809279252,
+   -1976126.369301754,
+   -931824.4759936773
+  ],
+  "zoom": 13000,
+  "aliases": [
+   "M32"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "galaxy": true,
+  "m31": true
+ },
+ {
+  "name": "Messier 110",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.092,
+  "dec": 41.685,
+  "distance": 2690000,
+  "xyz": [
+   1308258.3272468303,
+   -2156989.7653111997,
+   -970104.8427145829
+  ],
+  "zoom": 30000,
+  "aliases": [
+   "M110"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "galaxy": true,
+  "m31": true
+ },
+ {
+  "name": "NGC 147",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 8.3,
+  "dec": 48.51,
+  "distance": 2310000,
+  "xyz": [
+   1139961.3236909346,
+   -1942514.8953821603,
+   -568669.5931480922
+  ],
+  "zoom": 20000,
+  "aliases": [
+   "NGC 147"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "galaxy": true,
+  "m31": true
+ },
+ {
+  "name": "NGC 185",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 9.74,
+  "dec": 48.34,
+  "distance": 2020000,
+  "xyz": [
+   1027905.1487452042,
+   -1680143.4199200245,
+   -505080.52668962954
+  ],
+  "zoom": 18000,
+  "aliases": [
+   "NGC 185"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "galaxy": true,
+  "m31": true
+ },
+ {
+  "name": "Andromeda I",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 11.42,
+  "dec": 38,
+  "distance": 2440000,
+  "xyz": [
+   1189466.5548484358,
+   -1884017.4220765568,
+   -1025696.003659401
+  ],
+  "zoom": 9000,
+  "aliases": [
+   "Andromeda I"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "galaxy": true,
+  "m31": true
+ },
+ {
+  "name": "Andromeda II",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 19.13,
+  "dec": 33.42,
+  "distance": 2130000,
+  "xyz": [
+   1195355.4340053804,
+   -1447081.156928405,
+   -1037834.573274427
+  ],
+  "zoom": 13000,
+  "aliases": [
+   "Andromeda II"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "galaxy": true,
+  "m31": true
+ },
+ {
+  "name": "Andromeda III",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 8.89,
+  "dec": 36.5,
+  "distance": 2440000,
+  "xyz": [
+   1100012.5736745293,
+   -1906821.4290960147,
+   -1079644.4583574717
+  ],
+  "zoom": 6000,
+  "aliases": [
+   "Andromeda III"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "galaxy": true,
+  "m31": true
+ },
+ {
+  "name": "Andromeda V",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 17.57,
+  "dec": 47.63,
+  "distance": 2520000,
+  "xyz": [
+   1464122.220911671,
+   -1962667.6698432008,
+   -657383.4316184949
+  ],
+  "zoom": 4000,
+  "aliases": [
+   "Andromeda V"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "galaxy": true,
+  "m31": true
+ },
+ {
+  "name": "Andromeda VI",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 357.94,
+  "dec": 24.58,
+  "distance": 2550000,
+  "xyz": [
+   594270.6533932283,
+   -1974469.232577581,
+   -1510574.3288419906
+  ],
+  "zoom": 8000,
+  "aliases": [
+   "Andromeda VI"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "galaxy": true,
+  "m31": true
+ },
+ {
+  "name": "Andromeda VII",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 351.63,
+  "dec": 50.68,
+  "distance": 2490000,
+  "xyz": [
+   843773.5732051361,
+   -2312382.589916755,
+   -430554.9138273095
+  ],
+  "zoom": 10000,
+  "aliases": [
+   "Andromeda VII"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "galaxy": true,
+  "m31": true
+ },
+ {
+  "name": "Andromeda XIX",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 4.88,
+  "dec": 35.04,
+  "distance": 2700000,
+  "xyz": [
+   1061866.144333833,
+   -2162651.960548243,
+   -1241518.2442969787
+  ],
+  "zoom": 26000,
+  "aliases": [
+   "Andromeda XIX"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "galaxy": true,
+  "m31": true
+ },
+ {
+  "name": "Fornax Dwarf",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 40,
+  "dec": -34.45,
+  "distance": 460000,
+  "xyz": [
+   129710.46541750267,
+   159259.20900824494,
+   -419076.7809792558
+  ],
+  "zoom": 20000,
+  "aliases": [
+   "Fornax Dwarf"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity.",
+  "galaxy": true
+ },
+ {
+  "name": "Sculptor Dwarf",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 15.04,
+  "dec": -33.71,
+  "distance": 285000,
+  "xyz": [
+   16469.322019098516,
+   32387.470429198882,
+   -282968.87635519187
+  ],
+  "zoom": 8800,
+  "aliases": [
+   "Sculptor Dwarf"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity.",
+  "galaxy": true
+ },
+ {
+  "name": "Sagittarius Dwarf",
+  "category": "Satellite galaxies",
+  "classification": "Dwarf galaxy",
+  "location": "Milky Way",
+  "parent": "Milky Way",
+  "ra": 283.8,
+  "dec": -30.5,
+  "distance": 70000,
+  "xyz": [
+   -40859.907605147324,
+   -6625.181636615383,
+   -17081.154887920442
+  ],
+  "zoom": 20000,
+  "aliases": [
+   "Sagittarius Dwarf"
+  ],
+  "source": "https://ned.ipac.caltech.edu/level5/CATALOGS/naga.html",
+  "size": "Uncertain",
+  "text": "This companion provides a way to trace the gravity of its larger neighbor. The visible stars are spread across a diffuse body. Compare its direction with its distance before judging proximity.",
+  "galaxy": true
+ },
+ {
+  "name": "M31*",
+  "category": "Black holes",
+  "classification": "Supermassive black hole",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.6847,
+  "dec": 41.269,
+  "distance": 2537000,
+  "xyz": [
+   1247967.2598135055,
+   -2018592.7919664527,
+   -932822.8234808625
+  ],
+  "zoom": 1.65,
+  "aliases": [
+   "Andromeda*"
+  ],
+  "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/",
+  "size": "Uncertain",
+  "text": "The central black hole contains roughly 140 million solar masses. Its gravity dominates the motions of nearby stars. The glowing disk is illustrative. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "axes": [
+   0.5,
+   0.5,
+   0.08
+  ],
+  "m31": true
+ },
+ {
+  "name": "M31 double nucleus",
+  "category": "Galactic structures",
+  "classification": "Andromeda structure",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.6847,
+  "dec": 41.269,
+  "distance": 2537000,
+  "xyz": [
+   1247967.2598135055,
+   -2018592.7919664527,
+   -932822.8234808625
+  ],
+  "zoom": 24.75,
+  "aliases": [
+   "Andromeda double nucleus"
+  ],
+  "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/",
+  "size": "Uncertain",
+  "text": "Hubble resolved two peaks in the central starlight. An eccentric stellar disk can produce both peaks around one black hole. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "axes": [
+   7.5,
+   7.5,
+   1.2
+  ],
+  "m31": true
+ },
+ {
+  "name": "M31 bulge",
+  "category": "Galactic structures",
+  "classification": "Andromeda structure",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.6847,
+  "dec": 41.269,
+  "distance": 2537000,
+  "xyz": [
+   1247967.2598135055,
+   -2018592.7919664527,
+   -932822.8234808625
+  ],
+  "zoom": 29700.0,
+  "aliases": [
+   "Andromeda bulge"
+  ],
+  "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/",
+  "size": "Uncertain",
+  "text": "Older stars give this central concentration its warm color. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "axes": [
+   9000.0,
+   9000.0,
+   1440.0
+  ],
+  "m31": true
+ },
+ {
+  "name": "M31 nuclear stellar disk",
+  "category": "Galactic structures",
+  "classification": "Andromeda structure",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.6847,
+  "dec": 41.269,
+  "distance": 2537000,
+  "xyz": [
+   1247967.2598135055,
+   -2018592.7919664527,
+   -932822.8234808625
+  ],
+  "zoom": 49.5,
+  "aliases": [
+   "Andromeda nuclear stellar disk"
+  ],
+  "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/",
+  "size": "Uncertain",
+  "text": "Stars on eccentric orbits spend longer near their farthest point, creating a concentration of light. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "axes": [
+   15.0,
+   15.0,
+   2.4
+  ],
+  "m31": true
+ },
+ {
+  "name": "M31 inner dust",
+  "category": "Galactic structures",
+  "classification": "Andromeda structure",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.6847,
+  "dec": 41.269,
+  "distance": 2537000,
+  "xyz": [
+   1247967.2598135055,
+   -2018592.7919664527,
+   -932822.8234808625
+  ],
+  "zoom": 8250.0,
+  "aliases": [
+   "Andromeda inner dust"
+  ],
+  "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/",
+  "size": "Uncertain",
+  "text": "Dust in the central region absorbs visible light and radiates at infrared wavelengths. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "axes": [
+   2500.0,
+   2500.0,
+   400.0
+  ],
+  "m31": true
+ },
+ {
+  "name": "M31 star-forming ring",
+  "category": "Galactic structures",
+  "classification": "Andromeda structure",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.6847,
+  "dec": 41.269,
+  "distance": 2537000,
+  "xyz": [
+   1247967.2598135055,
+   -2018592.7919664527,
+   -932822.8234808625
+  ],
+  "zoom": 107580.0,
+  "aliases": [
+   "10 kiloparsec ring"
+  ],
+  "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/",
+  "size": "Uncertain",
+  "text": "Young stars and cold dust outline a ring about ten kiloparsecs in radius. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "axes": [
+   32600.0,
+   32600.0,
+   5216.0
+  ],
+  "m31": true
+ },
+ {
+  "name": "M31 Giant Stellar Stream",
+  "category": "Galactic structures",
+  "classification": "Andromeda structure",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.6847,
+  "dec": 41.269,
+  "distance": 2537000,
+  "xyz": [
+   1247967.2598135055,
+   -2018592.7919664527,
+   -932822.8234808625
+  ],
+  "zoom": 264000.0,
+  "aliases": [
+   "Andromeda Giant Stellar Stream"
+  ],
+  "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/",
+  "size": "Uncertain",
+  "text": "Stars stripped from a smaller galaxy form a southern extension in the halo. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "axes": [
+   80000.0,
+   80000.0,
+   12800.0
+  ],
+  "m31": true
+ },
+ {
+  "name": "M31 stellar halo",
+  "category": "Galactic structures",
+  "classification": "Andromeda structure",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.6847,
+  "dec": 41.269,
+  "distance": 2537000,
+  "xyz": [
+   1247967.2598135055,
+   -2018592.7919664527,
+   -932822.8234808625
+  ],
+  "zoom": 511500.0,
+  "aliases": [
+   "Andromeda stellar halo"
+  ],
+  "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/",
+  "size": "Uncertain",
+  "text": "Widely dispersed stars preserve the history of mergers. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "axes": [
+   155000.0,
+   155000.0,
+   136400.0
+  ],
+  "m31": true
+ },
+ {
+  "name": "M31 dust lanes",
+  "category": "Galactic structures",
+  "classification": "Andromeda structure",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.6847,
+  "dec": 41.269,
+  "distance": 2537000,
+  "xyz": [
+   1247967.2598135055,
+   -2018592.7919664527,
+   -932822.8234808625
+  ],
+  "zoom": 181500.0,
+  "aliases": [
+   "Andromeda dust lanes"
+  ],
+  "source": "https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-a-double-nucleus-in-the-andromeda-galaxy/",
+  "size": "Uncertain",
+  "text": "The disk tilt makes dark lanes particularly visible against the bright interior. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "axes": [
+   55000.0,
+   55000.0,
+   8800.0
+  ],
+  "m31": true
+ },
+ {
+  "name": "Mayall II",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 8.1942,
+  "dec": 39.578,
+  "distance": 2537000,
+  "xyz": [
+   1158405.9965589442,
+   -2039766.2487758377,
+   -997478.915782555
+  ],
+  "zoom": 235,
+  "aliases": [
+   "G1",
+   "G001"
+  ],
+  "source": "https://adventuresindeepspace.com/gcm31.htm",
+  "size": "Illustrative extent",
+  "text": "This dense group of old stars appears almost point-like from the Milky Way. Its alternate catalog designation is G1. Cluster velocities help trace the distribution of mass in Andromeda. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "span": 100.0,
+  "m31": true
+ },
+ {
+  "name": "B037",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.64,
+  "dec": 41.237,
+  "distance": 2537000,
+  "xyz": [
+   1246391.0749336209,
+   -2018960.3733758465,
+   -934088.6960798891
+  ],
+  "zoom": 235,
+  "aliases": [
+   "B327",
+   "037-B327",
+   "Bo037"
+  ],
+  "source": "https://adventuresindeepspace.com/gcm31.htm",
+  "size": "Illustrative extent",
+  "text": "Baade B327 and Bologna B037 refer to the same highly reddened cluster. Cluster velocities help trace the distribution of mass in Andromeda. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "span": 100.0,
+  "m31": true
+ },
+ {
+  "name": "G76",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.245,
+  "dec": 40.5964,
+  "distance": 2537000,
+  "xyz": [
+   1228742.9144144861,
+   -2017444.231381449,
+   -959885.724894877
+  ],
+  "zoom": 235,
+  "aliases": [
+   "B338",
+   "G076"
+  ],
+  "source": "https://adventuresindeepspace.com/gcm31.htm",
+  "size": "Illustrative extent",
+  "text": "This dense group of old stars appears almost point-like from the Milky Way. Its alternate catalog designation is B338. Cluster velocities help trace the distribution of mass in Andromeda. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "span": 100.0,
+  "m31": true
+ },
+ {
+  "name": "G78",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.2554,
+  "dec": 41.2292,
+  "distance": 2537000,
+  "xyz": [
+   1235440.624631378,
+   -2025608.5554514138,
+   -933929.9128595426
+  ],
+  "zoom": 235,
+  "aliases": [
+   "B023",
+   "G078"
+  ],
+  "source": "https://adventuresindeepspace.com/gcm31.htm",
+  "size": "Illustrative extent",
+  "text": "This dense group of old stars appears almost point-like from the Milky Way. Its alternate catalog designation is B023. Cluster velocities help trace the distribution of mass in Andromeda. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "span": 100.0,
+  "m31": true
+ },
+ {
+  "name": "G213",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.8104,
+  "dec": 41.1225,
+  "distance": 2537000,
+  "xyz": [
+   1250082.8635887003,
+   -2014450.0733905176,
+   -938985.7669688001
+  ],
+  "zoom": 235,
+  "aliases": [
+   "B158"
+  ],
+  "source": "https://adventuresindeepspace.com/gcm31.htm",
+  "size": "Illustrative extent",
+  "text": "This dense group of old stars appears almost point-like from the Milky Way. Its alternate catalog designation is B158. Cluster velocities help trace the distribution of mass in Andromeda. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "span": 100.0,
+  "m31": true
+ },
+ {
+  "name": "G280",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 11.1242,
+  "dec": 41.3603,
+  "distance": 2537000,
+  "xyz": [
+   1261236.1446291301,
+   -2012039.8002459565,
+   -929508.1223424374
+  ],
+  "zoom": 235,
+  "aliases": [
+   "B225"
+  ],
+  "source": "https://adventuresindeepspace.com/gcm31.htm",
+  "size": "Illustrative extent",
+  "text": "This dense group of old stars appears almost point-like from the Milky Way. Its alternate catalog designation is B225. Cluster velocities help trace the distribution of mass in Andromeda. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "span": 100.0,
+  "m31": true
+ },
+ {
+  "name": "G35",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 9.918,
+  "dec": 40.951,
+  "distance": 2537000,
+  "xyz": [
+   1223050.1507947226,
+   -2027886.9300521198,
+   -944875.6083787932
+  ],
+  "zoom": 235,
+  "aliases": [
+   "B312"
+  ],
+  "source": "https://adventuresindeepspace.com/gcm31.htm",
+  "size": "Illustrative extent",
+  "text": "This dense group of old stars appears almost point-like from the Milky Way. Its alternate catalog designation is B312. Cluster velocities help trace the distribution of mass in Andromeda. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "span": 100.0,
+  "m31": true
+ },
+ {
+  "name": "G52",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.085,
+  "dec": 40.733,
+  "distance": 2537000,
+  "xyz": [
+   1225574.2234885509,
+   -2022085.492775194,
+   -954064.911759858
+  ],
+  "zoom": 235,
+  "aliases": [
+   "B005"
+  ],
+  "source": "https://adventuresindeepspace.com/gcm31.htm",
+  "size": "Illustrative extent",
+  "text": "This dense group of old stars appears almost point-like from the Milky Way. Its alternate catalog designation is B005. Cluster velocities help trace the distribution of mass in Andromeda. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "span": 100.0,
+  "m31": true
+ },
+ {
+  "name": "G64",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.137,
+  "dec": 41.3625,
+  "distance": 2537000,
+  "xyz": [
+   1233425.8181217418,
+   -2029402.4770821154,
+   -928281.9537079489
+  ],
+  "zoom": 235,
+  "aliases": [
+   "B012"
+  ],
+  "source": "https://adventuresindeepspace.com/gcm31.htm",
+  "size": "Illustrative extent",
+  "text": "This dense group of old stars appears almost point-like from the Milky Way. Its alternate catalog designation is B012. Cluster velocities help trace the distribution of mass in Andromeda. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "span": 100.0,
+  "m31": true
+ },
+ {
+  "name": "G73",
+  "category": "Star clusters",
+  "classification": "Globular cluster",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.2304,
+  "dec": 41.69,
+  "distance": 2537000,
+  "xyz": [
+   1239306.3103561567,
+   -2031966.6670915617,
+   -914913.3290101669
+  ],
+  "zoom": 235,
+  "aliases": [
+   "B020"
+  ],
+  "source": "https://adventuresindeepspace.com/gcm31.htm",
+  "size": "Illustrative extent",
+  "text": "This dense group of old stars appears almost point-like from the Milky Way. Its alternate catalog designation is B020. Cluster velocities help trace the distribution of mass in Andromeda. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "span": 100.0,
+  "m31": true
+ },
+ {
+  "name": "Hubble’s Variable Number One",
+  "category": "Stars",
+  "classification": "Cepheid",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.36246,
+  "dec": 41.198,
+  "distance": 2509022.263400642,
+  "xyz": [
+   1224798.8470432889,
+   -2001013.264716444,
+   -925039.3424462538
+  ],
+  "zoom": 0.5,
+  "aliases": [
+   "V1",
+   "M31 V1"
+  ],
+  "source": "https://science.nasa.gov/asset/hubble/m31-cepheid-variable-star-v1/",
+  "size": "Uncertain",
+  "text": "Edwin Hubble used this Cepheid to show that Andromeda lies beyond our galaxy. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "temperature": "?",
+  "m31": true
+ },
+ {
+  "name": "AE Andromedae",
+  "category": "Stars",
+  "classification": "Luminous blue variable",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.7605,
+  "dec": 41.8201,
+  "distance": 2481807.8325276147,
+  "xyz": [
+   1228700.469575506,
+   -1980348.6795395103,
+   -890384.240580048
+  ],
+  "zoom": 0.5,
+  "aliases": [
+   "AE And"
+  ],
+  "source": "https://uisacad5.uis.edu/~jmart5/M31M33photcat/lbv_index.html",
+  "size": "Uncertain",
+  "text": "A luminous blue variable monitored for long-term changes in brightness. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "temperature": "?",
+  "m31": true
+ },
+ {
+  "name": "AF Andromedae",
+  "category": "Stars",
+  "classification": "Luminous blue variable",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.8879,
+  "dec": 41.2029,
+  "distance": 2568281.793882939,
+  "xyz": [
+   1268178.8546479922,
+   -2038977.0796824708,
+   -947298.3133354371
+  ],
+  "zoom": 0.5,
+  "aliases": [
+   "AF And"
+  ],
+  "source": "https://uisacad5.uis.edu/~jmart5/M31M33photcat/lbv_index.html",
+  "size": "Uncertain",
+  "text": "A luminous blue variable with a changing wind and emission spectrum. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "temperature": "?",
+  "m31": true
+ },
+ {
+  "name": "Var 15",
+  "category": "Stars",
+  "classification": "Luminous blue variable",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 11.081,
+  "dec": 41.38,
+  "distance": 2569196.8285676963,
+  "xyz": [
+   1275864.0232236374,
+   -2038609.4141400575,
+   -940443.1100540393
+  ],
+  "zoom": 0.5,
+  "aliases": [
+   "Var 15"
+  ],
+  "source": "https://uisacad5.uis.edu/~jmart5/M31M33photcat/lbv_index.html",
+  "size": "Uncertain",
+  "text": "A relatively less luminous member of the luminous blue variable family. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "temperature": "?",
+  "m31": true
+ },
+ {
+  "name": "Var A-1",
+  "category": "Stars",
+  "classification": "Luminous blue variable",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 11.2106,
+  "dec": 41.5105,
+  "distance": 2568325.855892892,
+  "xyz": [
+   1280385.500870506,
+   -2037333.1325883225,
+   -934796.273780241
+  ],
+  "zoom": 0.5,
+  "aliases": [
+   "Var A-1"
+  ],
+  "source": "https://uisacad5.uis.edu/~jmart5/M31M33photcat/lbv_index.html",
+  "size": "Uncertain",
+  "text": "A massive variable studied through changes in color and brightness. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "temperature": "?",
+  "m31": true
+ },
+ {
+  "name": "S Andromedae",
+  "category": "History",
+  "classification": "Historical supernova site",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.675,
+  "dec": 41.268,
+  "distance": 2536016.5314030168,
+  "xyz": [
+   1247210.3418976627,
+   -2017967.812960978,
+   -932491.425377343
+  ],
+  "zoom": 0.5,
+  "aliases": [
+   "SN 1885A"
+  ],
+  "source": "https://science.nasa.gov/asset/hubble/m31-cepheid-variable-star-v1/",
+  "size": "Uncertain",
+  "text": "The 1885 supernova was the first seen in Andromeda. This is a historical location marker. The explosion has long since faded. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "m31": true
+ },
+ {
+  "name": "NGC 206",
+  "category": "Star clusters",
+  "classification": "Stellar association",
+  "location": "Andromeda Galaxy",
+  "parent": "Andromeda Galaxy",
+  "ra": 10.1304,
+  "dec": 40.7393,
+  "distance": 2536090.434382329,
+  "xyz": [
+   1226503.5682211278,
+   -2020645.1948673555,
+   -953529.8029934722
+  ],
+  "zoom": 9200,
+  "aliases": [
+   "NGC 206"
+  ],
+  "source": "https://science.nasa.gov/asset/hubble/m31-cepheid-variable-star-v1/",
+  "size": "Illustrative extent",
+  "text": "A large association of bright young stars traces recent star formation in the southwest disk. The plotted depth is estimated. A sky direction alone does not measure the position along our line of sight.",
+  "span": 3914.8936170212764,
+  "m31": true
+ }
+]

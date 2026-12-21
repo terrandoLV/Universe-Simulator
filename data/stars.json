@@ -1,0 +1,782 @@
+[
+  {
+    "name": "Sun",
+    "category": "Stars",
+    "classification": "G2 V · Yellow dwarf",
+    "location": "Orion Spur",
+    "distance": "1 AU (8.3 light-minutes)",
+    "size": "1 solar radius",
+    "xyz": [
+      26700.0,
+      0.0,
+      0.0
+    ],
+    "zoom": 0.45,
+    "text": "Our local star is the standard ruler for this atlas. One solar luminosity means the total power it radiates in all directions. The point marks the whole Solar System. Sunlight takes about eight minutes to reach Earth.\n\nAncient observers tracked its path to mark the seasons. In the nineteenth century, dark lines in sunlight helped reveal what stars are made of.\n\nA main sequence star supports itself with energy released when hydrogen nuclei fuse into helium. Its surface color is a temperature clue. Blue light is stronger in hotter stars, while cooler surfaces give off a greater fraction of their light in red and infrared wavelengths.",
+    "aliases": [
+      "Solar System",
+      "Sol",
+      "Solar neighborhood"
+    ],
+    "mass": "1 Sun",
+    "temperature": "5772",
+    "luminosity": "1 Sun",
+    "age": "4.57 billion years",
+    "source": "Stars"
+  },
+  {
+    "name": "Sirius",
+    "category": "Stars",
+    "classification": "A1 V · Binary primary",
+    "location": "Canis Major",
+    "distance": 8.6,
+    "size": "1.71 solar radii",
+    "xyz": [
+      26705.769697533764,
+      6.237322194458621,
+      -1.329060650985882
+    ],
+    "zoom": 0.45,
+    "text": "The brightest star in the night sky owes much of its brilliance to proximity. Faraway Rigel emits vastly more power. Sirius was important in ancient Egyptian timekeeping.\n\nIn 1862 Alvan Clark spotted the faint companion that motion measurements had predicted. Sirius B is a white dwarf. It packs about a solar mass into a body roughly the size of Earth.\n\nSeparating the light of close companions takes work. As the stars move, their spectral lines shift toward longer or shorter wavelengths. Those shifts reveal orbital speeds. If astronomers can also measure how the orbit tilts on the sky, they can often weigh the stars separately.",
+    "aliases": [
+      "Dog Star",
+      "Alpha Canis Majoris",
+      "Sirius A",
+      "HIP 32349"
+    ],
+    "ra": 101.287215,
+    "dec": -16.716116,
+    "mass": "2.06 Suns",
+    "temperature": "9940",
+    "luminosity": "25.4 Suns",
+    "age": "240 million years",
+    "source": "Stars"
+  },
+  {
+    "name": "Betelgeuse",
+    "category": "Stars",
+    "classification": "M1–M2 Ia · Red supergiant",
+    "location": "Orion",
+    "distance": 550.0,
+    "size": "760 solar radii",
+    "xyz": [
+      27211.212684360846,
+      183.9191871215465,
+      -85.64650569956768
+    ],
+    "zoom": 0.45,
+    "text": "Orion’s orange shoulder is a pulsating star with huge patches of rising and sinking gas. Compare its color with Rigel on the opposite side of the figure. Its distance is still debated.\n\nJohn Herschel documented changes in brightness in the 1830s. During the Great Dimming of 2019–20, cooling and newly formed dust helped hide part of the surface.\n\nThe huge surface does not imply a huge average density. Volume grows with the cube of radius. Spread a few tens of solar masses through a sphere hundreds of times wider than the Sun and the outer layers can be extremely tenuous.",
+    "aliases": [
+      "Alpha Orionis",
+      "HIP 27989"
+    ],
+    "ra": 88.792935,
+    "dec": 7.407063,
+    "mass": "16–19 Suns",
+    "temperature": "3600",
+    "luminosity": "87,000 Suns",
+    "age": "8–14 million years",
+    "source": "Stars"
+  },
+  {
+    "name": "Rigel",
+    "category": "Stars",
+    "classification": "B8 Ia · Blue supergiant",
+    "location": "Orion",
+    "distance": 860.0,
+    "size": "79 solar radii",
+    "xyz": [
+      27378.739276775283,
+      379.97506382566297,
+      -366.7859662002668
+    ],
+    "zoom": 0.45,
+    "text": "This brilliant blue foot of Orion is usually brighter than Betelgeuse despite carrying the Greek letter beta. The old Arabic name refers to a foot. Telescopes reveal faint companions beside the glare.\n\nRigel illuminates the Witch Head Nebula. Its blue reflection is starlight scattered by dust grains, much as particles redirect light in a beam from a flashlight.\n\nHot stars emit much of their energy in ultraviolet light, outside the band our eyes see. Their radiation can strip electrons from nearby hydrogen. When electrons rejoin the atoms, the gas radiates at characteristic wavelengths, including a red line that makes many nebulae stand out.",
+    "aliases": [
+      "Beta Orionis",
+      "HIP 24436"
+    ],
+    "ra": 78.63447,
+    "dec": -8.20164,
+    "mass": "21 Suns",
+    "temperature": "12100",
+    "luminosity": "120,000 Suns",
+    "age": "8 million years",
+    "source": "Stars"
+  },
+  {
+    "name": "Polaris",
+    "category": "Stars",
+    "classification": "F7 Ib · Cepheid variable",
+    "location": "Ursa Minor",
+    "distance": 447.0,
+    "size": "46 solar radii",
+    "xyz": [
+      26919.588308603357,
+      -334.54012773923085,
+      199.18051524337258
+    ],
+    "zoom": 0.45,
+    "text": "Earth’s rotation axis points very close to Polaris. In long exposures the other northern stars appear to circle it. The alignment changes over thousands of years as the axis slowly wobbles.\n\nWilliam Herschel recorded the wide companion in 1779. The primary swells and shrinks every few days. Related pulsating stars help astronomers measure distances far beyond the Milky Way.\n\nHow can a pulse measure a distance? For classical Cepheids, a longer cycle generally indicates a more luminous star. Once calibrated on nearby examples, this relation lets astronomers estimate the true output of a distant Cepheid and compare it with the light arriving here.",
+    "aliases": [
+      "North Star",
+      "Alpha Ursae Minoris",
+      "HIP 11767"
+    ],
+    "ra": 37.94625,
+    "dec": 89.264109,
+    "mass": "5.1 Suns",
+    "temperature": "6000",
+    "luminosity": "2,500 Suns",
+    "age": "Uncertain",
+    "source": "Stars"
+  },
+  {
+    "name": "Antares",
+    "category": "Stars",
+    "classification": "M1.5 Iab · Red supergiant",
+    "location": "Scorpius",
+    "distance": 550.0,
+    "size": "680 solar radii",
+    "xyz": [
+      26174.137980094056,
+      74.39993496002724,
+      142.9467930986444
+    ],
+    "zoom": 0.45,
+    "text": "The heart of the Scorpion lies near the path followed by Mars across the sky. Its ancient Greek name evokes a rival of Mars because both appear reddish.\n\nA much hotter companion shines beside it. Modern interferometers combine light from separated telescopes to map motions across the extended atmosphere, revealing gas moving in different directions at once.\n\nEach telescope samples the same wave of starlight from a different position. Combining the signals preserves information about very small angles. Astronomers can then compare the colors of spectral lines across the disk to tell which regions are moving toward or away from us.",
+    "aliases": [
+      "Alpha Scorpii",
+      "HIP 80763"
+    ],
+    "ra": 247.35192,
+    "dec": -26.432002,
+    "mass": "12 Suns",
+    "temperature": "3650",
+    "luminosity": "75,000 Suns",
+    "age": "12 million years",
+    "source": "Stars"
+  },
+  {
+    "name": "Vega",
+    "category": "Stars",
+    "classification": "A0 V · Rapid rotator",
+    "location": "Lyra",
+    "distance": 25.04,
+    "size": "2.4–2.8 solar radii",
+    "xyz": [
+      26690.93291519885,
+      -21.83399168147238,
+      8.25023517853477
+    ],
+    "zoom": 0.45,
+    "text": "We see Vega nearly along its spin axis. Its equator bulges and is cooler than its poles, so the temperature inferred from its light depends on viewing angle. It anchors the Summer Triangle with Deneb and Altair.\n\nOne of the first stars photographed, in 1850, Vega later helped define the zero point of stellar magnitude scales.\n\nCompare the three corners of the triangle. If Deneb were as close to us as Vega, it would dominate the sky. To compare their luminosities fairly, imagine spreading each star’s total light over a sphere with the same radius.",
+    "aliases": [
+      "Alpha Lyrae",
+      "HIP 91262"
+    ],
+    "ra": 279.2346,
+    "dec": 38.783692,
+    "mass": "2.1 Suns",
+    "temperature": "9600",
+    "luminosity": "40 Suns",
+    "age": "450 million years",
+    "source": "Stars"
+  },
+  {
+    "name": "Deneb",
+    "category": "Stars",
+    "classification": "A2 Ia · White supergiant",
+    "location": "Cygnus",
+    "distance": 2600.0,
+    "size": "203 solar radii",
+    "xyz": [
+      26441.23649586312,
+      -2585.5034584993514,
+      90.62734419038885
+    ],
+    "zoom": 0.45,
+    "text": "The tail of Cygnus is the distant member of the Summer Triangle. Its apparent brightness makes more sense once you know its immense power. Small changes in an adopted distance can substantially change the luminosity estimate.\n\nIts name comes from Arabic for tail. Spectroscopy reveals an outflow that steadily carries matter away from the star.\n\nA useful thought experiment is to put identical stars at two distances. Twice as far away, a star delivers only a quarter as much light per square meter. That inverse square law explains why even a small error in Deneb’s distance matters.",
+    "aliases": [
+      "Alpha Cygni",
+      "HIP 102098"
+    ],
+    "ra": 310.35798,
+    "dec": 45.280338,
+    "mass": "19 Suns",
+    "temperature": "8525",
+    "luminosity": "196,000 Suns",
+    "age": "Uncertain",
+    "source": "Stars"
+  },
+  {
+    "name": "Arcturus",
+    "category": "Stars",
+    "classification": "K1.5 III · Orange giant",
+    "location": "Boötes",
+    "distance": 36.72,
+    "size": "25 solar radii",
+    "xyz": [
+      26687.356368909335,
+      -3.399734969536199,
+      34.30654157603832
+    ],
+    "zoom": 0.45,
+    "text": "Follow the curve of the Big Dipper’s handle to this orange beacon. Its swift motion across the sky helped Edmond Halley show in 1718 that familiar star patterns change with time.\n\nArcturus belongs to an older stellar population. Compared with the Sun it contains proportionally less iron, a clue to the composition of the gas that formed it.\n\nA star expands as its internal fuel supply changes. The surface can cool even as the total light output rises, because the area radiating energy grows with the square of the radius. Astronomers combine a measured brightness with a distance to recover the true energy output.",
+    "aliases": [
+      "Alpha Bootis",
+      "HIP 69673"
+    ],
+    "ra": 213.91545,
+    "dec": 19.18241,
+    "mass": "1.1 Suns",
+    "temperature": "4290",
+    "luminosity": "170 Suns",
+    "age": "7 billion years",
+    "source": "Stars"
+  },
+  {
+    "name": "Aldebaran",
+    "category": "Stars",
+    "classification": "K5 III · Orange giant",
+    "location": "Taurus",
+    "distance": 66.64,
+    "size": "44 solar radii",
+    "xyz": [
+      26762.512757667377,
+      1.0604985487533476,
+      -23.06339244564927
+    ],
+    "zoom": 0.45,
+    "text": "The fiery eye of Taurus appears embedded in the V of the Hyades. Compare their distances here. Aldebaran is actually a foreground star, much closer to us than the cluster.\n\nIts Arabic name describes a follower of the Pleiades. Occasional passages behind the Moon have let observers estimate its tiny apparent width as the light disappears.\n\nTry viewing the Hyades and then this star. If both are nearly along one line of sight, why do they separate when you move sideways? The closer object shifts more against the background. The same geometry underlies the parallax method for measuring stellar distances.",
+    "aliases": [
+      "Alpha Tauri",
+      "HIP 21421"
+    ],
+    "ra": 68.980155,
+    "dec": 16.509301,
+    "mass": "1.2 Suns",
+    "temperature": "3910",
+    "luminosity": "440 Suns",
+    "age": "6 billion years",
+    "source": "Stars"
+  },
+  {
+    "name": "VY Canis Majoris",
+    "category": "Stars",
+    "classification": "M supergiant · Variable",
+    "location": "Canis Major",
+    "distance": 3900.0,
+    "size": "1,420 solar radii",
+    "xyz": [
+      28680.251162178185,
+      3342.1583743232536,
+      -344.35844214041555
+    ],
+    "zoom": 0.45,
+    "text": "This star has surrounded itself with a complicated nebula. Arcs and knots trace separate episodes when material escaped from the surface. Its peculiar appearance was already attracting observers in the nineteenth century.\n\nHubble images let astronomers track individual clumps over time. Material thrown out by evolved stars supplies dust to the clouds where new stars may eventually form.\n\nThe red color comes from a relatively cool outer layer. An enormous emitting area can more than compensate for that low temperature. In a supergiant, gas and dust can blur the edge that a telescope measures, so a radius depends on the wavelength, distance and model adopted.",
+    "aliases": [
+      "VY CMa"
+    ],
+    "ra": 110.743,
+    "dec": -25.768,
+    "mass": "17 Suns",
+    "temperature": "3490",
+    "luminosity": "270,000 Suns",
+    "age": "Uncertain",
+    "source": "Stars"
+  },
+  {
+    "name": "UY Scuti",
+    "category": "Stars",
+    "classification": "M supergiant · Variable",
+    "location": "Scutum",
+    "distance": 9500.0,
+    "size": "1,700 (older model) solar radii",
+    "xyz": [
+      17725.65765055766,
+      -3115.293076189126,
+      -78.28435154877016
+    ],
+    "zoom": 0.45,
+    "text": "An estimate based on interferometry and an assumed distance near 9,500 light-years made UY Scuti famous. Other distance estimates imply a much smaller star, near 900 solar radii in one analysis. These figures illustrate the older interpretation and do not establish a size record.\n\nObservers in Bonn cataloged the star in the nineteenth century. Repeated measurements showed that its brightness changes over time.\n\nThe red color comes from a relatively cool outer layer. An enormous emitting area can more than compensate for that low temperature. In a supergiant, gas and dust can blur the edge that a telescope measures, so a radius depends on the wavelength, distance and model adopted.",
+    "aliases": [
+      "UY Sct"
+    ],
+    "ra": 276.90222,
+    "dec": -12.46635,
+    "mass": "Uncertain",
+    "temperature": "3365",
+    "luminosity": "340,000 (older model) Suns",
+    "age": "Uncertain",
+    "source": "Stars"
+  },
+  {
+    "name": "Stephenson 2-18",
+    "category": "Stars",
+    "classification": "Late M · Supergiant candidate",
+    "location": "Scutum",
+    "distance": 18900.0,
+    "size": "Radius uncertain",
+    "xyz": [
+      9727.939841885847,
+      -8316.194251947056,
+      -9.335056268269422
+    ],
+    "zoom": 0.45,
+    "text": "A crowded field of red stars makes this object difficult to place. Its plotted distance assumes an association with the cluster Stephenson 2, identified in 1990. That membership is debated.\n\nInfrared surveys reveal bright objects behind obscuring dust. Widely repeated size rankings assume particular temperatures and distances. The evidence does not establish a largest known star.\n\nHow would you test membership? Look for other stars moving at similar speeds in the same direction. Then compare their distances and chemistry. In a field crowded with stars at many depths, an apparent position near a cluster is only a first clue.",
+    "aliases": [
+      "St2-18",
+      "Stephenson 2 DFK 1"
+    ],
+    "ra": 279.75988,
+    "dec": -6.08626,
+    "mass": "Uncertain",
+    "temperature": "3200",
+    "luminosity": "90,000–630,000 Suns",
+    "age": "Uncertain",
+    "source": "Stars"
+  },
+  {
+    "name": "WOH G64",
+    "category": "Stars",
+    "classification": "M supergiant · Historical state",
+    "location": "Dorado · Large Magellanic Cloud",
+    "distance": 163000.0,
+    "size": "1,500 (model) solar radii",
+    "xyz": [
+      4780.825996319061,
+      130563.04236296215,
+      -95088.59963540071
+    ],
+    "zoom": 0.45,
+    "text": "This luminous star belongs to another galaxy. Its quoted properties describe a red supergiant phase. The spectrum and brightness have changed, so one fixed temperature cannot describe all observations.\n\nIn 2024 astronomers reported a close view with the Very Large Telescope Interferometer. They resolved an elongated cocoon of material around the star in the Large Magellanic Cloud.\n\nCompare its surroundings with R136. Both are in the Large Magellanic Cloud. A compact cluster shows how tightly new stars can form together, while this dusty source shows how an evolved star gives some of that matter back to interstellar space.",
+    "aliases": [
+      "IRAS 04553-6825"
+    ],
+    "ra": 73.793855,
+    "dec": -68.341666,
+    "mass": "Uncertain",
+    "temperature": "3400",
+    "luminosity": "280,000 Suns",
+    "age": "Uncertain",
+    "source": "Stars"
+  },
+  {
+    "name": "R136a1",
+    "category": "Stars",
+    "classification": "WN5h · Wolf–Rayet star",
+    "location": "Dorado · Large Magellanic Cloud",
+    "distance": 163000.0,
+    "size": "40 solar radii",
+    "xyz": [
+      3887.36279912405,
+      136835.6196136674,
+      -85583.85823085567
+    ],
+    "zoom": 0.45,
+    "text": "R136 once looked like a single brilliant source. Sharper images resolved a compact group at the center of the Tarantula Nebula. The component called a1 is among the most massive stars studied.\n\nBroad emission lines arise in a powerful wind. Unlike many stripped Wolf–Rayet stars, this young giant still contains hydrogen. Crowding complicates both its brightness and mass estimates.\n\nHigh mass and large radius are different ideas. Compare this hot object with WOH G64 in the same galaxy. Their similar distances help separate the effects of temperature and emitting area. A much smaller, hotter surface can supply more total power.",
+    "aliases": [
+      "RMC 136a1"
+    ],
+    "ra": 84.67664,
+    "dec": -69.10084,
+    "mass": "200+ (model) Suns",
+    "temperature": "46000",
+    "luminosity": "5 million Suns",
+    "age": "1–2 million years",
+    "source": "Stars"
+  },
+  {
+    "name": "Eta Carinae",
+    "category": "Stars",
+    "classification": "LBV · Binary, uncertain spectrum",
+    "location": "Carina",
+    "distance": 7500.0,
+    "size": "Radius uncertain",
+    "xyz": [
+      24432.71858925358,
+      7148.610730881584,
+      -82.45982987300074
+    ],
+    "zoom": 0.45,
+    "text": "During the Great Eruption in the nineteenth century this system briefly became one of the brightest points in the night sky. It survived, surrounded by two expanding lobes called the Homunculus.\n\nPowerful winds from two massive stars collide and produce X-rays. Their changing separation drives a cycle lasting about five and a half years. The opaque wind makes a surface temperature hard to define.\n\nSeparating the light of close companions takes work. As the stars move, their spectral lines shift toward longer or shorter wavelengths. Those shifts reveal orbital speeds. If astronomers can also measure how the orbit tilts on the sky, they can often weigh the stars separately.",
+    "aliases": [
+      "Eta Car",
+      "Homunculus"
+    ],
+    "ra": 161.265,
+    "dec": -59.685,
+    "mass": "90–100 (primary) Suns",
+    "temperature": "?",
+    "luminosity": "5 million (system) Suns",
+    "age": "3 million years",
+    "source": "Stars"
+  },
+  {
+    "name": "Pistol Star",
+    "category": "Stars",
+    "classification": "LBV · Variable spectrum",
+    "location": "Sagittarius · Quintuplet Cluster",
+    "distance": 26000.0,
+    "size": "306 (model) solar radii",
+    "xyz": [
+      700.1175030764389,
+      -72.24943288720635,
+      -29.83440368111317
+    ],
+    "zoom": 0.45,
+    "text": "An infrared view toward the Galactic Center reveals this star behind a thick screen of dust. Its name comes from the outline of the surrounding Pistol Nebula.\n\nHubble infrared observations in the 1990s helped establish its exceptional output. The gas nearby contains material expelled in earlier outbursts. Different models of its dense wind give substantially different sizes and luminosities.\n\nDust grains absorb visible starlight and reradiate the energy in the infrared. A star hidden in an ordinary photograph can therefore reveal itself through its surroundings. Measuring the combined light at many wavelengths helps estimate the energy needed to keep the dust warm.",
+    "aliases": [
+      "V4647 Sgr"
+    ],
+    "ra": 266.56375,
+    "dec": -28.83444,
+    "mass": "Uncertain",
+    "temperature": "12000",
+    "luminosity": "1.6 million Suns",
+    "age": "Uncertain",
+    "source": "Stars"
+  },
+  {
+    "name": "Mu Cephei",
+    "category": "Stars",
+    "classification": "M2 Ia · Red supergiant",
+    "location": "Cepheus",
+    "distance": 2400.0,
+    "size": "1,420 (model) solar radii",
+    "xyz": [
+      27147.994178593013,
+      -2351.406637718163,
+      173.7470582517967
+    ],
+    "zoom": 0.45,
+    "text": "William Herschel compared the deep color of this star with a garnet. It lies toward the glowing cloud IC 1396. Both its light output and its apparent color change with time.\n\nDust forms in the cool outflow. Infrared and radio observations can reveal that escaping material even when it is difficult to distinguish in visible light. Its distance remains uncertain.\n\nEven an angular diameter measured very precisely does not settle the question of physical size. Imagine moving the same object twice as far away. Its apparent width would halve. Conversely, doubling the distance estimate for the same apparent disk doubles its inferred radius.",
+    "aliases": [
+      "Herschel’s Garnet Star",
+      "Mu Cep"
+    ],
+    "ra": 326.362,
+    "dec": 58.78,
+    "mass": "Uncertain",
+    "temperature": "3750",
+    "luminosity": "340,000 Suns",
+    "age": "Uncertain",
+    "source": "Stars"
+  },
+  {
+    "name": "VV Cephei A",
+    "category": "Stars",
+    "classification": "M2 Iab · Eclipsing binary",
+    "location": "Cepheus",
+    "distance": 4900.0,
+    "size": "1,050–1,900 solar radii",
+    "xyz": [
+      27952.001645949953,
+      -4699.06422980652,
+      601.0717455287272
+    ],
+    "zoom": 0.45,
+    "text": "A hot companion periodically passes behind this huge red star. Eclipses were recognized in the twentieth century. The interval between them is about twenty years, and one eclipse lasts well over a year.\n\nDuring ingress the companion’s light filters through different layers of gas. Changes in the absorption lines reveal structure high above the visible surface.\n\nA grazing light ray passes through the thinner outer gas before it reaches denser regions. The size inferred from the beginning of an eclipse may therefore differ from a size measured in infrared light. This is one reason comparisons between enormous stars need care.",
+    "aliases": [
+      "VV Cep",
+      "VV Cephei"
+    ],
+    "ra": 329.16308,
+    "dec": 63.62555,
+    "mass": "Uncertain",
+    "temperature": "3800",
+    "luminosity": "Uncertain",
+    "age": "Uncertain",
+    "source": "Stars"
+  },
+  {
+    "name": "Canopus",
+    "category": "Stars",
+    "classification": "A9 II · Bright giant",
+    "location": "Carina",
+    "distance": 310.0,
+    "size": "71 solar radii",
+    "xyz": [
+      26742.82096308388,
+      276.9932190491216,
+      -132.4428998732641
+    ],
+    "zoom": 0.45,
+    "text": "Only Sirius looks brighter among the night sky’s stars. Canopus lies so far south that many northern observers never see it rise. It once belonged to the vast constellation of the ship Argo.\n\nIts brightness and position well away from the Sun’s yearly path made it a useful reference for early spacecraft orientation sensors.\n\nTo use such a guide, a spacecraft measures the direction of the star and compares it with another known direction, such as that of the Sun. Two directions together can fix an orientation in three dimensions. One reference alone leaves a possible rotation around it.",
+    "aliases": [
+      "Alpha Carinae",
+      "HIP 30438"
+    ],
+    "ra": 95.987925,
+    "dec": -52.69566,
+    "mass": "8 Suns",
+    "temperature": "7400",
+    "luminosity": "10,700 Suns",
+    "age": "Uncertain",
+    "source": "Stars"
+  },
+  {
+    "name": "Alpha Centauri",
+    "category": "Stars",
+    "classification": "G2 V · Binary primary",
+    "location": "Centaurus",
+    "distance": 4.37,
+    "size": "1.22 solar radii",
+    "xyz": [
+      26696.870600983926,
+      3.0497639553113003,
+      -0.05197704738173379
+    ],
+    "zoom": 0.45,
+    "text": "The bright pair A and B orbit each other in about eighty years. This marker describes the Sun-like A component. The faint red dwarf Proxima is a distant third member of the system.\n\nIn 1689 Jean Richaud recognized the bright star as double. Today the pair gives astronomers a nearby test of how stars of similar age evolve at different masses.\n\nSeparating the light of close companions takes work. As the stars move, their spectral lines shift toward longer or shorter wavelengths. Those shifts reveal orbital speeds. If astronomers can also measure how the orbit tilts on the sky, they can often weigh the stars separately.",
+    "aliases": [
+      "Rigil Kentaurus",
+      "Alpha Centauri A",
+      "Toliman",
+      "HIP 71683"
+    ],
+    "ra": 219.911475,
+    "dec": -60.833976,
+    "mass": "1.1 Suns",
+    "temperature": "5790",
+    "luminosity": "1.52 Suns",
+    "age": "5–6 billion years",
+    "source": "Stars"
+  },
+  {
+    "name": "Proxima Centauri",
+    "category": "Stars",
+    "classification": "M5.5 V · Red dwarf",
+    "location": "Centaurus",
+    "distance": 4.246,
+    "size": "0.154 solar radii",
+    "xyz": [
+      26697.05511142723,
+      3.055441074854772,
+      -0.14292351329119074
+    ],
+    "zoom": 0.45,
+    "text": "Our nearest stellar neighbor beyond the Sun is too faint to see with the unaided eye. Robert Innes identified its large motion across the sky in 1915.\n\nAlthough its ordinary output is tiny, magnetic activity triggers powerful flares. It uses its fuel very slowly. Small red dwarfs can shine for far longer than the present age of the universe.\n\nA small star can mix material through much of its interior by convection. The rising and sinking currents bring fresh hydrogen toward the hottest layers. A larger star like the Sun has a different internal structure and uses only part of its supply.",
+    "aliases": [
+      "Alpha Centauri C",
+      "Proxima",
+      "HIP 70890"
+    ],
+    "ra": 217.439775,
+    "dec": -62.679485,
+    "mass": "0.12 Suns",
+    "temperature": "3040",
+    "luminosity": "0.0016 Suns",
+    "age": "5 billion years",
+    "source": "Stars"
+  },
+  {
+    "name": "Alnilam",
+    "category": "Stars",
+    "classification": "B0 Ia · Blue supergiant",
+    "location": "Orion",
+    "distance": 2000.0,
+    "size": "31 (model) solar radii",
+    "xyz": [
+      28428.161861969886,
+      813.6557671143153,
+      -592.8076174227456
+    ],
+    "zoom": 0.45,
+    "text": "The middle jewel of Orion’s Belt lies far behind many other bright stars in Orion. Its ancient Arabic name recalls a string of pearls. It looks comparable in brightness to its two neighbors despite its greater distance.\n\nIts wind carries away gas, and its light illuminates a faint reflection nebula. Estimates of its distance and physical scale vary widely.\n\nIn the three-dimensional Orion view, rotate until the Belt is nearly edge on. The middle star no longer has to fall between the others. This is a simple way to reveal the distance information lost when a camera records just two directions on the sky.",
+    "aliases": [
+      "Epsilon Orionis",
+      "HIP 26311"
+    ],
+    "ra": 84.053385,
+    "dec": -1.20192,
+    "mass": "40 Suns",
+    "temperature": "26540",
+    "luminosity": "420,000 Suns",
+    "age": "Uncertain",
+    "source": "Stars"
+  },
+  {
+    "name": "Alnitak",
+    "category": "Stars",
+    "classification": "O9.5 I · Multiple star",
+    "location": "Orion",
+    "distance": 1260.0,
+    "size": "20 solar radii",
+    "xyz": [
+      27781.153832489534,
+      537.9171754536092,
+      -359.654699362931
+    ],
+    "zoom": 0.45,
+    "text": "The eastern end of Orion’s Belt sits near the Flame and Horsehead nebulae in our sky. Its name refers to a girdle. Nineteenth-century observers resolved a visual companion, and interferometry later revealed a still closer one.\n\nThe values here describe the hot primary. Its intense ultraviolet radiation changes the state of hydrogen in the surrounding region.\n\nHot stars emit much of their energy in ultraviolet light, outside the band our eyes see. Their radiation can strip electrons from nearby hydrogen. When electrons rejoin the atoms, the gas radiates at characteristic wavelengths, including a red line that makes many nebulae stand out.",
+    "aliases": [
+      "Zeta Orionis",
+      "HIP 26727"
+    ],
+    "ra": 85.189695,
+    "dec": -1.942572,
+    "mass": "33 Suns",
+    "temperature": "29500",
+    "luminosity": "250,000 Suns",
+    "age": "6 million years",
+    "source": "Stars"
+  },
+  {
+    "name": "Mintaka",
+    "category": "Stars",
+    "classification": "O9.5 II · Multiple star",
+    "location": "Orion",
+    "distance": 1200.0,
+    "size": "16.5 solar radii",
+    "xyz": [
+      27745.29385466748,
+      462.2486480570823,
+      -365.63225334243896
+    ],
+    "zoom": 0.45,
+    "text": "This western Belt star sits almost on the celestial equator. The Arabic name refers to a belt. Spectroscopic observations revealed a close binary hidden inside the bright point.\n\nThe pair eclipses every few days. A dip in light tells us how much surface one star covers, while the time taken to cross helps constrain size. Values refer to the primary.\n\nDuring one orbit the hotter star may be hidden first and the cooler star later. If their surfaces have different brightnesses, the dips in the light curve have different depths. The pattern repeats and acts as an accurate clock for the orbit.",
+    "aliases": [
+      "Delta Orionis",
+      "HIP 25930"
+    ],
+    "ra": 83.001675,
+    "dec": -0.299092,
+    "mass": "24 Suns",
+    "temperature": "29500",
+    "luminosity": "190,000 Suns",
+    "age": "Uncertain",
+    "source": "Stars"
+  },
+  {
+    "name": "Bellatrix",
+    "category": "Stars",
+    "classification": "B2 III · Blue giant",
+    "location": "Orion",
+    "distance": 252.44,
+    "size": "5.8 solar radii",
+    "xyz": [
+      26932.201233763597,
+      70.6713963974034,
+      -69.38367506091386
+    ],
+    "zoom": 0.45,
+    "text": "The second shoulder of Orion is much closer to us than most of the brilliant stars outlining the hunter. Its Latin name means a female warrior. Compare the relatively blue surface with the orange glow of Betelgeuse.\n\nObservers once used Bellatrix as a reference when comparing stellar brightness. Small variations make that task less straightforward than it sounds.\n\nIt takes far longer for light from the Orion Nebula to arrive than for light from Bellatrix. A single photograph can therefore contain records of events separated by centuries. Use the constellation depth view to locate the shoulder closest to the Sun.",
+    "aliases": [
+      "Gamma Orionis",
+      "HIP 25336"
+    ],
+    "ra": 81.282765,
+    "dec": 6.349702,
+    "mass": "8.6 Suns",
+    "temperature": "21700",
+    "luminosity": "9,200 Suns",
+    "age": "25 million years",
+    "source": "Stars"
+  },
+  {
+    "name": "Spica",
+    "category": "Stars",
+    "classification": "B1 III–IV · Binary primary",
+    "location": "Virgo",
+    "distance": 250.0,
+    "size": "7.4 solar radii",
+    "xyz": [
+      26586.23267381919,
+      109.43357867157913,
+      193.85893672450516
+    ],
+    "zoom": 0.45,
+    "text": "Virgo’s brightest point represents an ear of grain. Ancient observations of its position helped Hipparchus recognize the slow shift of the equinoxes.\n\nThe two hot stars take only about four days to circle each other. Tidal forces distort their shapes, and the changing area facing us helps vary the light. Values describe the more massive component.\n\nImagine watching each elongated star from the side and then along its long axis. A different amount of its luminous surface faces the observer. Measuring this regular change can constrain the shape even if neither star is individually resolved by a telescope.",
+    "aliases": [
+      "Alpha Virginis",
+      "HIP 65474"
+    ],
+    "ra": 201.298245,
+    "dec": -11.161322,
+    "mass": "11.4 Suns",
+    "temperature": "25300",
+    "luminosity": "20,500 Suns",
+    "age": "12 million years",
+    "source": "Stars"
+  },
+  {
+    "name": "Capella",
+    "category": "Stars",
+    "classification": "G8 III · Giant pair",
+    "location": "Auriga",
+    "distance": 42.8,
+    "size": "12 solar radii",
+    "xyz": [
+      26740.70927025906,
+      -12.766533564225778,
+      3.4074822822551893
+    ],
+    "zoom": 0.45,
+    "text": "The little goat of the ancient sky looks like a single yellow star. Its light comes chiefly from two evolved giants with similar masses but different temperatures. The numbers here refer to the cooler giant.\n\nSpectra revealed the pair in 1899. Interferometry later measured the orbit directly by using separated openings to distinguish the two sources of light.\n\nSeparating the light of close companions takes work. As the stars move, their spectral lines shift toward longer or shorter wavelengths. Those shifts reveal orbital speeds. If astronomers can also measure how the orbit tilts on the sky, they can often weigh the stars separately.",
+    "aliases": [
+      "Alpha Aurigae",
+      "HIP 24608"
+    ],
+    "ra": 79.17225,
+    "dec": 45.997991,
+    "mass": "2.57 Suns",
+    "temperature": "4970",
+    "luminosity": "79 Suns",
+    "age": "600 million years",
+    "source": "Stars"
+  },
+  {
+    "name": "Altair",
+    "category": "Stars",
+    "classification": "A7 V · Rapid rotator",
+    "location": "Aquila",
+    "distance": 16.73,
+    "size": "1.6–2.0 solar radii",
+    "xyz": [
+      26688.88576178754,
+      -12.233297646682194,
+      -2.590953040664604
+    ],
+    "zoom": 0.45,
+    "text": "The flying eagle of Arabic tradition turns so quickly that its equator extends much farther from its center than its poles do. A rotation takes roughly nine hours.\n\nIn 2007 astronomers published an interferometric image showing an oblong disk and uneven brightness. Gravity is stronger near the poles, and those regions shine hotter than the equator.\n\nCompare this view with Vega. Both stars spin rapidly. Looking toward the pole of a flattened star can disguise its shape. Combining measurements made along several directions on the sky helps recover the true outline even when a star is too small for an ordinary telescope.",
+    "aliases": [
+      "Alpha Aquilae",
+      "HIP 97649"
+    ],
+    "ra": 297.69582,
+    "dec": 8.868322,
+    "mass": "1.8 Suns",
+    "temperature": "7600",
+    "luminosity": "10.6 Suns",
+    "age": "1 billion years",
+    "source": "Stars"
+  },
+  {
+    "name": "Pollux",
+    "category": "Stars",
+    "classification": "K0 III · Orange giant",
+    "location": "Gemini",
+    "distance": 33.78,
+    "size": "8.8 solar radii",
+    "xyz": [
+      26730.29677344521,
+      6.566637783947723,
+      13.419135105421924
+    ],
+    "zoom": 0.45,
+    "text": "Despite its beta designation, Pollux usually appears brighter than Castor. Ancient Mediterranean observers associated the two points with twin brothers. The stars have different distances, colors and evolutionary histories.\n\nPollux has expanded beyond its main sequence size. Its slight, regular surface oscillations can be detected in spectra and offer a way to test models of its interior.\n\nA star expands as its internal fuel supply changes. The surface can cool even as the total light output rises, because the area radiating energy grows with the square of the radius. Astronomers combine a measured brightness with a distance to recover the true energy output.",
+    "aliases": [
+      "Beta Geminorum",
+      "HIP 37826"
+    ],
+    "ra": 116.329155,
+    "dec": 28.026199,
+    "mass": "1.9 Suns",
+    "temperature": "4860",
+    "luminosity": "43 Suns",
+    "age": "720 million years",
+    "source": "Stars"
+  }
+]

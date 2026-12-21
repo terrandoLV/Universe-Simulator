@@ -1,0 +1,912 @@
+[
+  {
+    "title": "Our Cosmic Address",
+    "summary": "Trace your address from one rocky world to the horizon.",
+    "lab": "Scale",
+    "chapters": [
+      {
+        "target": "Earth",
+        "name": "Earth",
+        "line": "Start on the sunlit side. The moving boundary between day and night is called the [terminator].",
+        "insight": "Imagine drawing our address on a globe. Latitude and longitude locate a point on Earth. To locate Earth among the stars, we also need a distance along a direction in the sky."
+      },
+      {
+        "target": "Moon",
+        "name": "Moon",
+        "line": "We see nearly the same lunar face because its rotation matches its [orbital period]."
+      },
+      {
+        "target": "Sun",
+        "name": "Sun",
+        "line": "Our nearest star holds the planets in orbit through [gravity]."
+      },
+      {
+        "target": "Solar System",
+        "name": "Solar System",
+        "line": "Trace the paths from Mercury to Neptune. Most planets share roughly one [orbital plane]."
+      },
+      {
+        "target": "Orion Spur",
+        "name": "Orion Spur",
+        "line": "Our neighborhood lies on a smaller bridge between major [spiral arms]."
+      },
+      {
+        "target": "Milky Way",
+        "name": "Milky Way",
+        "line": "Turn the disk edge-on. Its stars form a thin layer around a brighter central bulge.",
+        "insight": "Try tracing a spiral arm from above, then tilt the disk edge-on. From inside it, distant arms overlap. Dust makes the job of mapping our own galaxy harder still."
+      },
+      {
+        "target": "Local Group",
+        "name": "Local Group",
+        "line": "The two large spirals share a neighborhood with many faint dwarf galaxies."
+      },
+      {
+        "target": "Virgo Supercluster",
+        "name": "Virgo Supercluster",
+        "line": "A broad concentration of galaxies surrounds the Virgo Cluster. Its edges depend on how we count neighbors."
+      },
+      {
+        "target": "Laniakea Supercluster",
+        "name": "Laniakea Supercluster",
+        "line": "Imagine tracking raindrops across a watershed. Here astronomers trace the motions of galaxies instead."
+      },
+      {
+        "target": "Observable Universe",
+        "name": "Observable Universe",
+        "line": "The horizon surrounds every observer. It limits the signals that can reach us today."
+      }
+    ]
+  },
+  {
+    "title": "A Journey Through the Solar System",
+    "summary": "Follow sunlight from the core of a star to icy worlds.",
+    "lab": "Scale",
+    "chapters": [
+      {
+        "target": "Sun",
+        "name": "Sun",
+        "line": "In the core, hydrogen nuclei combine to make helium through [fusion].",
+        "insight": "A photon carrying energy away from the core can be absorbed and re-emitted many times. Once light leaves the visible surface, it reaches Earth in about eight minutes."
+      },
+      {
+        "target": "Mercury",
+        "name": "Mercury",
+        "line": "Count the scars. Ancient impacts survive because there is little [erosion]."
+      },
+      {
+        "target": "Venus",
+        "name": "Venus",
+        "line": "Carbon dioxide slows the escape of heat through the [greenhouse effect]."
+      },
+      {
+        "target": "Earth",
+        "name": "Earth",
+        "line": "Our seasons follow the tilt of Earth's [spin axis]."
+      },
+      {
+        "target": "Moon",
+        "name": "Moon",
+        "line": "The dark plains on the Moon formed from ancient [lava flows]."
+      },
+      {
+        "target": "Mars",
+        "name": "Mars",
+        "line": "Rusty iron minerals give the dust its warm color. Look toward the poles for ice."
+      },
+      {
+        "target": "Main asteroid belt",
+        "name": "Main asteroid belt",
+        "line": "The dots are enlarged. A spacecraft can cross this region without approaching a large asteroid."
+      },
+      {
+        "target": "Jupiter",
+        "name": "Jupiter",
+        "line": "Trace neighboring bands. Winds can blow in opposite directions at different latitudes.",
+        "insight": "Imagine following two neighboring ring particles. The inner one moves around Saturn faster. A single solid plate could never maintain those different orbital speeds."
+      },
+      {
+        "target": "Europa",
+        "name": "Europa",
+        "line": "A fractured shell of ice may hide a salty ocean heated in part by tidal flexing."
+      },
+      {
+        "target": "Saturn",
+        "name": "Saturn",
+        "line": "Turn the rings edge-on. Countless icy pieces share an extraordinarily thin plane."
+      },
+      {
+        "target": "Titan",
+        "name": "Titan",
+        "line": "Cold conditions allow methane to cycle through clouds, rain and lakes."
+      },
+      {
+        "target": "Uranus",
+        "name": "Uranus",
+        "line": "Look at the ring plane to see how far this planet tips onto its side."
+      },
+      {
+        "target": "Neptune",
+        "name": "Neptune",
+        "line": "Even with little sunlight, the atmosphere supports fast winds. Heat also flows from inside."
+      },
+      {
+        "target": "Pluto",
+        "name": "Pluto",
+        "line": "A round world can share its orbital neighborhood. That distinction matters for dwarf planets."
+      }
+    ]
+  },
+  {
+    "title": "The Life of a Star",
+    "summary": "Follow branching paths from cold clouds to stellar remnants.",
+    "lab": "Stars",
+    "chapters": [
+      {
+        "target": "Orion Nebula",
+        "name": "Orion Nebula",
+        "line": "A dense pocket of gas contracts when gravity overcomes internal [pressure].",
+        "insight": "As gas falls inward, gravitational energy heats the center of a young star. If the core gets hot enough, hydrogen nuclei can fuse and release energy for billions of years."
+      },
+      {
+        "target": "Pillars of Creation",
+        "name": "Pillars of Creation",
+        "line": "Dense gas shields material behind it from intense [ultraviolet light]."
+      },
+      {
+        "target": "Pleiades",
+        "name": "Pleiades",
+        "line": "Stars born together can evolve at different rates depending strongly on their initial [mass]."
+      },
+      {
+        "target": "Sun",
+        "name": "Sun",
+        "line": "In a stable star an outward pressure gradient balances inward [gravity]."
+      },
+      {
+        "target": "Betelgeuse",
+        "name": "Betelgeuse",
+        "line": "A huge surface can radiate intensely even when that surface is relatively [cool].",
+        "insight": "A spinning skater speeds up by pulling in their arms. A collapsing stellar core can also spin much faster as it shrinks. That helps explain the rapid sweep of pulsar beams."
+      },
+      {
+        "target": "Antares",
+        "name": "Antares",
+        "line": "Compare two red supergiants. They illustrate a possible path for massive stars, unlike the Sun."
+      },
+      {
+        "target": "Crab Nebula",
+        "name": "Crab Nebula",
+        "line": "A massive star expelled its outer layers. Look for the expanding threads in the image."
+      },
+      {
+        "target": "Crab Pulsar",
+        "name": "Crab Pulsar",
+        "line": "The surviving core spins. Each sweep of a beam past Earth produces a pulse."
+      },
+      {
+        "target": "Cygnus X-1",
+        "name": "Cygnus X-1",
+        "line": "Here a different collapse left a black hole. A pulsar need never turn into one."
+      }
+    ]
+  },
+  {
+    "title": "The Most Beautiful Places in Space",
+    "summary": "Read the shapes and colors of ten astronomical portraits.",
+    "lab": "Spectrum",
+    "chapters": [
+      {
+        "target": "Saturn",
+        "name": "Saturn",
+        "line": "The bright rings consist largely of particles of [water ice].",
+        "insight": "Look for the shadow of the planet on its rings. A shadow can tell you which direction sunlight comes from, even when the Sun is outside the picture."
+      },
+      {
+        "target": "Orion Nebula",
+        "name": "Orion Nebula",
+        "line": "Excited gas releases light at characteristic [wavelengths]."
+      },
+      {
+        "target": "Horsehead Nebula",
+        "name": "Horsehead Nebula",
+        "line": "The silhouette forms where background light is blocked by [dust]."
+      },
+      {
+        "target": "Pillars of Creation",
+        "name": "Pillars of Creation",
+        "line": "To see through more of the dust astronomers use [infrared light]."
+      },
+      {
+        "target": "Carina Nebula",
+        "name": "Carina Nebula",
+        "line": "Massive stars carve cavities with radiation and powerful [stellar winds]."
+      },
+      {
+        "target": "Butterfly Nebula",
+        "name": "Butterfly Nebula",
+        "line": "Two lobes mark gas flowing away from a dying star. Look for the pinched waist.",
+        "insight": "A thin disk looks almost circular face-on and like a narrow ellipse when tilted. A galaxy's apparent shape can tell us as much about our viewing angle as its structure."
+      },
+      {
+        "target": "Pleiades",
+        "name": "Pleiades",
+        "line": "Nearby dust scatters blue light particularly well. Compare this haze with glowing gas in Orion."
+      },
+      {
+        "target": "Whirlpool Galaxy",
+        "name": "Whirlpool Galaxy",
+        "line": "Trace an arm from the core and look for patches of young stars."
+      },
+      {
+        "target": "Sombrero Galaxy",
+        "name": "Sombrero Galaxy",
+        "line": "Look along the dark band. Dust in a tilted disk cuts across the luminous bulge."
+      },
+      {
+        "target": "Cartwheel Galaxy",
+        "name": "Cartwheel Galaxy",
+        "line": "A collision sent a density wave outward. New stars light up its rim."
+      }
+    ]
+  },
+  {
+    "title": "Understanding Astronomical Distances",
+    "summary": "Use light as a clock and build a cosmic ruler.",
+    "lab": "Light",
+    "chapters": [
+      {
+        "target": "Earth",
+        "name": "Earth",
+        "line": "On a planetary surface we usually describe long distances in [kilometers].",
+        "insight": "How could you measure a distance without a ruler? Send a pulse, time its return and multiply by the speed of light. Divide by two because the pulse made a round trip."
+      },
+      {
+        "target": "Moon",
+        "name": "Moon",
+        "line": "A lunar radar echo travels twice the [one-way distance]."
+      },
+      {
+        "target": "Mars",
+        "name": "Mars",
+        "line": "As both planets orbit, radio commands reach Mars after a changing [time delay]."
+      },
+      {
+        "target": "Sun",
+        "name": "Sun",
+        "line": "The conventional distance unit close to Earth's orbital radius is the [astronomical unit]."
+      },
+      {
+        "target": "Neptune",
+        "name": "Neptune",
+        "line": "Sunlight reaches this outer planet after several [hours].",
+        "insight": "Think of looking past your thumb with alternating eyes. Astronomers use views from opposite sides of Earth's orbit to measure a similar shift against distant stars."
+      },
+      {
+        "target": "Proxima Centauri",
+        "name": "Proxima Centauri",
+        "line": "A light-year measures distance. Even our nearest neighboring star lies several light-years away."
+      },
+      {
+        "target": "Galactic Center",
+        "name": "Galactic Center",
+        "line": "Astronomers also use parsecs, a distance unit based on the apparent shift of nearby stars."
+      },
+      {
+        "target": "Andromeda Galaxy",
+        "name": "Andromeda Galaxy",
+        "line": "Compare arrival times at different speeds. Light left this galaxy millions of years before reaching us."
+      }
+    ]
+  },
+  {
+    "title": "Inside the Milky Way",
+    "summary": "Find our place among dust lanes, stars and gas.",
+    "lab": "Scale",
+    "chapters": [
+      {
+        "target": "Sun",
+        "name": "Sun",
+        "line": "We see our own disk as a band because we observe it from [inside].",
+        "insight": "On a clear dark night, the band of the Milky Way traces our view along the disk. Looking away from the band, our line of sight leaves the crowded disk much sooner."
+      },
+      {
+        "target": "Local Bubble",
+        "name": "Local Bubble",
+        "line": "Our neighborhood is unusually low in [gas density]."
+      },
+      {
+        "target": "Orion Spur",
+        "name": "Orion Spur",
+        "line": "Young stars help astronomers map nearby [spiral structure]."
+      },
+      {
+        "target": "Great Rift",
+        "name": "Great Rift",
+        "line": "The apparent gap in the Milky Way comes from [obscuration]."
+      },
+      {
+        "target": "Sagittarius-Carina Arm",
+        "name": "Sagittarius-Carina Arm",
+        "line": "Bright emission nebulae mark regions of recent [star formation]."
+      },
+      {
+        "target": "Perseus Arm",
+        "name": "Perseus Arm",
+        "line": "Trace the next arc outward. Stars can pass through an arm during their orbits."
+      },
+      {
+        "target": "Galactic Disk",
+        "name": "Galactic Disk",
+        "line": "Tilt the camera. The thin disk becomes a narrow stripe.",
+        "insight": "Imagine plotting a star's position each year. A tight curve around an invisible point tells us how much mass must be concentrated there to bend the star's path."
+      },
+      {
+        "target": "Galactic Bar",
+        "name": "Galactic Bar",
+        "line": "Look for the elongated center. Its gravity can redirect gas toward the nucleus."
+      },
+      {
+        "target": "Galactic Bulge",
+        "name": "Galactic Bulge",
+        "line": "Older stars concentrate in a thicker central region. Compare its shape with the disk."
+      },
+      {
+        "target": "Sagittarius A*",
+        "name": "Sagittarius A*",
+        "line": "Nearby stellar orbits reveal a huge mass confined to a very small space."
+      },
+      {
+        "target": "Fermi Bubbles",
+        "name": "Fermi Bubbles",
+        "line": "Two enormous regions above and below the disk shine in gamma rays."
+      },
+      {
+        "target": "Galactic Halo",
+        "name": "Galactic Halo",
+        "line": "A sparse population of stars surrounds the disk within a much larger dark matter halo."
+      }
+    ]
+  },
+  {
+    "title": "Worlds Beyond Our Sun",
+    "summary": "Investigate what an orbit can tell us about a planet.",
+    "lab": "Habitability",
+    "chapters": [
+      {
+        "target": "Earth",
+        "name": "Earth",
+        "line": "Oceans persist partly because air supplies suitable temperature and [pressure].",
+        "insight": "Imagine moving Earth twice as far from the Sun. The same sunlight spreads over four times the area. Each square meter would receive only a quarter as much energy."
+      },
+      {
+        "target": "Proxima Centauri b",
+        "name": "Proxima Centauri b",
+        "line": "A planet makes its star wobble. Spectral shifts reveal changes in [radial velocity]."
+      },
+      {
+        "target": "TRAPPIST-1",
+        "name": "TRAPPIST-1",
+        "line": "A planet crossing the face of a star causes a [transit]."
+      },
+      {
+        "target": "TRAPPIST-1 e",
+        "name": "TRAPPIST-1 e",
+        "line": "A synchronously rotating world always presents the same face to its [star]."
+      },
+      {
+        "target": "Kepler-186 f",
+        "name": "Kepler-186 f",
+        "line": "A transit depth helps estimate a planet's relative [radius]."
+      },
+      {
+        "target": "TOI-700 d",
+        "name": "TOI-700 d",
+        "line": "Compare possible climates. An orbit alone cannot establish whether water exists.",
+        "insight": "A planet twice as wide blocks about four times as much light during a central transit of the same star. An observer also needs the star's size to infer the planet's radius."
+      },
+      {
+        "target": "Kepler-16 b",
+        "name": "Kepler-16 b",
+        "line": "Two stars share the sky of this circumbinary planet."
+      },
+      {
+        "target": "55 Cancri e",
+        "name": "55 Cancri e",
+        "line": "Close to its star, intense heating may melt surface rock. The colors are speculative."
+      },
+      {
+        "target": "WASP-12 b",
+        "name": "WASP-12 b",
+        "line": "Strong tides distort this hot giant. Its orbit is changing measurably."
+      },
+      {
+        "target": "HR 8799",
+        "name": "HR 8799",
+        "line": "Wide orbits help telescopes separate the glow of young giants from their star."
+      }
+    ]
+  },
+  {
+    "title": "The Universe's Most Extreme Stars",
+    "summary": "Separate temperature, brightness, size and mass.",
+    "lab": "Stars",
+    "chapters": [
+      {
+        "target": "Sun",
+        "name": "Sun",
+        "line": "Astronomers often express stellar power in units of solar [luminosity].",
+        "insight": "Imagine placing two identical stars at different distances. At twice the distance one appears a quarter as bright, although both emit the same power."
+      },
+      {
+        "target": "Sirius",
+        "name": "Sirius",
+        "line": "Apparent brightness depends on intrinsic power and [distance]."
+      },
+      {
+        "target": "Rigel",
+        "name": "Rigel",
+        "line": "The blue tint points to a high surface [temperature]."
+      },
+      {
+        "target": "Betelgeuse",
+        "name": "Betelgeuse",
+        "line": "A red giant can radiate enormous power because of its large [surface area]."
+      },
+      {
+        "target": "Antares",
+        "name": "Antares",
+        "line": "Turning an angular diameter into a radius requires a distance [estimate]."
+      },
+      {
+        "target": "VY Canis Majoris",
+        "name": "VY Canis Majoris",
+        "line": "Dust around this star records episodes of mass loss.",
+        "insight": "If two stars have the same surface temperature but one has ten times the radius, its surface area is a hundred times larger. It can radiate a hundred times as much power."
+      },
+      {
+        "target": "UY Scuti",
+        "name": "UY Scuti",
+        "line": "A pulsating atmosphere makes the edge of a star hard to define."
+      },
+      {
+        "target": "Stephenson 2-18",
+        "name": "Stephenson 2-18",
+        "line": "Compare published estimates cautiously. Uncertain membership affects the inferred size."
+      },
+      {
+        "target": "R136a1",
+        "name": "R136a1",
+        "line": "A star can be extraordinarily massive without being the largest by radius."
+      },
+      {
+        "target": "Eta Carinae",
+        "name": "Eta Carinae",
+        "line": "A violent eruption ejected material while the stellar system survived."
+      },
+      {
+        "target": "WR 102",
+        "name": "WR 102",
+        "line": "Strong winds expose hot inner layers. Compare its temperature with the red supergiants."
+      }
+    ]
+  },
+  {
+    "title": "Black Holes and Their Secrets",
+    "summary": "Weigh unseen objects using the light and motions around them.",
+    "lab": "Scale",
+    "chapters": [
+      {
+        "target": "Cygnus X-1",
+        "name": "Cygnus X-1",
+        "line": "Gas falling toward the compact object heats up and emits [X-rays].",
+        "insight": "A black hole and an ordinary star of the same mass exert nearly the same pull at a large distance. The difference becomes dramatic when you get very close to the black hole."
+      },
+      {
+        "target": "Gaia BH1",
+        "name": "Gaia BH1",
+        "line": "A dark companion reveals itself through the visible star's [orbital motion]."
+      },
+      {
+        "target": "Sagittarius A*",
+        "name": "Sagittarius A*",
+        "line": "The boundary from which light cannot escape is the [event horizon]."
+      },
+      {
+        "target": "M31*",
+        "name": "M31*",
+        "line": "At fixed spin, doubling the mass doubles the characteristic horizon [radius]."
+      },
+      {
+        "target": "Centaurus A black hole",
+        "name": "Centaurus A black hole",
+        "line": "Magnetic fields help direct fast outflows into narrow [jets]."
+      },
+      {
+        "target": "M87*",
+        "name": "M87*",
+        "line": "In 2019 the Event Horizon Telescope team revealed a bright ring around a dark shadow. The shadow is wider than the horizon.",
+        "insight": "What makes a dark object visible here? Hot material glows as it orbits, and gravity bends some of the light from the far side into our line of sight."
+      },
+      {
+        "target": "NGC 1600 black hole",
+        "name": "NGC 1600 black hole",
+        "line": "The spread of stellar speeds helps weigh the central mass."
+      },
+      {
+        "target": "NGC 4889 black hole",
+        "name": "NGC 4889 black hole",
+        "line": "Different stellar orbits can fit similar data. Look for uncertainty in mass estimates."
+      },
+      {
+        "target": "Holmberg 15A black hole",
+        "name": "Holmberg 15A black hole",
+        "line": "Compare the inferred horizon with Neptune's orbit. The rendered disk exaggerates its apparent size."
+      },
+      {
+        "target": "TON 618",
+        "name": "TON 618",
+        "line": "Light from fast gas helps estimate mass in this distant quasar. Geometry affects the result."
+      },
+      {
+        "target": "Phoenix A black hole",
+        "name": "Phoenix A black hole",
+        "line": "Extreme estimates deserve scrutiny. Distinguish a model prediction from a direct measurement."
+      }
+    ]
+  },
+  {
+    "title": "When Galaxies Collide",
+    "summary": "Explore the signatures of gravitational encounters.",
+    "lab": "Merger",
+    "chapters": [
+      {
+        "target": "Milky Way",
+        "name": "Milky Way",
+        "line": "The long-term path of a neighbor depends strongly on its sideways [velocity].",
+        "insight": "Stars occupy very little of a galaxy's volume. When two galaxies overlap, individual stars usually pass one another while their combined gravity reshapes both systems."
+      },
+      {
+        "target": "Andromeda Galaxy",
+        "name": "Andromeda Galaxy",
+        "line": "A close passage can change the shapes of both galaxies through [tidal forces]."
+      },
+      {
+        "target": "Whirlpool Galaxy",
+        "name": "Whirlpool Galaxy",
+        "line": "A companion can strengthen the pattern of [spiral arms]."
+      },
+      {
+        "target": "Antennae Galaxies",
+        "name": "Antennae Galaxies",
+        "line": "Long streams pulled out during encounters are called tidal [tails]."
+      },
+      {
+        "target": "The Mice Galaxies",
+        "name": "The Mice Galaxies",
+        "line": "Gas compressed during an interaction can trigger new [stars].",
+        "insight": "A close passage stretches the near side of a galaxy more strongly than the far side. Long tails can remain visible after the galaxies have moved apart again."
+      },
+      {
+        "target": "Cartwheel Galaxy",
+        "name": "Cartwheel Galaxy",
+        "line": "An almost head-on encounter can launch an expanding ring through a disk."
+      },
+      {
+        "target": "NGC 6240",
+        "name": "NGC 6240",
+        "line": "Two galactic cores can survive long after the outer galaxies overlap."
+      },
+      {
+        "target": "Stephan's Quintet",
+        "name": "Stephan's Quintet",
+        "line": "Some apparent neighbors lie at different distances. Spectra help distinguish a foreground galaxy."
+      }
+    ]
+  },
+  {
+    "title": "The Largest Structures in the Universe",
+    "summary": "Travel along filaments and across underdense regions.",
+    "lab": "Expansion",
+    "chapters": [
+      {
+        "target": "Milky Way",
+        "name": "Milky Way",
+        "line": "Even far from the bright disk, motions reveal the pull of [dark matter].",
+        "insight": "Picture a map where each galaxy is a dot. A small change in the distance used to link neighboring dots can join two apparently separate structures into one."
+      },
+      {
+        "target": "Local Group",
+        "name": "Local Group",
+        "line": "Nearby galaxies can stay bound despite cosmic [expansion]."
+      },
+      {
+        "target": "Virgo Cluster",
+        "name": "Virgo Cluster",
+        "line": "Between cluster galaxies astronomers detect hot [gas]."
+      },
+      {
+        "target": "Coma Cluster",
+        "name": "Coma Cluster",
+        "line": "Fast galaxy motions helped reveal a discrepancy between visible and gravitational [mass]."
+      },
+      {
+        "target": "Laniakea Supercluster",
+        "name": "Laniakea Supercluster",
+        "line": "This supercluster was mapped using peculiar [velocities]."
+      },
+      {
+        "target": "Shapley Supercluster",
+        "name": "Shapley Supercluster",
+        "line": "Many rich clusters occupy this region. Compare its scale with our local neighborhood.",
+        "insight": "A survey can miss faint galaxies. To establish a void, astronomers ask how many galaxies the same survey would detect in a typical region at that distance."
+      },
+      {
+        "target": "Sloan Great Wall",
+        "name": "Sloan Great Wall",
+        "line": "A redshift survey turns dots on the sky into an approximate three-dimensional map."
+      },
+      {
+        "target": "Boötes Void",
+        "name": "Boötes Void",
+        "line": "Look for the sparse interior. A void can still contain galaxies."
+      },
+      {
+        "target": "Giant Arc",
+        "name": "Giant Arc",
+        "line": "Absorption lines in distant sources trace a proposed pattern. Its interpretation is debated."
+      },
+      {
+        "target": "Big Ring",
+        "name": "Big Ring",
+        "line": "The proposed ring depends on statistical tests. A striking pattern alone cannot prove a connected structure."
+      },
+      {
+        "target": "Cosmic Web",
+        "name": "Cosmic Web",
+        "line": "Zoom out to see knots and strands. The connecting filaments here are procedural."
+      }
+    ]
+  },
+  {
+    "title": "Looking Back in Time",
+    "summary": "Separate light travel time from present distance.",
+    "lab": "Redshift",
+    "chapters": [
+      {
+        "target": "Moon",
+        "name": "Moon",
+        "line": "A lunar image reaches Earth after roughly one and a third [seconds].",
+        "insight": "Suppose a flash leaves the Moon just as you look up. You see it a little over a second later. Every telescope gathers a record of events that have already happened."
+      },
+      {
+        "target": "Sun",
+        "name": "Sun",
+        "line": "We see the Sun as it was about eight [minutes] ago."
+      },
+      {
+        "target": "Sirius",
+        "name": "Sirius",
+        "line": "The time light spends traveling to us is called [lookback time]."
+      },
+      {
+        "target": "Betelgeuse",
+        "name": "Betelgeuse",
+        "line": "Light reaching us today left this red supergiant several [centuries] ago."
+      },
+      {
+        "target": "Andromeda Galaxy",
+        "name": "Andromeda Galaxy",
+        "line": "We see this neighboring spiral millions of [years] in the past."
+      },
+      {
+        "target": "Virgo Cluster",
+        "name": "Virgo Cluster",
+        "line": "A cluster has depth. Photons arriving together left different galaxies at different times.",
+        "insight": "While ancient light was traveling, the distances between widely separated galaxies grew. Multiplying its travel time by the speed of light alone misses that growth."
+      },
+      {
+        "target": "3C 273",
+        "name": "3C 273",
+        "line": "Recognizing shifted hydrogen lines helped uncover the extraordinary distance of quasars."
+      },
+      {
+        "target": "GN-z11",
+        "name": "GN-z11",
+        "line": "Expansion stretches ultraviolet light toward the infrared as it travels."
+      },
+      {
+        "target": "JADES-GS-z14-0",
+        "name": "JADES-GS-z14-0",
+        "line": "Compare emission age with comoving distance. The universe expanded while this light traveled."
+      },
+      {
+        "target": "Cosmic Microwave Background",
+        "name": "Cosmic Microwave Background",
+        "line": "Once neutral atoms formed, photons scattered far less often. That ancient light now fills the microwave sky."
+      }
+    ]
+  },
+  {
+    "title": "The Most Violent Events in Space",
+    "summary": "Reconstruct explosions using their surviving signals.",
+    "lab": "Flash",
+    "chapters": [
+      {
+        "target": "Sun",
+        "name": "Sun",
+        "line": "Rapid magnetic rearrangement can release energy in a solar [flare].",
+        "insight": "Two explosions can reach the same peak brightness but release different total amounts of light. To compare them, follow the brightness through the entire event."
+      },
+      {
+        "target": "Eta Carinae",
+        "name": "Eta Carinae",
+        "line": "A star can brighten dramatically and survive a giant [eruption]."
+      },
+      {
+        "target": "SN 1987A",
+        "name": "SN 1987A",
+        "line": "Detectors on Earth recorded particles from the collapse called [neutrinos]."
+      },
+      {
+        "target": "Crab Nebula",
+        "name": "Crab Nebula",
+        "line": "Expanding filaments carry elements forged in [stars]."
+      },
+      {
+        "target": "Cassiopeia A",
+        "name": "Cassiopeia A",
+        "line": "A shock heats gas until it glows in [X-rays]."
+      },
+      {
+        "target": "SN 2006gy",
+        "name": "SN 2006gy",
+        "line": "Collisions with surrounding gas can convert motion into intense visible light.",
+        "insight": "A brief flash may leave an afterglow lasting much longer. Following that glow lets other telescopes locate the source and study its surroundings."
+      },
+      {
+        "target": "SN 2016aps",
+        "name": "SN 2016aps",
+        "line": "The integrated light over many days reveals the enormous energy radiated."
+      },
+      {
+        "target": "GRB 090423",
+        "name": "GRB 090423",
+        "line": "A short flash can reveal a distant epoch. Expansion also stretches the observed duration."
+      },
+      {
+        "target": "GRB 221009A",
+        "name": "GRB 221009A",
+        "line": "A narrow jet aimed near us can make a burst appear exceptionally bright."
+      },
+      {
+        "target": "Bullet Cluster",
+        "name": "Bullet Cluster",
+        "line": "Gas slowed in a collision while galaxies continued ahead. Turn on the gas and mass overlay."
+      }
+    ]
+  },
+  {
+    "title": "The Invisible Universe",
+    "summary": "Switch wavelengths and use gravity to reveal hidden matter.",
+    "lab": "Spectrum",
+    "chapters": [
+      {
+        "target": "Earth",
+        "name": "Earth",
+        "line": "Our atmosphere blocks most incoming cosmic [X-rays].",
+        "insight": "Each band of light reveals a different part of the same scene. A cloud that looks dark in visible light can glow in infrared as its dust radiates heat."
+      },
+      {
+        "target": "Sun",
+        "name": "Sun",
+        "line": "Hot plasma above the visible Sun forms the [corona]."
+      },
+      {
+        "target": "Crab Pulsar",
+        "name": "Crab Pulsar",
+        "line": "A rotating neutron star sweeps beams across our line of sight like a [lighthouse]."
+      },
+      {
+        "target": "Cygnus A",
+        "name": "Cygnus A",
+        "line": "Fast electrons spiraling in magnetic fields produce synchrotron [radiation]."
+      },
+      {
+        "target": "Centaurus A",
+        "name": "Centaurus A",
+        "line": "Compared with visible light, longer infrared wavelengths can penetrate more [dust].",
+        "insight": "If several images are copies of one source, a change in brightness can appear in each at a different time. The light followed different paths through curved space."
+      },
+      {
+        "target": "Sagittarius A*",
+        "name": "Sagittarius A*",
+        "line": "Radio telescopes spread around Earth combine signals to resolve tiny angular scales."
+      },
+      {
+        "target": "Einstein Cross",
+        "name": "Einstein Cross",
+        "line": "A foreground galaxy bends the light of one quasar into several images."
+      },
+      {
+        "target": "Bullet Cluster",
+        "name": "Bullet Cluster",
+        "line": "Compare the mass traced by lensing with the gas traced by X-rays."
+      },
+      {
+        "target": "Cosmic Microwave Background",
+        "name": "Cosmic Microwave Background",
+        "line": "Tiny temperature differences preserve a record of conditions before stars existed."
+      }
+    ]
+  },
+  {
+    "title": "The Beginning and Future of Everything",
+    "summary": "Separate evidence about the past from forecasts of the future.",
+    "lab": "Epochs",
+    "chapters": [
+      {
+        "target": "Observable Universe",
+        "name": "Early hot universe",
+        "line": "The hot early universe expanded everywhere. Expansion stretched the wavelengths of traveling [light].",
+        "insight": "A useful picture is a grid whose spacing grows everywhere. Observers on different grid points each see distant points recede. The grid has no special expansion center."
+      },
+      {
+        "target": "Observable Universe",
+        "name": "First nuclei",
+        "line": "As the universe cooled, protons and neutrons combined into light atomic [nuclei]."
+      },
+      {
+        "target": "Cosmic Microwave Background",
+        "name": "Recombination",
+        "line": "About 380,000 years after the Big Bang, electrons joined nuclei to form neutral [atoms]."
+      },
+      {
+        "target": "Cosmic Microwave Background",
+        "name": "Dark ages",
+        "line": "Gravity gathered gas into dense regions before there were any [stars]."
+      },
+      {
+        "target": "Cosmic Web",
+        "name": "First stars",
+        "line": "The earliest stars began converting hydrogen into helium by [fusion]."
+      },
+      {
+        "target": "JADES-GS-z14-0",
+        "name": "First galaxies",
+        "line": "This galaxy is an example from an early era. We cannot identify the very first galaxy from one observation."
+      },
+      {
+        "target": "Cosmic Web",
+        "name": "Growing structure",
+        "line": "Gravity amplified small density differences into a network of filaments.",
+        "insight": "When astronomers look farther away, they see galaxies at earlier stages. Piecing those snapshots together helps reconstruct changes that no human could watch in real time."
+      },
+      {
+        "target": "Milky Way",
+        "name": "Building a galaxy",
+        "line": "Gas accretion and mergers built our galaxy over billions of years. This view shows its present form."
+      },
+      {
+        "target": "Solar System",
+        "name": "A new system",
+        "line": "Material from earlier generations of stars became part of our planets."
+      },
+      {
+        "target": "Observable Universe",
+        "name": "Today",
+        "line": "The observable horizon limits our view. It does not define the full extent of space."
+      },
+      {
+        "target": "Sun",
+        "name": "Future stars",
+        "line": "Forecast: the Sun will eventually expand into a red giant and leave a white dwarf. The view shows today's Sun."
+      },
+      {
+        "target": "Observable Universe",
+        "name": "Possible futures",
+        "line": "Hypothesis: continued accelerated expansion could leave a cold, dilute universe. The nature of dark energy remains uncertain."
+      }
+    ]
+  }
+]
