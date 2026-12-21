@@ -14,11 +14,11 @@ Extract the entire ZIP and open `Universe Simulator.exe`. Keep the adjacent `_in
 
 ## License
 
-Original code is licensed under [GNU GPL version 3 only](LICENSE) (`GPL-3.0-only`) and comes without warranty. Original educational text, illustrations and the Drift soundtrack use [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [credits and usage terms](THIRD_PARTY.md) for the catalogs, gallery, soundtrack, textures and dependencies.
+Original code is licensed under [GNU GPL version 3 only](LICENSE) (`GPL-3.0-only`) and comes without warranty. Original educational text and illustrations use [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [credits and usage terms](THIRD_PARTY.md) for the catalogs, gallery, soundtrack, textures and dependencies.
 
 ## Music
 
-The standalone release includes background music inside the executable. The source edition plays [Ambient Landscape by Sub_Clair](https://pixabay.com/music/ambient-ambient-landscape-646415/) when available. To use it locally, save your own download as `assets/audio/sub_clair-ambient-landscape-646415.mp3` and restart the app. The MP3 is excluded from Git and the source ZIP. If it is missing or cannot be decoded, the app plays the included Drift loop offline.
+[Space Atmosphere](https://opengameart.org/content/space-atmospere) by [Alexandr Zhelanov](https://soundcloud.com/alexandr-zhelanov) is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The original MP3 is included unchanged and loops during playback. Both editions play offline.
 
 ## Universe Academy
 

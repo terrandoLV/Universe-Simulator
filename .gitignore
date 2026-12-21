@@ -15,6 +15,7 @@ dist/
 *.lnk
 *.log
 *.[mM][pP]3
+!assets/audio/Space Atmosphere.mp3
 *.mp4
 *.spec
 .env

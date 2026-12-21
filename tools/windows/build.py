@@ -56,7 +56,6 @@ def notices(folder, source):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pygame-source", type=Path, required=True)
-    parser.add_argument("--music", type=Path, help="Local licensed Ambient Landscape recording")
     parser.add_argument("--output", type=Path, default=ROOT / "dist")
     args = parser.parse_args()
     if sha256(args.pygame_source.read_bytes()).hexdigest() != PYGAME_HASH:
@@ -68,15 +67,12 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out) as tmp:
         stage = Path(tmp)
-        # Only the frozen build gets the optional recording. Never copy the audio directory.
-        if args.music:
-            (stage / "bundled_music.py").write_text("recording = " + repr(args.music.read_bytes()), "ascii")
         command = [sys.executable, "-m", "PyInstaller", "--onedir", "--windowed",
                    "--noupx", "--name", NAME, "--icon", str(HERE / "sim.ico"),
                    "--workpath", str(stage / "build"), "--distpath", str(out),
                    "--paths", str(ROOT), "--paths", str(stage), "--hidden-import", "glcontext.wgl",
                    "--collect-binaries", "pygame", "--log-level", "WARN"]
-        for name in ("assets/gallery", "assets/textures", "assets/audio/drift.wav", "data", "shaders"):
+        for name in ("assets/gallery", "assets/textures", "assets/audio/Space Atmosphere.mp3", "data", "shaders"):
             path = ROOT / name
             command += ["--add-data", f"{path};{name if path.is_dir() else 'assets/audio'}"]
         subprocess.run(command + [str(HERE / "portable.py")], cwd=stage, check=True)
@@ -84,8 +80,9 @@ def main():
     for asset in ("freesansbold.ttf", "pygame_icon.bmp"):
         (folder / "_internal" / "pygame" / asset).unlink(missing_ok=True)
     notices(folder, args.pygame_source)
-    if any(folder.rglob("*.mp3")):
-        raise RuntimeError("Unexpected loose soundtrack")
+    track = Path("assets/audio/Space Atmosphere.mp3")
+    if (folder / "_internal" / track).read_bytes() != (ROOT / track).read_bytes():
+        raise RuntimeError("Soundtrack verification failed")
     print(folder)
 
 
