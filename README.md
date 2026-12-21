@@ -2,7 +2,9 @@
 
 Fly from Earth to the moons of Saturn, visit nearby planetary systems and cross the Local Group to Andromeda and beyond in a native Python desktop window. The atlas runs offline after installation. A mouse with a wheel and a middle button gives the full set of controls.
 
-**Windows standalone** • Extract the full `Universe_Simulator_GitHub_Windows_x64.zip` release and open `Universe Simulator.exe`. Keep the adjacent `_internal` directory. No separate Python installation is needed. See [Windows build instructions](tools/windows/BUILD.md) to create your own executable.
+## [Download for Windows x64 (standalone ZIP)](https://github.com/terrandoLV/Universe-Simulator/releases/latest/download/Universe_Simulator_GitHub_Windows_x64.zip)
+
+Extract the entire ZIP and open `Universe Simulator.exe`. Keep the adjacent `_internal` directory. No separate Python installation is needed. See [Windows build instructions](tools/windows/BUILD.md) to create your own executable.
 
 **Run from source on Windows** • Install 64-bit Python 3.11 or newer, run `install.bat`, then open `launch.bat`. You need desktop OpenGL 3.3. Press **/** to search for Orion Nebula, **Y** for lessons or **U** for the universe map.
 
