@@ -23,6 +23,9 @@ def main():
     target.use()
     for name, row in rows.items():
         path = ROOT / "assets/gallery" / row["file"]
+        # The live surfaces differ from these educational cross-sections.
+        if name in ("Quark star", "Strange star", "Gravastar"):
+            continue
         if row["kind"] != "Simulator view":
             continue
         pg.event.pump()

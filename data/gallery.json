@@ -3316,5 +3316,985 @@
     "credit": "Meridian • educational model",
     "caption": "Model view with enlarged tracers. Shapes and colors are illustrative.",
     "source": "https://arxiv.org/abs/2502.08619"
+  },
+  "Sirius system": {
+    "file": "475.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Sirius system • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Sirius B": {
+    "file": "476.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Sirius B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Albireo": {
+    "file": "477.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Albireo • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Albireo Aa": {
+    "file": "478.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Albireo Aa • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Albireo Ac": {
+    "file": "479.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Albireo Ac • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Albireo B": {
+    "file": "480.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Albireo B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Algol": {
+    "file": "481.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Algol • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Algol A": {
+    "file": "482.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Algol A • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Algol B": {
+    "file": "483.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Algol B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Algol C": {
+    "file": "484.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Algol C • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Castor": {
+    "file": "485.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Castor • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Castor Aa": {
+    "file": "486.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Castor Aa • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Castor Ab": {
+    "file": "487.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Castor Ab • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Castor Ba": {
+    "file": "488.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Castor Ba • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Castor Bb": {
+    "file": "489.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Castor Bb • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Castor Ca": {
+    "file": "490.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Castor Ca • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Castor Cb": {
+    "file": "491.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Castor Cb • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Polaris system": {
+    "file": "492.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Polaris system • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Polaris Ab": {
+    "file": "493.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Polaris Ab • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Polaris B": {
+    "file": "494.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Polaris B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Mizar and Alcor": {
+    "file": "495.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Mizar and Alcor • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Mizar Aa": {
+    "file": "496.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Mizar Aa • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Mizar Ab": {
+    "file": "497.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Mizar Ab • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Mizar Ba": {
+    "file": "498.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Mizar Ba • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Mizar Bb": {
+    "file": "499.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Mizar Bb • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Alcor A": {
+    "file": "500.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Alcor A • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Alcor B": {
+    "file": "501.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Alcor B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "T Coronae Borealis": {
+    "file": "502.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "T Coronae Borealis • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "T CrB white dwarf": {
+    "file": "503.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "T CrB white dwarf • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "T CrB giant": {
+    "file": "504.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "T CrB giant • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "RS Ophiuchi": {
+    "file": "505.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "RS Ophiuchi • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "RS Oph white dwarf": {
+    "file": "506.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "RS Oph white dwarf • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "RS Oph giant": {
+    "file": "507.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "RS Oph giant • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Eta Carinae system": {
+    "file": "508.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Eta Carinae system • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Eta Carinae B": {
+    "file": "509.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Eta Carinae B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "WR 104 system": {
+    "file": "510.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "WR 104 system • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "WR 104 companion": {
+    "file": "511.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "WR 104 companion • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "WR 140": {
+    "file": "512.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "WR 140 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "WR 140 A": {
+    "file": "513.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "WR 140 A • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "WR 140 B": {
+    "file": "514.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "WR 140 B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Cygnus X-1 system": {
+    "file": "515.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Cygnus X-1 system • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "HDE 226868": {
+    "file": "516.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "HDE 226868 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "V404 Cygni system": {
+    "file": "517.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "V404 Cygni system • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "V404 Cygni donor": {
+    "file": "518.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "V404 Cygni donor • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "SS 433 system": {
+    "file": "519.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "SS 433 system • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "SS 433 accretor": {
+    "file": "520.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "SS 433 accretor • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "SS 433 donor": {
+    "file": "521.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "SS 433 donor • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "PSR B1913+16": {
+    "file": "522.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "PSR B1913+16 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "PSR B1913+16 A": {
+    "file": "523.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "PSR B1913+16 A • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "PSR B1913+16 B": {
+    "file": "524.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "PSR B1913+16 B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "PSR J0737-3039": {
+    "file": "525.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "PSR J0737-3039 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "PSR J0737-3039 A": {
+    "file": "526.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "PSR J0737-3039 A • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "PSR J0737-3039 B": {
+    "file": "527.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "PSR J0737-3039 B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "AR Scorpii": {
+    "file": "528.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "AR Scorpii • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "AR Sco white dwarf": {
+    "file": "529.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "AR Sco white dwarf • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "AR Sco companion": {
+    "file": "530.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "AR Sco companion • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "HM Cancri": {
+    "file": "531.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "HM Cancri • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "HM Cancri A": {
+    "file": "532.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "HM Cancri A • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "HM Cancri B": {
+    "file": "533.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "HM Cancri B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Procyon": {
+    "file": "534.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Procyon • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Procyon A": {
+    "file": "535.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Procyon A • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Procyon B": {
+    "file": "536.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Procyon B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Luhman 16": {
+    "file": "537.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Luhman 16 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Luhman 16 A": {
+    "file": "538.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Luhman 16 A • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Luhman 16 B": {
+    "file": "539.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Luhman 16 B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Gliese 229": {
+    "file": "540.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Gliese 229 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Gliese 229 Ba": {
+    "file": "541.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Gliese 229 Ba • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Gliese 229 Bb": {
+    "file": "542.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Gliese 229 Bb • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Gliese 229 A": {
+    "file": "543.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Gliese 229 A • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Kepler-47": {
+    "file": "544.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Kepler-47 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Kepler-47 A": {
+    "file": "545.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Kepler-47 A • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Kepler-47 B": {
+    "file": "546.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Kepler-47 B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "TOI-1338": {
+    "file": "547.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "TOI-1338 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "TOI-1338 A": {
+    "file": "548.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "TOI-1338 A • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "TOI-1338 B": {
+    "file": "549.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "TOI-1338 B • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "PSR B1957+20": {
+    "file": "550.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "PSR B1957+20 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Black Widow pulsar": {
+    "file": "551.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Black Widow pulsar • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Black Widow companion": {
+    "file": "552.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Black Widow companion • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "PSR J1023+0038": {
+    "file": "553.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "PSR J1023+0038 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Redback pulsar": {
+    "file": "554.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Redback pulsar • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Redback companion": {
+    "file": "555.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Redback companion • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Hercules X-1": {
+    "file": "556.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Hercules X-1 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Her X-1 pulsar": {
+    "file": "557.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Her X-1 pulsar • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "HZ Herculis": {
+    "file": "558.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "HZ Herculis • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Van Maanen's Star": {
+    "file": "559.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Van Maanen's Star • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "ZTF J1901+1458": {
+    "file": "560.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "ZTF J1901+1458 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "WISE 0855-0714": {
+    "file": "561.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "WISE 0855-0714 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Teide 1": {
+    "file": "562.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Teide 1 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "WR 124": {
+    "file": "563.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "WR 124 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "WR 134": {
+    "file": "564.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "WR 134 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Mira": {
+    "file": "565.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Mira • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "R Coronae Borealis": {
+    "file": "566.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "R Coronae Borealis • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Delta Cephei": {
+    "file": "567.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Delta Cephei • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "V838 Monocerotis": {
+    "file": "568.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "V838 Monocerotis • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "R Sculptoris": {
+    "file": "569.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "R Sculptoris • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Przybylski's Star": {
+    "file": "570.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Przybylski's Star • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "SIMP J01365663+0933473": {
+    "file": "571.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "SIMP J01365663+0933473 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "PSO J318.5-22": {
+    "file": "572.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "PSO J318.5-22 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "S5-HVS1": {
+    "file": "573.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "S5-HVS1 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "WD 1856+534": {
+    "file": "574.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "WD 1856+534 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "WD 1856+534 star": {
+    "file": "575.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "WD 1856+534 star • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "KELT-9": {
+    "file": "576.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "KELT-9 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "KELT-9 star": {
+    "file": "577.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "KELT-9 star • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "GJ 1214": {
+    "file": "578.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "GJ 1214 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "GJ 1214 star": {
+    "file": "579.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "GJ 1214 star • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "HL Tauri": {
+    "file": "580.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "HL Tauri • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "HL Tauri star": {
+    "file": "581.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "HL Tauri star • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "HL Tauri protoplanetary disk": {
+    "file": "582.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "HL Tauri protoplanetary disk • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Fomalhaut": {
+    "file": "583.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Fomalhaut • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Fomalhaut star": {
+    "file": "584.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Fomalhaut star • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Fomalhaut debris disk": {
+    "file": "585.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Fomalhaut debris disk • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Kepler-47 b": {
+    "file": "586.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Kepler-47 b • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Kepler-47 d": {
+    "file": "587.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Kepler-47 d • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Kepler-47 c": {
+    "file": "588.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Kepler-47 c • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "TOI-1338 b": {
+    "file": "589.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "TOI-1338 b • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "TOI-1338 c": {
+    "file": "590.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "TOI-1338 c • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "WD 1856+534 b": {
+    "file": "591.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "WD 1856+534 b • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "KELT-9 b": {
+    "file": "592.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "KELT-9 b • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "GJ 1214 b": {
+    "file": "593.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "GJ 1214 b • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Hourglass Nebula": {
+    "file": "594.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Hourglass Nebula • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Necklace Nebula": {
+    "file": "595.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Necklace Nebula • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Boomerang Nebula": {
+    "file": "596.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Boomerang Nebula • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Red Rectangle Nebula": {
+    "file": "597.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Red Rectangle Nebula • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Homunculus Nebula": {
+    "file": "598.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Homunculus Nebula • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Thackeray's Globules": {
+    "file": "599.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Thackeray's Globules • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Herbig–Haro 24": {
+    "file": "600.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Herbig–Haro 24 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Barnard 68": {
+    "file": "601.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Barnard 68 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Zeta Ophiuchi bow shock": {
+    "file": "602.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Zeta Ophiuchi bow shock • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "M1-67": {
+    "file": "603.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "M1-67 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "HLX-1": {
+    "file": "604.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "HLX-1 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "OGLE-2011-BLG-0462": {
+    "file": "605.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "OGLE-2011-BLG-0462 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "Quark star": {
+    "file": "606.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Speculative model. Gold marks a possible quark core inside a blue mantle of nuclear matter.",
+    "source": "SOURCES.md#theoretical-objects"
+  },
+  "Strange star": {
+    "file": "607.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Speculative model. Orange represents self-bound quark matter. The blue electron layer is greatly enlarged.",
+    "source": "SOURCES.md#theoretical-objects"
+  },
+  "Boson star": {
+    "file": "608.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Speculative model. Blue shading traces a possible density profile. Background light passes through the center.",
+    "source": "SOURCES.md#theoretical-objects"
+  },
+  "Gravastar": {
+    "file": "609.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Speculative model. Gold marks the enlarged shell surrounding a vacuum-energy interior.",
+    "source": "SOURCES.md#theoretical-objects"
+  },
+  "Primordial black hole": {
+    "file": "610.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Speculative model. The shadow and highly bent rays illustrate a nonrotating hole. Its origin cannot be determined from this view.",
+    "source": "SOURCES.md#theoretical-objects"
+  },
+  "Wormhole": {
+    "file": "611.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "Speculative model. Blue and amber mark light from opposite sides of a hypothetical throat.",
+    "source": "SOURCES.md#theoretical-objects"
+  },
+  "NGC 4650A": {
+    "file": "612.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "NGC 4650A • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "AT2019qiz": {
+    "file": "613.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "AT2019qiz • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
+  },
+  "GW170817": {
+    "file": "614.jpg",
+    "kind": "Simulator view",
+    "credit": "Universe Simulator",
+    "caption": "GW170817 • Illustrative model. Colors and scales are schematic.",
+    "source": "SOURCES.md#binary-stars-and-exotic-objects"
   }
 }

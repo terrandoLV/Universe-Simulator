@@ -95,6 +95,46 @@ def warp_height(p):
     return 5900 * edge**2 * p[:, 0] / np.maximum(1, radius)
 
 
+def arm_color(radius):
+    """Rose emission near the bar, transitioning through violet to blue."""
+    t = np.clip((radius - 12500) / 20500, 0, 1)[:, None]
+    return [1, .52, .62] + t * [-.76, -.10, .38] + t*(1-t) * [0, -.28, .72]
+
+
+def filaments(level):
+    """Braided emission ridges sampled at nearly constant physical spacing."""
+    layers = []
+    for i in range(4):
+        grid = np.linspace(0, 1, 1025)
+        path = spiral(i, grid)
+        arc = np.r_[0, np.cumsum(np.linalg.norm(np.diff(path, axis=0), axis=1))]
+        for j in range((3, 4, 5)[level]):
+            rng = np.random.default_rng(1290 + 10*i + j)
+            step = (550, 410, 320)[level]
+            distance = np.arange(0, arc[-1], step)
+            t = np.interp(distance, arc, grid)
+            p = spiral(i, t)
+            radius = np.linalg.norm(p[:, :2], axis=1)
+            phase = 3.2*i + 2.4*j
+            wave = np.sin(distance/5300 + phase) + .38*np.sin(distance/1570 + phase)
+            offset = (0, 1650, -1450, 3100, -2900)[j] + 820*wave
+            p[:, :2] *= (1 + offset/radius)[:, None]
+            p += rng.normal(size=p.shape) * [230, 230, 145]
+            p[:, 2] += warp_height(p)
+            knots = (.5 + .5*np.sin(distance/3400 + phase + wave))**3
+            fade = np.minimum(1, distance/8500) * np.minimum(1, (arc[-1]-distance)/21000)
+            color = arm_color(radius)
+            if j % 2:
+                color = .52*color + [.38, .42, .48]
+            power = (.095 + .19*knots) * fade * step/410 * (1 if j == 0 else .56)
+            layers.append(points(p, color, rng.uniform(1850, 3300, len(t)), power))
+    # A faint stellar envelope extends above and below the bright disk.
+    rng = np.random.default_rng(418)
+    halo = rng.normal(size=(260, 3)) * [17400, 17400, 5900]
+    layers.append(points(halo, [.24, .46, 1], 19200, .017))
+    return np.concatenate(layers)
+
+
 def generate(level):
     rng = np.random.default_rng(8482)
     rand, normal = rng.random, rng.normal
@@ -103,8 +143,8 @@ def generate(level):
     xyz = np.zeros((n, 3))
     cold = np.array(
         [
-            [0.4, 0.64, 1],
-            [0.52, 0.77, 1],
+            [0.73, 0.85, 1],
+            [0.85, 0.91, 1],
             [0.9, 0.93, 1],
             [0.96, 0.85, 0.68],
             [1, 0.47, 0.28],
@@ -112,8 +152,8 @@ def generate(level):
     )
     warm = np.array(
         [
-            [1, 0.56, 0.24],
-            [1, 0.72, 0.41],
+            [1, 0.84, 0.86],
+            [1, 0.91, 0.97],
             [1, 0.85, 0.62],
             [1, 0.98, 0.87],
             [1, 0.39, 0.21],
@@ -145,7 +185,7 @@ def generate(level):
         # associations and pink emission regions irregular.
         glow = knots
         envelope = np.ones(len(knots))
-        strength = 0.045 * (40000 / n) ** 0.8
+        strength = 0.031 * (40000 / n) ** 0.8
         if i < 4:
             grid = np.linspace(0, 1, 513)
             ridge = spiral(i, grid)
@@ -167,11 +207,11 @@ def generate(level):
         p[: k // 2] = knots[rng.integers(0, len(knots), k // 2)]
         w = (0.62 + rand(k) ** 2 * 2.35)[:, None]
         xyz[ix] = p + normal(size=(k, 3)) * w * [1410, 1410, 365]
-        widths = rng.uniform(4800, 9400, len(knots))
+        widths = rng.uniform(6500, 11500, len(knots))
         mist(
             haze,
             glow,
-            [0.26, 0.435, 0.88],
+            arm_color(np.linalg.norm(glow[:, :2], axis=1)),
             np.resize(widths, len(glow)),
             strength,
         )
@@ -189,16 +229,16 @@ def generate(level):
             lanes + normal(size=lanes.shape) * [400, 400, 135],
             [0.008, 0.004, 0.012],
             rng.uniform(1100, 4300, len(lanes)),
-            0.51,
+            0.20,
         )
         # Looser associations between ridges soften the edges of the star-forming lanes.
         spread = knots[::2] + normal(size=knots[::2].shape) * [2650, 2650, 320]
         mist(
             haze,
             spread,
-            [0.3, 0.38, 0.68],
-            rng.uniform(7600, 13000, len(spread)),
-            0.034 * (40000 / n) ** 0.84 * envelope[::2],
+            arm_color(np.linalg.norm(spread[:, :2], axis=1)),
+            rng.uniform(11200, 18400, len(spread)),
+            0.026 * (40000 / n) ** 0.84 * envelope[::2],
         )
     for j, (lo, hi) in enumerate(
         zip(
@@ -230,9 +270,9 @@ def generate(level):
             mist(
                 haze,
                 p[::13],
-                [1, 0.472, 0.174],
-                rng.uniform(4200, 10400, len(p[::13])),
-                0.035 * (40000 / n) ** 0.84,
+                [1, 0.78, 0.88],
+                rng.uniform(4900, 10700, len(p[::13])),
+                0.023 * (40000 / n) ** 0.84,
             )
         if j == 3:
             p *= [33000, 33000, 20500]
@@ -248,6 +288,9 @@ def generate(level):
         # Leave satellite galaxies and their associated gas unwarped.
         mask = np.abs(layer[:, 2]) < 20000
         layer[mask, 2] += warp_height(layer[mask])
+    # Broad, low-opacity light around the central bar and bulge.
+    halo = np.random.default_rng(162).normal(size=(175, 3)) * [7400, 6400, 2450]
+    mist(haze, halo, [1, .58, .70], 16400, .019)
     lum = rand(n) ** 5
     bright = (0.24 + 0.72 * lum) * [1.14, 1, 0.78][level]
     bright[(u >= 0.766) & (u < 0.94)] *= 0.42

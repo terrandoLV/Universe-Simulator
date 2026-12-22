@@ -24,12 +24,17 @@ def check(bench=False):
         for host, bodies in a.systems.groups.items():
             a.systems.positions(host)
             for idx, body in enumerate(bodies):
+                if body.get("model"):
+                    assert np.isfinite(body["local"]).all()
+                    continue
                 parent = a.atlas[body["parent"]]
                 phase = 0 if body["category"] == STAR else idx * 2.4 + 0.4
                 if body["period"]:
                     phase += 2 * np.pi * ((days / body["period"]) % 1)
                 tilt = np.radians(parent.get("tilt", 0))
-                expected = parent.get("local", 0) + orbit(body, phase, tilt)
+                expected = (
+                    0 if parent.get("pairs") else parent.get("local", 0)
+                ) + orbit(body, phase, tilt)
                 assert np.allclose(body["local"], expected, rtol=1e-13, atol=1e-13), (
                     body["name"]
                 )
@@ -182,7 +187,7 @@ def check(bench=False):
     assert np.allclose(a.cam.pos[:2], np.array([-76, 47]) / a.map.signs)
     button("I")
     button(("browse", "Planets"))
-    assert len(a.search.matches(a)) == 59
+    assert len(a.search.matches(a)) == 69
     key(pg.K_ESCAPE)
     frame()
     button("M")

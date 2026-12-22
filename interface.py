@@ -476,6 +476,9 @@ class UI:
         if cam.mode == "Sky":
             self.label(f"{cam.fov:.0f}° field of view", 24, h - 53, 15, WHITE, True)
             self.label("From the Sun", 24, h - 31, 14, SUB)
+        elif a.theory_view():
+            self.label("Speculative", 24, h - 53, 14, (255, 210, 148), True)
+            self.label("Not to scale", 24, h - 31, 14, SUB)
         else:
             # Reserve space for the distance label before the shortcut bar.
             span = min(108, max(34, (w - sum(widths)) // 2 - 125))
@@ -579,9 +582,12 @@ class UI:
                 m.hits.append((rect, n))
                 occupied.append(rect)
                 continue
+            resolved = chosen and cat == "Neutron stars" and n == a.location
             if chosen or hover:
                 col = WHITE
                 radius = round(14 + 2 * math.sin(pg.time.get_ticks() * 0.004))
+                if resolved:
+                    radius += max(0, round(a.beams.star_radius(h, d)) - 9)
                 if cat == BH and d < 6:
                     radius = min(round(a.cam.focal(h) * 0.13 / d) + 12, h // 3)
                 if cat != BH or d > 6:
@@ -620,7 +626,7 @@ class UI:
             y2 = y + 27 if y > h * 0.55 else y - 28
             if cam.dist > 500000 and n == "Andromeda Galaxy":
                 y2 = y - 29
-            x2 = x + side * 24
+            x2 = x + side * (radius + 14 if resolved else 24)
             rect = pg.Rect(x2 if side > 0 else x2 - width, y2 - 13, width, 26)
             if (
                 rect.x < 3
@@ -630,7 +636,11 @@ class UI:
                 continue
             if cat == CON and not chosen and cam.mode != "Sky" and len(occupied) > 4:
                 continue
-            self.aaline(col, (x + side * 5, y + (5 if y2 > y else -5)), (x2, y2))
+            self.aaline(
+                col,
+                (x + side * (radius if resolved else 5), y + (5 if y2 > y else -5)),
+                (x2, y2),
+            )
             self.box(rect, BG, None)
             self.label(txt, *rect.center, 14, col, True, "center")
             occupied.extend([rect, pg.Rect(x - 14, y - 14, 28, 28)])
@@ -673,7 +683,23 @@ class UI:
         x = self.w - w - 18
         self.panel = self.box((x, 82, w, self.h - 170), DARK, EDGE)
         self.actions.append((self.panel, "none"))
-        self.label(o["category"].upper(), x + 20, 108, 13, WHITE, True)
+        if a.systems.lab.current:
+            self.button(
+                (x + 18, 94, min(168, w - 160), 30),
+                "Binary controls",
+                ("binary", "Panel"),
+                px=14,
+            )
+        else:
+            self.label(
+                o["category"].upper(),
+                x + 20,
+                108,
+                13,
+                WHITE,
+                True,
+                limit=w - 158 if o.get("guide") else w - 70,
+            )
         self.button((x + w - 45, 94, 30, 30), "×", "close", px=20)
         self.label(o["name"], x + 20, 143, 25, WHITE, True, limit=w - 39)
         self.label(o["classification"], x + 20, 173, 15, SUB, limit=w - 39)
@@ -763,6 +789,17 @@ class UI:
                     r, key = self.actions.pop()
                     self.actions.append((r.clip(clip), key))
             y += 34 * ((len(links) + 1) // 2) + 18
+        if o.get("guide"):
+            self.clip(None)
+            jump = max(0, y + self.scroll - clip.top - 14)
+            at_notes = self.scroll >= jump
+            self.button(
+                (x + w - 135, 94, 82, 30),
+                "Top" if at_notes else "Read",
+                ("read-guide", 0 if at_notes else jump),
+                px=14,
+            )
+            self.clip(clip)
         self.label(
             "WHY IS THIS OBJECT INTERESTING?" if o.get("cosmic") else "FIELD NOTES",
             left,
@@ -780,8 +817,14 @@ class UI:
             if "nph-sesame" in ref:
                 ref = "CDS Sesame · " + o["lookup"]
             notes.append("Source   ·   " + ref.replace("/", " / "))
+        paragraphs = o["text"].split("\n\n")
+        headings = set()
+        for title, body in o.get("guide", []):
+            headings.add(title)
+            paragraphs.append(title)
+            paragraphs.extend(body.split("\n\n"))
         for par in (
-            o["text"].split("\n\n")
+            paragraphs
             + notes
             + [
                 "Estimates are approximate. Object sizes and glow are exaggerated for visibility.",
@@ -790,10 +833,12 @@ class UI:
                 else "References   /   " + o["source"] + " · See SOURCES.md",
             ]
         ):
-            for line in wrap(par, self.px(w - 46), self.px(16)):
+            heading = par in headings
+            color = (255, 210, 148) if heading else WHITE if par in paragraphs else SUB
+            for line in wrap(par, self.px(w - (64 if heading else 46)), self.px(16)):
                 if clip.top - 12 < y < clip.bottom + 12:
-                    self.label(line, left, y, 16, WHITE if par in o["text"] else SUB)
-                y += 22
+                    self.label(line, left, y, 16, color, heading)
+                y += 24 if heading else 22
             y += 12
         self.clip(None)
         self.maxscroll = max(0, y + self.scroll - clip.bottom)

@@ -42,7 +42,10 @@ class Search:
         for n in pool:
             if n not in self.index:
                 continue
-            if k in CATEGORIES and self.atlas[n]["category"] != k:
+            if k in CATEGORIES and k not in (
+                self.atlas[n]["category"],
+                self.atlas[n].get("group"),
+            ):
                 continue
             candidates = [
                 (0 if x == q else 1 if x.startswith(q) else 2, i, name)
@@ -92,8 +95,8 @@ class Search:
         w = min(795, u.w - 50)
         x = (u.w - w) // 2
         results = self.matches(a)
-        self.page = max(2, min(9, (u.h - 321) // 44))
-        u.box((x, 73, w, 219 + self.page * 44), DARK, EDGE)
+        self.page = max(2, min(9, (u.h - 358) // 44))
+        u.box((x, 73, w, 256 + self.page * 44), DARK, EDGE)
         for i, k in enumerate(self.filters):
             r = pg.Rect(
                 x + 12 + (i % 6) * ((w - 21) // 6),
@@ -102,12 +105,12 @@ class Search:
                 31,
             )
             u.button(r, k, ("filter", k), k == self.category, px=14)
-        u.button((x + 12, 237, 90, 28), "Library", "I", px=14)
-        u.label(f"{len(results)} RESULTS", x + 116, 252, 13, WHITE, True)
+        u.button((x + 12, 274, 90, 28), "Library", "I", px=14)
+        u.label(f"{len(results)} RESULTS", x + 116, 289, 13, WHITE, True)
         u.label(
             "↑ ↓   Browse      Enter   Travel      Esc   Close",
             x + w - 18,
-            252,
+            289,
             13,
             SUB,
             False,
@@ -120,7 +123,7 @@ class Search:
         for j, (_, i, n, alias) in enumerate(
             results[self.offset : self.offset + self.page]
         ):
-            r = pg.Rect(x + 13, 271 + j * 44, w - 29, 41)
+            r = pg.Rect(x + 13, 308 + j * 44, w - 29, 41)
             if j + self.offset == self.cursor or r.collidepoint(u.mouse):
                 u.box(r, HOVER, None)
             u.label(n, r.x + 12, r.centery, 16, WHITE, True, limit=w * 0.45)
@@ -141,13 +144,13 @@ class Search:
                 msg = "Choose Add to favorites on any object panel."
             if not a.query and self.category == "Recent":
                 msg = "Travel to an object to see it here."
-            u.label(msg, x + w // 2, 311, 16, SUB, False, "center")
+            u.label(msg, x + w // 2, 348, 16, SUB, False, "center")
         if len(results) > self.page:
             h = self.page * 44
             u.box(
                 (
                     x + w - 12,
-                    271 + h * self.offset / len(results),
+                    308 + h * self.offset / len(results),
                     3,
                     max(12, h * self.page / len(results)),
                 ),

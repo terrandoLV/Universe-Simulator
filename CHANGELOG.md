@@ -2,6 +2,40 @@
 
 ## Unreleased
 
+## [v1.2.0](https://github.com/terrandoLV/Universe-Simulator/releases/tag/v1.2.0) · 2026-12-22
+
+### Added
+
+- **Binary controls** let you explore 28 systems. Follow a companion, switch between nested pairs, drag through an orbit or play it backward. Compare masses and radii, show velocity and gravity directions, or turn Algol edge-on and watch the light curve dip.
+- **Two moving suns** illuminate circumbinary worlds. Visit Kepler-47 and TOI-1338, then compare a planet around a white dwarf with a free-floating world.
+- **Stellar interactions** show gas streams, accretion disks, colliding winds, nova flashes, pinwheel dust and two rotating pulsars. These effects and the Roche outlines are illustrative.
+- The **offline atlas** now has 614 entries and 140 new gallery views. Browse stellar types, ten new gas and dust formations, merger debris and a polar ring galaxy. Six speculative models have their own Theoretical Objects category.
+- **Universe Academy** adds three guided courses and 15 stops on binary motion, compact stars and stellar debris, with quizzes and bookmarks.
+- **Black hole lensing** bends the surrounding star field and brings the far side of the accretion disk into view above and below the shadow. Orbit a black hole to see the arcs change with your viewing angle.
+- **Pulsars and magnetars** now have textured surfaces, bright poles, curved magnetic field lines and rotating beams. Pulsars shine blue-white and magnetars glow amber.
+- **Quasars, blazars, microquasars and radio galaxies** show continuous jets with bright knots moving outward. Radio jets line up with their lobes. You can also see jets at M87*, the Centaurus A black hole, GRO J1655-40 and GRS 1915+105, and in the wider views of M87, Centaurus A and 2MASX J23453268-0449256.
+
+### Changed
+
+- **Theoretical Objects** now have six new models. The quark star, strange star and gravastar show complete surfaces in 3D. Their gallery pictures retain the cutaways. Compare a transparent boson star with a black hole shadow and look through an Ellis wormhole toward a second sky. Close-up views are labeled speculative and omit the physical scale.
+- Choose **Read** to jump to the field notes in 75 articles. The 46 new guides explain unusual stars, compact binaries, stellar explosions and theoretical objects, including which details come from observations and which depend on a model.
+- The **Milky Way** has a luminous white core, rose and violet inner arms, and blue gas filaments that follow the warped outer disk. The glow softens edge-on. Star glints and fine gas strands fade as you move in for a closer look.
+- **Accretion disks** show moving bands of gas that orbit faster near the inner edge. The approaching side looks brighter. GRS 1915+105 has a blue-white disk, while the dormant Gaia BH1, BH2 and BH3 show a faint outline without a bright disk.
+- Arrival angles give a clearer view of black hole shadows, disks and jets. Jet length and apparent disk size decrease gradually as you zoom out.
+- Press **Space** to pause the disk, beam and jet animations. Press **Tab** to hide the interface while keeping the effects visible.
+
+### Fixed
+
+- **Neutron stars** stay visible beyond two light-years. As you zoom out, the beams and magnetic field lines fade while the star shrinks to a point. Selection rings and labels now sit clear of the enlarged surface.
+- **PSR B1257+12** keeps its beams centered on the pulsar when you visit its planets. The star also stays visible during the transition from a close-up to a distant system view.
+- Visited stars, planetary systems and local black holes retain a point of light when their detailed models become too small to see. The black hole transition accounts for window size.
+
+### Rendering and tests
+
+- The renderer reuses precomputed light paths for a nonrotating black hole. The [modeling notes](SOURCES.md#black-hole) explain the limits of background lensing and the illustrative colors, sizes and motion.
+- Expanded zoom tests to check the rendered star and both beams independently of labels and selection rings. Additional checks cover distant stars, planetary systems, black holes and quasars.
+- Tested 21 black hole and quasar views at seven camera settings each and checked 731 zoom cases on each of the Low, Medium and High presets.
+
 ## [v1.1.0](https://github.com/terrandoLV/Universe-Simulator/releases/tag/v1.1.0) · 2026-12-21
 
 ### Added

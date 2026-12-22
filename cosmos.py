@@ -130,6 +130,24 @@ def detail(o, level):
         power *= 0.08 + 0.92 * np.cos(a * (2 if n == "Einstein Cross" else 1)) ** 8
         xyz[: N // 5] = g.normal(0, 0.057, (N // 5, 3))
         rgb[: N // 5] = [1, 0.68, 0.36]
+    elif kind == "Polar ring galaxy":
+        r=g.normal(.4,.024,N)
+        xyz=np.column_stack((r*np.cos(a),g.normal(0,.026,N),r*np.sin(a)))
+        xyz[t<.6]=g.normal(size=((t<.6).sum(),3))*[.16,.08,.035]
+        rgb[t<.6]=[1,.76,.47]
+    elif kind == "Tidal disruption event":
+        r=.06+.55*t**3
+        xyz=np.column_stack((r*np.cos(9*t),r*np.sin(9*t),t*.07))
+        xyz+=g.normal(size=xyz.shape)*(.006+.025*t[:,None]**10)
+        rgb[t>.4]=[1,.47,.16]
+        widths*=1.8
+        power*=.54
+    elif kind == "Kilonova":
+        xyz=g.normal(size=(N,3))
+        xyz*=g.normal(.38,.06,(N,1))/np.linalg.norm(xyz,axis=1)[:,None]
+        rgb[abs(xyz[:,2])<.22]=[1,.26,.08]
+        xyz[:,2]*=1.36
+        widths*=2.2
     elif k == "Events" or k == "Quasars":
         xyz = g.normal(size=(N, 3)) * (0.01 + 0.12 * t[:, None] ** 3)
         rgb[t < 0.4] = [1, 0.62, 0.22]
@@ -290,6 +308,12 @@ class Universe:
         # The large-scale illustration belongs to the visited region.
         # Opening a different article leaves the current view intact.
         o = a.atlas.get(a.location, {})
+        if o.get("speculative"):
+            a.black_hole.illustrate(
+                c, (a.ui.px(a.view[0]), a.ctx.viewport[3]), c.eye-o["xyz"],
+                o["illustration"], a.beams.time, r.noise,
+            )
+            return
         if D < 3.2 * M and not o.get("cosmic") and np.linalg.norm(c.eye) < 4 * M:
             return
         if self.level != r.level:
@@ -381,7 +405,7 @@ class Universe:
             a.black_hole.render(
                 local,
                 (a.ui.px(a.view[0]), a.ctx.viewport[3]),
-                pg.time.get_ticks() * 0.001,
+                a.beams.time, o["name"], a.renderer.noise,
             )
 
     def labels(self):
@@ -454,27 +478,6 @@ class Universe:
         p, z = c.project(o["xyz"], a.view)
         if z <= 0 or max(abs(p)) > 4000:
             return
-        if (
-            o["category"] == "Quasars"
-            or o["classification"] in ("Microquasar", "Radio galaxy")
-            or a.selected in ("M87*", "Centaurus A black hole")
-        ):
-            t = pg.time.get_ticks() * 0.001
-            axis = (c.basis @ np.array([0.32, 0.11, 1.0]))[:2] * [1, -1]
-            projected = np.linalg.norm(axis)
-            if projected < 0.001:
-                return
-            axis /= projected
-            inner = (
-                0.124 * c.focal(h) / z
-                if o.get("bh") or o["category"] == "Black holes"
-                else 0
-            )
-            for sign in (-1, 1):
-                for j in range(42):
-                    f = (j / 42 + t * 0.09) % 1
-                    q = p + axis * sign * (inner + projected * f * h * 0.39)
-                    u.circle((167, 202, 255, int(170 * (1 - f))), q, 1 + f * 3)
         if self.band and a.selected != "Bullet Cluster":
             if self.band == 1:
                 for sign in (-1, 1):
