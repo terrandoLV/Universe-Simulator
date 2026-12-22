@@ -230,6 +230,9 @@ class Academy:
             )
         else:
             pages("Did you know?", o["text"])
+            for _, body in o.get("guide", []):
+                for paragraph in body.split("\n\n"):
+                    pages("Field notes", paragraph)
         fields = [o["classification"]]
         if o.get("location"):
             fields.append("Location   ·   " + o["location"])
@@ -454,6 +457,9 @@ class Academy:
                 "Sun",
                 "Sun",
                 "Milky Way",
+                "Sun",
+                "Sirius B",
+                "Solar System",
             ][self.idx]
             a.cosmos.second = other if other != a.selected else "Sun"
         elif k == "details":
@@ -828,8 +834,8 @@ class Academy:
         total = len(self.state["done"])
         ids = [
             i
-            for i in range(15)
-            if not f or i // 5 + 1 == f or f == 4 and i in self.state["done"]
+            for i in range(len(self.books))
+            if not f or min(2, i // 5) + 1 == f or f == 4 and i in self.state["done"]
         ]
         rows = [ids, self.state["pins"], GLOSSARY][max(0, f - 4)]
         count = 3 if f < 5 else 5
@@ -892,7 +898,8 @@ class Academy:
                     )
                 u.label(book["title"], xx + 12, y + 315, 16, WHITE, True, limit=219)
                 u.label(
-                    LEVELS[i // 5] + f"   •   {len(ch)} stops   •   ~{len(ch)} min",
+                    LEVELS[min(2, i // 5)]
+                    + f"   •   {len(ch)} stops   •   ~{len(ch)} min",
                     xx + 12,
                     y + 341,
                     13,
@@ -914,7 +921,7 @@ class Academy:
                 )
                 b((xx + 169, y + 400, 63, 34), "First", "visit", (i, 0))
         u.label(
-            f"{total} / 15 badges   •   {len(self.state['scores'])} quizzes",
+            f"{total} / {len(self.books)} badges   •   {len(self.state['scores'])} quizzes",
             x + 23,
             y + 482,
             15,

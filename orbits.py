@@ -2,14 +2,17 @@
 """Analytical local coordinates. Lengths in AU within a system and ly outside it."""
 
 import math
+from copy import copy
 from pathlib import Path
 
 import moderngl as gl
 import numpy as np
 import pygame as pg
 
+import binary
 from galaxy import points
 from objects import color
+from phenomena import effects, surface
 
 AU = 1 / 63241.077
 TIMES = [0, 1 / 86400, 1 / 24, 1, 30, 365.25]
@@ -47,7 +50,11 @@ def ellipse(o, E, tilt):
 class Systems:
     def __init__(self, a):
         self.a = a
-        self.hosts = {n: o for n, o in a.atlas.items() if o.get("overview")}
+        self.hosts = {
+            n: o for n, o in a.atlas.items() if o.get("overview") or o.get("solo")
+        }
+        self.lab = binary.Lab(self)
+        self.origins = {n: h["xyz"].copy() for n, h in self.hosts.items()}
         self.host_names = tuple(self.hosts)
         self.host_xyz = np.array([o["xyz"] for o in self.hosts.values()])
         self.groups = {
@@ -90,6 +97,10 @@ class Systems:
         for o in a.atlas.values():
             if "belt" in o:
                 r = self.rng.uniform(*o["belt"], 4600)
+                if o["name"].startswith("HL Tauri"):
+                    r = self.rng.choice(
+                        [16, 32, 48, 62, 82, 102], len(r)
+                    ) + self.rng.normal(0, 2, len(r))
                 t = self.rng.uniform(0, 6.283, len(r))
                 xyz = np.column_stack(
                     (
@@ -107,9 +118,12 @@ class Systems:
                 )
 
     def positions(self, host):
-        if self.updated.get(host) == self.time:
+        h = self.hosts[host]
+        days = self.time + h.get("offset", 0)
+        index = self.lab.index if h is self.lab.current else 0
+        if self.updated.get(host) == (days, index):
             return
-        origin = self.hosts[host]["xyz"]
+        origin = self.origins[host]
         bodies = self.groups[host]
         if host not in self.elements:
             parents = [self.a.atlas[o["parent"]] for o in bodies]
@@ -140,14 +154,26 @@ class Systems:
             host
         ]
         # Solve all bodies together, then compose parent offsets in catalog order.
-        E = eccentric_anomaly(e, base + math.tau * ((self.time / periods) % 1))
+        E = eccentric_anomaly(e, base + math.tau * ((days / periods) % 1))
         y = np.sin(E) * minor
         vectors = np.column_stack((np.cos(E) - e, y * cos_i, y * sin_i))
         offsets = (rotations @ vectors[:, :, None])[:, :, 0] * axes[:, None]
         for o, par, offset in zip(bodies, parents, offsets):
-            o["local"] = par.get("local", 0) + offset
+            o["local"] = (
+                offset
+                if o.get("model") or par.get("pairs")
+                else par.get("local", 0) + offset
+            )
             o["xyz"] = origin + o["local"] * AU
-        self.updated[host] = self.time
+        if h.get("pairs"):
+            nodes = binary.solve(h, days, eccentric_anomaly)
+            h["local"] = nodes[-1 - index]
+            h["xyz"] = origin + h["local"] * AU
+            for i, n in enumerate(h["members"]):
+                o = self.a.atlas[n]
+                o["local"] = nodes[i]
+                o["xyz"] = origin + nodes[i] * AU
+        self.updated[host] = (days, index)
 
     def keep_outside(self, c):
         for host, system in self.hosts.items():
@@ -168,6 +194,15 @@ class Systems:
         if not o.get("system"):
             return o["zoom"], None, None
         self.positions(o["system"])
+        if o.get("pairs"):
+            i = self.lab.index
+            aspect = max(0.52, (self.a.size[0] - 394) / self.a.size[1])
+            factor = max(2.95, 2.65 / aspect) * (1 + o["pairs"][i][3])
+            return (
+                AU * o["pair_axes"][i] * factor,
+                0.15,
+                0.15 if o["name"] == "Algol" else 0.65,
+            )
         if "radius" not in o:
             return o["zoom"], 0.1, 0.85
         r = o["radius"]
@@ -176,7 +211,7 @@ class Systems:
         ratio = max(0.5, (self.a.size[0] - 390) / self.a.size[1])
         if ring:
             fill = min(0.40, 0.365 * ratio)
-        if o["category"] == "Stars":
+        if o["category"] == "Stars" or o.get("model"):
             return r * 5, 0.2, 0.2
         light = -o["local"]
         az = math.atan2(light[0], -light[1])
@@ -219,8 +254,15 @@ class Systems:
             return
         offsets = self.host_xyz - c.eye
         host = self.host_names[np.argmin(np.einsum("ij,ij->i", offsets, offsets))]
-        origin = self.hosts[host]["xyz"]
+        origin = self.origins[host]
         sep = np.linalg.norm(c.eye - origin)
+        chosen = a.atlas.get(a.location, {}).get("system")
+        if chosen in self.hosts and np.linalg.norm(c.eye - self.origins[chosen]) < min(
+            2.0, sep + 0.00001
+        ):
+            host = chosen
+            origin = self.origins[host]
+            sep = np.linalg.norm(c.eye - origin)
         if sep > 2.0:
             host = None
         state = (host, a.renderer.level)
@@ -232,6 +274,7 @@ class Systems:
         if host is None:
             return
         self.positions(host)
+        hst = self.hosts[host]
         eye = (c.eye - origin) / AU
         obj = a.atlas.get(a.selected, {})
         if (
@@ -247,7 +290,7 @@ class Systems:
         prog["screen"].value = screen
         prog["offsetX"].value = w / screen[0] - 1.0
         prog["focal"].value = f
-        prog["clock"].value = pg.time.get_ticks() * 0.001
+        prog["clock"].value = a.beams.time
         prog["clouds"].value = 3
         prog["surface"].value = 2
         prog["basis"].write(c.basis.T.astype("f").tobytes())
@@ -261,6 +304,10 @@ class Systems:
                 )
                 if fade > 0.02:
                     rend.draw(o["name"], 5, fade)
+        if hst.get("pairs"):
+            self.lab.guides(hst, origin)
+        effects(a, hst, eye)
+        stars = [o for o in self.groups[host] if o["category"] == "Stars"]
         bodies = []
         # Fade guides as the globe grows, before they cross the foreground.
         apparent = obj.get("radius", 0) / max(c.dist, 1e-16)
@@ -275,7 +322,9 @@ class Systems:
                 scale = c.dist / AU / o["axis"]
                 opacity = guide_alpha * min(1, scale * 1.5, 14 / max(0.001, scale))
                 if opacity > 0.07:
-                    curve = self.paths[n] + par.get("local", 0)
+                    curve = self.paths[n] + (
+                        0 if par.get("pairs") else par.get("local", 0)
+                    )
                     a.paths([origin + curve * AU], (210, 218, 230, int(90 * opacity)))
             if v[2] <= 0:
                 continue
@@ -292,7 +341,7 @@ class Systems:
             bodies.append((v[2], n, o, delta, xy, size, r))
         self.ctx.blend_func = gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA
         for z, n, o, delta, xy, size, r in sorted(bodies, reverse=True):
-            star = o["category"] == "Stars"
+            star = o["category"] == "Stars" or bool(o.get("model"))
             if sep > 0.025 and not star:
                 continue
             if sep > 0.4:
@@ -301,20 +350,44 @@ class Systems:
                 continue
             p = a.ui.logical(xy)
             self.hits.append((n, p, size / a.ui.scale))
+            if o.get("model") == "Black hole" and size > 0.7:
+                local = copy(c)
+                local.eye = -delta * 0.118 / r
+                a.black_hole.render(local, viewport, a.beams.time, n, rend.noise)
+                continue
+            if star and (
+                o.get("model") == "Pulsar" or o.get("classification") == "Pulsar"
+            ):
+                a.beams.draw(a, viewport, body=o, center=xy, size=size)
 
             def setv(k, v):
                 prog[k].value = v
 
             setv("center", tuple(c.basis @ delta / r))
-            setv("radiusPx", max(0.001, size))
+            # The glow quad divides by the true projected radius to maintain a
+            # pixel-sized footprint even for a neutron star far below one pixel.
+            setv("radiusPx", max(1e-12, size) if star else max(0.001, size))
             setv("tilt", math.radians(o["tilt"]))
             setv(
                 "rotation",
-                math.tau * ((self.time / (o["spin"] or 100)) % 1)
+                math.tau
+                * (((self.time + hst.get("offset", 0)) / (o["spin"] or 100)) % 1)
                 + (0.8 if n == "Earth" else 0.0),
             )
             light = -o["local"]
             setv("light", tuple(light / max(np.linalg.norm(light), 1e-9)))
+            setv("light2", (0.0, 0.0, 0.0))
+            setv("weights", (1.0, 0.0))
+            if not star and hst.get("pairs"):
+                rays = binary.lights(stars, o["local"])
+                setv("light", tuple(rays[0][0]))
+                setv("light2", tuple(rays[1][0]))
+                setv("weights", (rays[0][1], rays[1][1]))
+            style, gain, expansion = surface(o, a.beams.time)
+            setv("feature", style)
+            setv("gain", gain)
+            setv("motion", a.beams.time)
+            setv("stretch", expansion)
             setv(
                 "tint",
                 tuple(
@@ -344,7 +417,7 @@ class Systems:
                 else 5
                 if n == "Haumea"
                 else 6
-                if o.get("escape")
+                if o.get("escape") or n == "WASP-12 b"
                 else 7
                 if n == "Titan"
                 else 0,
@@ -397,6 +470,11 @@ class Systems:
             if r > 52 or not a.prefs["Star names"] and n != a.selected:
                 continue
             box = pg.Rect(x + max(8, r + 4), y - 12, min(224, 16 + 9 * len(n)), 24)
+            if a.atlas[n].get("model"):
+                box.centerx = max(box.w // 2 + 4, min(a.view[0] - box.w // 2 - 4, x))
+                box.bottom = y - max(13, r + 8)
+                if any(box.colliderect(b) for b in used):
+                    box.top = y + max(13, r + 8)
             if box.right > a.view[0]:
                 box.right = x - 9
             if not any(box.colliderect(b) for b in used):

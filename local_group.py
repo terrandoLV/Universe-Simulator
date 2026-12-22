@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-only
+# SPDX-License-Identifier: GPL-3.0-only
 """Local Group detail selection and a separate, tilted M31 particle disk."""
 
 import math
@@ -23,7 +24,7 @@ class Group:
         self.frame = np.array(a.atlas[M31]["frame"])
         self.galaxies = [o for o in a.atlas.values() if o.get("galaxy")]
         self.rays = np.random.default_rng(3).uniform(-1, 1, (95, 2))
-        self.blackholes = [o for o in a.atlas.values() if o["category"] == BH]
+        self.blackholes = [o for o in a.atlas.values() if o["category"] == BH and not o.get("system")]
         for o in a.atlas.values():
             if o.get("m31") and o.get("axes"):
                 n = o["name"]
@@ -205,7 +206,7 @@ class Group:
             if np.linalg.norm(delta) < 130:
                 local = copy(c)
                 local.eye = delta
-                a.black_hole.render(local, size, pg.time.get_ticks() * 0.001)
+                a.black_hole.render(local, size, a.beams.time, o["name"], a.renderer.noise)
 
     def guides(self):
         a = self.a
@@ -245,40 +246,3 @@ class Group:
                     p,
                     p + v * 17 * c.boost,
                 )
-        if (
-            a.selected
-            and (
-                "PSR" in a.selected
-                or a.atlas[a.selected]["category"] == "Neutron stars"
-            )
-            and c.dist < 2
-            and c.mode != "Sky"
-        ):
-            obj = a.atlas[a.selected]
-            p = obj["xyz"]
-            r = obj.get("radius", 0.055)
-            t = pg.time.get_ticks() * 0.002
-            vec = np.array([np.cos(t) * 0.56, np.sin(t) * 0.56, 1])
-            xy, z = c.project(p, a.view)
-            if z > 0:
-                # Project each half from the source. A tip behind the eye
-                # still leaves a visible ray extending to the viewport edge.
-                w, h = a.view
-                center = np.array([w / 2, h * (1 - c.shift) / 2])
-                axis = c.basis @ (vec * (5 * r))
-                delta = axis[:2] * [1, -1] * c.focal(h) - (xy - center) * axis[2]
-                extent = np.linalg.norm(delta)
-                if extent > 0:
-                    limit = np.linalg.norm(xy - center) + math.hypot(w, h)
-                    for sign in (-1, 1):
-                        depth = z + sign * axis[2]
-                        end = xy + sign * delta / max(depth, extent / limit)
-                        if max(abs(xy)) < 1e8:
-                            segment = pg.Rect(0, 0, w, h).clipline(
-                                tuple(xy), tuple(end)
-                            )
-                            if segment:
-                                ui.aaline((187, 218, 255, 230), *segment)
-                if not (0 <= xy[0] < w and 0 <= xy[1] < h):
-                    return
-                ui.circle((233, 248, 255), xy, 8)

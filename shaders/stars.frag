@@ -22,6 +22,11 @@ void main(){
         float n=texture(noiseTex,cloudUV).r;
         shape=g*(.4+1.95*n*n);
     }
+    if(kind==11){
+        vec2 q=abs(uv);
+        float rays=exp(-min(q.x,q.y)*75.)*exp(-3.8*sqrt(d));
+        shape=(.46*rays+.28*exp(-25.*d)+exp(-310.*d))*(1.-smoothstep(.65,1.,d));
+    }
     if(kind==2) shape=.22*g+exp(-29.*d)+.65*(1.-smoothstep(.025,.036,d));
     if(kind==4){
         float r=sqrt(d);

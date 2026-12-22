@@ -101,6 +101,9 @@ def main():
         a.action("Y")
         act("filter", i)
         frame()
+    # The two future epochs belong to the cosmic history course only.
+    act("visit", (14, 0))
+    a.action("skip")
     for name in [
         "Epochs",
         "Light",

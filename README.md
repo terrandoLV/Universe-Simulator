@@ -22,7 +22,7 @@ Original code is licensed under [GNU GPL version 3 only](LICENSE) (`GPL-3.0-only
 
 ## Universe Academy
 
-Press **Y** or click **Tours** for 15 guided courses with 155 chapters. **Quick tours** retains the five shorter routes. Start with *Our Cosmic Address*. Browse by difficulty, review completed tours or jump to a bookmark. **First** starts at chapter one. **Resume** restores the most recently visited stop. Card durations are estimates. Reading time varies with the number of pages at each stop.
+Press **Y** or click **Tours** for 18 guided courses with 170 chapters. **Quick tours** retains the five shorter routes. Start with *Our Cosmic Address*. Browse by difficulty, review completed tours or jump to a bookmark. **First** starts at chapter one. **Resume** restores the most recently visited stop. Card durations are estimates. Reading time varies with the number of pages at each stop.
 
 - Drag the guide window by its title bar. **Continue** takes you through the lesson, full field notes, facts and measurements, then on to the next stop. **Back** revisits a page. Click the photo to enlarge it. **Optional labs** contains the interactive demonstrations. Select **Return to dialogue** to resume reading. Atlas details leaves the lesson.
 - Use Left and Right for dialogue pages, Enter to advance, Prev stop and Next stop to jump between destinations, Space to pause playback, F to refocus, Tab to hide the HUD and Esc to close a tool or exit the lesson. The minus button collapses the panel. Select **Show guide** to reopen it.
@@ -50,13 +50,13 @@ Select **Compare size** or **Measure distance** under a picture. Click either na
 
 The timeline is a separate reconstruction. Drag the slider through eleven epochs. Its logarithmic spacing includes a minimum gap for nearby dates. Use **Exit** to return. The lens demonstration, jet particles, band overlays and Bullet Cluster gas and mass diagram are educational illustrations. Distance tint uses measured redshift where available for named sources and illustrative radial colors for the simulated web.
 
-The map uses 9,112 redshift tracers and a seeded network with 20,000, 60,000 or 150,000 decorative points across three scales. Scale layers load on first use. These tracers are scenery. Only the 474 named entries have information panels. The web, void shapes and galaxy models are schematic. See [data and limitations](SOURCES.md#observable-universe) for the distance model and references.
+The map uses 9,112 redshift tracers and a seeded network with 20,000, 60,000 or 150,000 decorative points across three scales. Scale layers load on first use. These tracers are scenery. Only the 614 named entries have information panels. The web, void shapes and galaxy models are schematic. See [data and limitations](SOURCES.md#observable-universe) for the distance model and references.
 
 Run `python cosmic_checks.py` in the installed environment for the eight long routes, the new catalog, tours, comparison presets and preset benchmarks. The original `check.py` and `journeys.py` remain available.
 
 ## Offline picture gallery
 
-Select any of the 474 objects and click the picture in its information panel to enlarge it. Press Esc or click the close button to return. Each 1024 × 768 JPEG is stored locally in `assets/gallery`. The viewer loads pictures on demand and keeps a small cache.
+Select any of the 614 objects and click the picture in its information panel to enlarge it. Press Esc or click the close button to return. Each 1024 × 768 JPEG is stored locally in `assets/gallery`. The viewer loads pictures on demand and keeps a small cache.
 
 This edition uses model views, diagrams, constellation charts and microwave maps. The pictures illustrate the simulation and can exaggerate color, size and spacing. See the credit in each enlarged view and the [gallery notes](SOURCES.md#picture-gallery).
 
@@ -88,6 +88,24 @@ Open the extracted **Universe Simulator** folder as your project. Choose the exi
 - **Explore a nursery.** Press **/**, type **M42**, then press Enter. Compare the Orion Nebula with the Tarantula Nebula, then look up R136 and R136a1. These last three objects share a host galaxy at very different scales.
 - **Visit the center.** Press **B** and drag to tilt the disk around Sagittarius A*. Search for Fermi Bubbles to see the reach of gamma-ray emission on a much larger scale.
 - **Look beyond the disk.** Press **M** and choose **Satellite overview**. The Milky Way, Large Magellanic Cloud and Small Magellanic Cloud are displayed together. Press **G** to return.
+
+## Reading the new views
+
+Press **I** and open **Theoretical Objects**. Rotate the quark star, strange star and gravastar to see their surfaces. Open each gallery picture to explore the proposed interior. Follow a background star through the center of the Boson star, then compare the two skies in Wormhole. These speculative illustrations have no measured position or scale.
+
+Choose **Read** in an object panel to jump to its field notes. Use the mouse wheel or Page Down to continue and **Top** to return to the picture. In a binary system choose **Article** first. The 46 guides are available in 75 articles because components share their system’s explanation. See [model assumptions and references](SOURCES.md#theoretical-objects).
+
+## Binary stars and exotic objects
+
+Open **I → Binaries**, choose **Algol** and travel there. Choose **Edge-on** and **Play**. After three quarters of a cycle the cooler star blocks the hot primary. Watch the light curve dip. Turn the view above the orbital plane to see why the eclipses disappear.
+
+- Choose a component to follow it. **System** returns to the selected pair. In Castor, switch from Pair 1 to Pair 5 to see how a close pair fits inside a much wider orbit. The numbered pairs run from inner to outer levels.
+- **Play** runs one orbit in 20 seconds by default. **Faster**, **Slower** and **Reverse** change that system's motion. Click the speed readout to return to the atlas clock. Drag the horizontal bar to pause and seek within a cycle. **Reset** pauses at the initial orbital configuration. Space pauses or resumes motion.
+- **Paths** follows the P shortcut. **Center** marks the active pair’s balance point. **Roche lobes** sketches the approximate regions around the two masses. **Gravity** shows acceleration directions in the orbital plane. **Velocity** shows the direction and relative speed of each orbital motion.
+- **Article** opens the gallery, description and links. **Binary controls** returns to the panel. For an existing star such as Sirius, look for its system in the library. SS 433 retains its original wide view and links to the close pair.
+- Try **WR 104 system** for spiral dust, **PSR J0737-3039** for two rotating pulsars and **Kepler-47** for worlds with two suns. The library also groups white dwarfs, brown dwarfs, Wolf–Rayet stars and variables. Theoretical Objects are speculative illustrations with invented positions.
+
+Run `python binary_checks.py` to check the hierarchy, time controls, illumination and viewing tools on all graphics presets.
 
 ## Navigation
 
@@ -127,7 +145,7 @@ The top-right bookmark opens favorites. The adjacent sliders open graphics, sens
 
 Hover over a map marker to highlight it. Click a crowded group to see its members ordered by distance from the pointer. Hover over a name to locate it, then click to travel. Use the wheel or Prev and Next to browse longer lists. Escape dismisses the list first. Isolated markers still take you straight to the object.
 
-The atlas has 474 records, including 59 planets, 23 moons, 12 smaller Solar System bodies and 25 constellations. The 14 extrasolar families include Alpha Centauri, with Proxima available as a separate nested system. Search also acts as a destination menu. Select a category, Favorites or Recent. Try Veil Nebula or Cygnus Loop for the same remnant, and B327 or B037 for the same cluster. Constellation member names and Hipparcos identifiers can also lead to their pattern. Only curated targets have articles.
+The atlas has 614 records, including 69 planets and isolated worlds, 23 moons, 12 smaller Solar System bodies and 25 constellations. The extrasolar families include Alpha Centauri, with Proxima available as a separate nested system. Search also acts as a destination menu. Select a category, Favorites or Recent. Try Veil Nebula or Cygnus Loop for the same remnant, and B327 or B037 for the same cluster. Constellation member names and Hipparcos identifiers can also lead to their pattern. Only curated targets have articles.
 
 Mly means million light-years. Local Group distance labels use Earth as the reference, and distant galaxy disks are enlarged up to four times for legibility. The map opens on the nearer galaxy. Switch maps using the Milky Way and Andromeda tabs. The highlighted ring in Andromeda is the 10 kpc star-forming ring. A light-year (ly) is a distance. AU denotes the mean Earth–Sun separation. Solar radii, masses and luminosities express sizes, masses and radiated power relative to the Sun. Temperatures are in kelvin. Right ascension (RA) and declination (Dec) give a direction in the sky. The angular extent for a constellation describes its illustrated guide field. Stars that look close together can be thousands of light-years apart.
 

@@ -908,5 +908,116 @@
         "line": "Hypothesis: continued accelerated expansion could leave a cold, dilute universe. The nature of dark energy remains uncertain."
       }
     ]
+  },
+  {
+    "title": "Two suns in motion",
+    "summary": "Read a binary orbit and follow a planet around two stars.",
+    "lab": "Scale",
+    "chapters": [
+      {
+        "target": "Sirius system",
+        "name": "Sirius system",
+        "line": "Both stars circle a shared [center of mass].",
+        "insight": "Look for the smaller ellipse. The more massive star needs less distance from the balance point to counter its partner."
+      },
+      {
+        "target": "Alpha Centauri system",
+        "name": "Alpha Centauri system",
+        "line": "The departure of a bound orbit from a circle is called [eccentricity].",
+        "insight": "The stars sweep through their closest approach faster. In the binary controls choose Play and compare opposite ends of a path."
+      },
+      {
+        "target": "Algol",
+        "name": "Algol",
+        "line": "When the cooler star hides the hot primary we see a deep [eclipse].",
+        "insight": "An edge-on view gives the largest dip. Turn toward the orbital pole and the same stars can pass without covering each other."
+      },
+      {
+        "target": "Castor",
+        "name": "Castor",
+        "line": "Three close pairs make Castor a [sextuple system].",
+        "insight": "Try the numbered pairs in the binary controls. At wider scales each close pair acts almost like a single mass."
+      },
+      {
+        "target": "Kepler-16 b",
+        "name": "Kepler-16 b",
+        "line": "A planet that travels around both stars has a [circumbinary orbit].",
+        "insight": "Watch the direction of the light near the day-night boundary. The two sources move at a different rate from the planet."
+      }
+    ]
+  },
+  {
+    "title": "Feeding compact stars",
+    "summary": "Follow gas from a donor to a compact remnant.",
+    "lab": "Stars",
+    "chapters": [
+      {
+        "target": "Sirius B",
+        "name": "Sirius B",
+        "line": "The hot exposed core of a low-mass star becomes a [white dwarf].",
+        "insight": "Sirius B has nearly the mass of the Sun. Its small emitting area explains why it looks so faint beside Sirius A."
+      },
+      {
+        "target": "T Coronae Borealis",
+        "name": "T Coronae Borealis",
+        "line": "Gas moves to the compact star through [mass transfer].",
+        "insight": "A Roche lobe marks the region in which matter tends to stay with one star. The outline in the controls approximates its size."
+      },
+      {
+        "target": "RS Ophiuchi",
+        "name": "RS Ophiuchi",
+        "line": "A surface runaway on a surviving white dwarf produces a [nova].",
+        "insight": "The ejected gas encounters a much slower red giant wind. The resulting shock heats matter enough to emit X-rays."
+      },
+      {
+        "target": "Cygnus X-1 system",
+        "name": "Cygnus X-1 system",
+        "line": "Orbiting gas heats up in an [accretion disk].",
+        "insight": "The falling gas carries angular momentum. It has to shed some before it can move closer to the black hole."
+      },
+      {
+        "target": "PSR B1913+16",
+        "name": "PSR B1913+16",
+        "line": "A tightening binary orbit loses energy through [gravitational waves].",
+        "insight": "Timing radio pulses over decades reveals changes too small to see in a single orbit. The wave pattern is illustrative."
+      }
+    ]
+  },
+  {
+    "title": "Reading stellar debris",
+    "summary": "Trace dust, jets and the aftermath of stellar eruptions.",
+    "lab": "Spectrum",
+    "chapters": [
+      {
+        "target": "HL Tauri",
+        "name": "HL Tauri",
+        "line": "Planets can form in a young star’s [protoplanetary disk].",
+        "insight": "Gaps suggest that material has been redistributed. A dark ring alone does not establish that a planet is there."
+      },
+      {
+        "target": "Herbig–Haro 24",
+        "name": "Herbig–Haro 24",
+        "line": "Fast jets striking slower gas produce bright [shocks].",
+        "insight": "Look for knots on opposite sides. A jet can change speed, allowing later ejecta to overtake earlier gas."
+      },
+      {
+        "target": "WR 104 system",
+        "name": "WR 104 system",
+        "line": "The rotating source winds escaping dust into a [spiral].",
+        "insight": "Imagine marking successive parcels. Each travels outward while the launch direction turns."
+      },
+      {
+        "target": "Necklace Nebula",
+        "name": "Necklace Nebula",
+        "line": "Dense gas along the ring appears as [knots].",
+        "insight": "Compare this tilted ring with the Hourglass Nebula. Rotation of the camera helps separate a waist from a complete shell."
+      },
+      {
+        "target": "GW170817",
+        "name": "GW170817",
+        "line": "Radioactive ejecta from merging neutron stars powered a [kilonova].",
+        "insight": "Some freshly formed heavy elements block blue light particularly well. The redder glow lasted longer than the early blue component."
+      }
+    ]
   }
 ]

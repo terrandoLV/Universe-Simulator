@@ -7,6 +7,7 @@ import pygame as pg
 
 import settings
 from structures import VIEWS
+from beams import Beams
 from black_hole import BlackHole
 from camera import Camera, angles
 from constellations import Sky
@@ -51,6 +52,7 @@ class Atlas:
         self.ui = UI(ctx)
         self.cam = Camera()
         self.black_hole = BlackHole(ctx)
+        self.beams = Beams(ctx)
         self.renderer = Renderer(ctx, self.prefs["level"])
         self.systems = Systems(self)
         self.group = Group(self)
@@ -129,6 +131,7 @@ class Atlas:
         c = o["category"]
         self.cosmos.band = 0
         self.selected = n
+        self.systems.lab.select(o)
         self.panel_open = True
         self.ui.scroll = 0
         self.show = True
@@ -160,7 +163,11 @@ class Atlas:
                         np.array(o["direction"]), min(105, max(18, o["angle"] * 1.5))
                     )
                 return
-            if n == "Magellanic Stream":
+            if o.get("speculative"):
+                yaw, pitch = (.76, .63) if o["illustration"] < 3 else (.2, .84)
+            elif o.get("sculpt"):
+                yaw,pitch=.07,1.09
+            elif n == "Magellanic Stream":
                 yaw, pitch = -0.83, 0.47
             elif n in VIEWS:
                 yaw, pitch = VIEWS[n]
@@ -172,7 +179,7 @@ class Atlas:
             if focus:
                 d = max(d, min(self.cam.dist, d * 6))
             if c == BH and not focus:
-                pitch = 0.34
+                pitch = 0.24
             if n == "North Polar Spur":
                 dest = self.markers.lines[n][0].mean(axis=0)
             if n.endswith(" Arm"):
@@ -199,6 +206,11 @@ class Atlas:
                     if isinstance(o["distance"], (float, int))
                     else (0.17, 0.46)
                 )
+                # Frame both poles above and below the accretion disk.
+                if (c == BH or o.get("bh")) and not focus:
+                    pitch = .26
+                elif self.beams.has_jet(o):
+                    pitch = math.copysign(min(abs(pitch), .46), pitch)
                 if n in (
                     "Observable Universe",
                     "Cosmic Web",
@@ -216,6 +228,12 @@ class Atlas:
             )
 
     def action(self, key):
+        if isinstance(key, tuple) and key[0] == "read-guide":
+            self.ui.scroll = min(self.ui.maxscroll, key[1])
+            return
+        if isinstance(key,tuple) and key[0]=="binary":
+            self.systems.lab.action(key[1])
+            return
         if not key or key == "none":
             return
         if key == "Y" or isinstance(key, tuple) and key[0] == "academy":
@@ -244,6 +262,8 @@ class Atlas:
             return
         if isinstance(key, tuple):
             cmd, v = key
+            if cmd=="rate":
+                self.systems.lab.speed=0
             if cmd in ("journey", "rate"):
                 self.prefs[cmd] = v
                 self.save()
@@ -369,6 +389,7 @@ class Atlas:
                 state, self.selected, self.location, self.active, self.panel_open = (
                     self.stack.pop()
                 )
+                self.systems.lab.select(self.atlas.get(self.selected,{}))
                 self.cam.go(*state, duration=None)
                 if (
                     self.selected
@@ -524,6 +545,10 @@ class Atlas:
                     self.choose(name, True, record=False, approach=True)
                     return
                 key = self.ui.action(pos) if self.show else None
+                if key=="binary-phase":
+                    self.drag="phase"
+                    self.systems.lab.scrub(pos[0])
+                    return
                 if key == "scrollbar":
                     self.drag = 1
                 if key:
@@ -543,6 +568,8 @@ class Atlas:
         if e.type == pg.MOUSEMOTION:
             if self.drag in (2, 3) and self.cam.flight:
                 self.tracking = None
+            if self.drag=="phase":
+                self.systems.lab.scrub(pos[0])
             if self.drag == 1:
                 bar = self.ui.bar
                 self.ui.scroll = int(
@@ -592,10 +619,15 @@ class Atlas:
                 np.linalg.norm(cam.pos) < 0.01
                 or self.tracking
                 and self.atlas[self.tracking]["category"] == BH
+                and not self.atlas[self.tracking].get("system")
             )
         ):
             cam.goal = max(cam.goal, 0.36)
-        self.systems.time += dt * TIMES[self.prefs["rate"]]
+        self.systems.rate = TIMES[self.prefs["rate"]]
+        self.systems.time += dt * self.systems.rate
+        self.systems.lab.advance(dt)
+        if self.prefs["rate"]:
+            self.beams.time += dt
         if self.tracking != self.selected:
             self.tracking = None
         o = self.atlas.get(self.tracking, {})
@@ -603,6 +635,12 @@ class Atlas:
             if o["category"] == "Neutron stars" and not o.get("system"):
                 # Keep the orbit resolvable at Galactic coordinates.
                 cam.floor = 1e-7
+            if o.get("pairs"):
+                self.systems.positions(o["system"])
+                if cam.flight:
+                    cam.flight[3][0][:] = o["xyz"]
+                else:
+                    cam.pos = o["xyz"].copy()
             if "radius" in o:
                 self.systems.positions(o["system"])
                 cam.floor = o["radius"] * (
@@ -616,6 +654,9 @@ class Atlas:
                 self.elapsed += dt
                 if self.prefs["arrival"] and o.get("radius") and not self.drag:
                     cam.yaw += dt * 0.018
+        if o.get("speculative") and cam.mode == "Orbit":
+            cam.floor = .48
+            cam.goal = max(cam.goal, cam.floor)
         if o.get("cosmic") and cam.mode == "Orbit":
             cam.floor = 0.36 if o.get("bh") or o.get("category") == BH else 0.002
             if not cam.flight:
@@ -639,6 +680,11 @@ class Atlas:
             for start, end in edges.reshape(-1, 2):
                 if end - start >= 2:
                     self.ui.aalines(col, False, xy[start:end])
+
+    def theory_view(self):
+        o = self.atlas.get(self.location, {})
+        return (o.get("speculative", False) and self.cam.mode == "Orbit"
+                and not self.cam.flight and np.linalg.norm(self.cam.eye-o["xyz"]) < 12)
 
     def render(self, fps=0):
         pixels = pg.display.get_window_size()
@@ -714,6 +760,9 @@ class Atlas:
         self.cosmos.draw()
         if cam.mode != "Sky":
             draw_events(self)
+            target = self.atlas.get(self.location, {})
+            r.unresolved(cam, self.atlas.get(target.get("system"), target))
+            self.beams.draw(self, viewport)
         if not self.show:
             self.systems.draw(viewport)
             self.sky.hits = []
@@ -757,7 +806,7 @@ class Atlas:
                 self.paths(paths, (*WHITE, pulse))
         self.sky.draw(self)
         self.group.guides()
-        if (
+        if not self.theory_view() and (
             0.04 <= cam.dist <= 10e6
             or cam.mode == "Sky"
             or (
@@ -782,6 +831,8 @@ class Atlas:
         if panel and self.academy.active:
             if self.academy.tab:
                 self.academy.panel()
+        elif panel and self.systems.lab.current and self.systems.lab.open:
+            self.systems.lab.panel()
         elif panel:
             ui.info(self)
         elif self.selected:

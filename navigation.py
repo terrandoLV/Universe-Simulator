@@ -93,7 +93,11 @@ def navigation(a):
         u.box((x + 15, y + 54, width - 30, 3), (53, 53, 53), None)
         u.box((x + 15, y + 54, max(1, int((width - 30) * t / d)), 3), WHITE, None)
     elif c.dist < 2 and c.mode != "Sky" and not (a.academy.active and not a.panel_open):
-        u.button((18, h - 117, 134, 31), CLOCK[a.prefs["rate"]], "controls", px=14)
+        lab = a.systems.lab
+        title = CLOCK[a.prefs["rate"]]
+        if lab.current and lab.speed and a.prefs["rate"]:
+            title = f"{20 / lab.speed:g} s / orbit"
+        u.button((18, h - 117, 134, 31), title, "controls", px=14)
         if not a.cosmos.tour and a.tracking and 0 < a.elapsed < 3:
             f = max(0, min(1, a.elapsed * 3, 3 - a.elapsed))
             u.label(

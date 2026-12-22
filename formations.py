@@ -171,6 +171,82 @@ class Model:
             self.strands(q, [AQUA, BLUE, ROSE][i], 0.056, 109)
         self.stars([[0, 0, 0]], [0.83, 0.94, 1], 19, 1.1)
 
+    def sculpt(self):
+        g, n, name = self.g, self.N, self.name
+        a = g.random(n) * TAU
+        z = g.uniform(-1, 1, n)
+        if name == "Necklace Nebula":
+            self.strands(polar(a, 0.7 + 0.02 * z, 0.04 * z), AQUA, 0.1, 100)
+            for p in polar(np.arange(14) * TAU / 14, 0.7, np.zeros(14)):
+                self.cloud(p, 0.045, GOLD, n // 25, 0.14, 1.4)
+        elif name in ("Barnard 68", "Thackeray's Globules"):
+            self.cloud([0, 0, -0.45], [0.68, 0.54, 0.11], ROSE, n, 0.27, 58)
+            self.stars(
+                g.normal(size=(n // 4, 3)) * [0.85, 0.67, 0.04] - [0, 0, 0.52],
+                AQUA,
+                3,
+                0.74,
+            )
+            centers = (
+                [[0, 0, 0]]
+                if name == "Barnard 68"
+                else [
+                    [-0.34, 0.27, 0],
+                    [0.28, -0.1, 0],
+                    [0.61, 0.3, 0],
+                    [-0.2, -0.4, 0],
+                ]
+            )
+            for i, p in enumerate(centers):
+                q = (
+                    g.normal(size=(n // len(centers), 3))
+                    * [0.24, 0.19, 0.14]
+                    / (1 + i * 0.54)
+                    + p
+                )
+                self.gas(q, [0.009, 0.005, 0.014], 0.18, 0.26, True)
+        elif name == "Zeta Ophiuchi bow shock":
+            p = polar(a, abs(z), 0.42 - z * z)
+            self.strands(p[:, [0, 2, 1]], RED, 0.14, 310)
+        elif name == "M1-67":
+            self.gas(
+                unit(g.normal(size=(n, 3))) * (0.74 + 0.11 * z[:, None]),
+                ROSE,
+                0.19,
+                260 / n,
+            )
+            for p in unit(g.normal(size=(45, 3))) * 0.75:
+                self.cloud(p, 0.034, GOLD, 40, 0.13, 0.36)
+        else:
+            r = {
+                "Hourglass Nebula": 0.075 + 0.62 * z * z,
+                "Homunculus Nebula": 0.48 * np.sqrt(1 - (2 * abs(z) - 1) ** 2),
+                "Boomerang Nebula": 0.45 * abs(z) ** 0.65,
+                "Herbig–Haro 24": 0.02 + 0.024 * np.sin(z * 25),
+                "Red Rectangle Nebula": 0.63 * abs(z),
+            }[name]
+            p = polar(a, r + g.normal(0, 0.017, n), z)[:, [0, 2, 1]]
+            if name == "Red Rectangle Nebula":
+                p[:, 2] *= 0.23
+                p[:, 1] = np.round(z * 12) / 12
+            if name == "Homunculus Nebula":
+                self.gas(
+                    polar(a, g.random(n) * 0.86, z * 0.04)[:, [0, 2, 1]],
+                    GOLD,
+                    0.08,
+                    72 / n,
+                )
+            cool = name in ("Boomerang Nebula", "Herbig–Haro 24")
+            self.gas(
+                p,
+                mix(AQUA if cool else GOLD, BLUE if cool else RED, abs(z)),
+                0.12,
+                235 / n,
+            )
+            self.gas(p * 0.83, VIOLET, 0.19, 62 / n)
+        if name not in ("Barnard 68", "Thackeray's Globules"):
+            self.stars([[0, 0, 0]], [1, 0.92, 0.78], 20, 1)
+
     def bipolar(self):
         g = self.g
         n = self.N
@@ -337,7 +413,9 @@ def build(o, level):
     name = m.name
     kind = o["classification"]
     tilt = 0.26
-    if o["category"] == "Star clusters":
+    if o.get("sculpt"):
+        m.sculpt()
+    elif o["category"] == "Star clusters":
         m.cluster(kind)
     elif name in ("Ring Nebula", "Helix Nebula", "Cat's Eye Nebula", "SN 1987A"):
         m.rings()
@@ -390,7 +468,13 @@ def draw_model(a, name, delta, blend):
     layers = r.formation_models[name]
     r.program["eye"].value = tuple(delta)
     for layer in layers:
-        r.draw(layer, 8 if layer == "embers" else 10, blend, layer == "shade", storage=layers)
+        r.draw(
+            layer,
+            8 if layer == "embers" else 10,
+            blend,
+            layer == "shade",
+            storage=layers,
+        )
     r.program["eye"].value = tuple(a.cam.eye)
 
 

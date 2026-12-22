@@ -4,10 +4,10 @@ from pathlib import Path
 import moderngl as gl
 import numpy as np
 
-from galaxy import generate, points
+from galaxy import filaments, generate, points
 
 ROOT = Path(__file__).parent
-GAS = {"veil", "shade", "mist", "dust", "andmist", "lanes", "nebulae", "opaque", "tidal_gas"}
+GAS = {"filaments", "veil", "shade", "mist", "dust", "andmist", "lanes", "nebulae", "opaque", "tidal_gas"}
 
 
 class Renderer:
@@ -19,6 +19,8 @@ class Renderer:
             fragment_shader=(ROOT / "shaders/stars.frag").read_text(),
         )
         self.clouds = {}
+        self.target = np.zeros((1, 8), dtype="f4")
+        self.upload("unresolved", self.target)
         self.background = None
         self.last_view = self.saved_view = None
         self.preset(level)
@@ -85,12 +87,49 @@ class Renderer:
             self.program["kind"].value = 4
             vao.render(gl.POINTS, vertices=1, first=index)
 
+    def unresolved(self, cam, obj):
+        """Keep the visited local source visible as its detail becomes subpixel."""
+        if not obj or obj.get("cosmic"):
+            return
+        category = obj["category"]
+        if category == "Black holes":
+            # The ring becomes subpixel sooner on smaller windows. Hand off
+            # to the catalog point before the lens disappears.
+            scale = .118 * cam.focal(self.ctx.viewport[3])
+            near, far = min(45., scale/4), min(110., scale/1.5)
+            rgb = (.6, .76, 1.) if obj["name"].startswith("Gaia BH") else (1., .64, .28)
+        elif obj.get("system"):
+            # At this scale a planetary system blends into one stellar point.
+            near, far, rgb = .24, .38, (.83, .91, 1.)
+        elif category == "Stars":
+            near, far = 5000., 12000.
+            rgb = self.star_batch[self.star_index[obj["name"]], 3:6]
+        else:
+            return
+        delta = obj["xyz"] - cam.eye
+        distance = np.linalg.norm(delta)
+        if not near < distance < 510000:
+            return
+        blend = min(1., (distance-near)/(far-near), (510000-distance)/50000)
+        self.target[0, :3] = delta
+        self.target[0, 3:6] = rgb
+        self.target[0, 6:] = (14., blend)
+        self.clouds["unresolved"][1].write(self.target)
+        self.draw("unresolved", 6)
+
     def preset(self, level):
         self.saved_view = self.last_view = None
         self.level = level
         self.program["quality"].value = float(level)
         for name, data in zip(("stars", "mist", "dust"), generate(level)):
             self.upload(name, data)
+            if name == "stars":
+                radius = np.linalg.norm(data[:, :3], axis=1)
+                bright = data[(data[:, 6] > 6.4) & (radius < 70000)]
+                highlights = bright[::(2, 5, 10)[level]].copy()
+                highlights[:, 6] = np.linspace(20, 78, len(highlights))
+                self.upload("glints", highlights)
+        self.upload("filaments", filaments(level))
 
     def draw(self, name, kind=0, opacity=1.0, dark=False, *, storage=None, first=0, count=-1):
         self.ctx.blend_func = gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA if dark else gl.ONE
@@ -108,6 +147,7 @@ class Renderer:
         self.program["localView"].value = max(0.0, min(1.0, (50000.0 - dist) / 40000))
         self.program["shift"].value = shift
         self.program["offsetX"].value = offset_x
+        self.overview = np.clip((dist - 26000) / 35000, 0, 1)
         self.dust_strength = 0.20 + 0.8 * min(1.0, abs(basis[2][2]) * 1.6)
         self.ctx.viewport = (0, 0, *size)
         self.ctx.clear(0.003, 0.006, 0.016)
@@ -141,9 +181,15 @@ class Renderer:
             self.saved_view = self.last_view
 
     def galaxy(self, opacity=1):
-        self.draw("mist", 1, opacity)
-        self.draw("dust", 1, opacity * self.dust_strength, True)
+        # Reduce overlapping light when looking along the disk.
+        light = opacity * (1 - self.overview * (1 - self.dust_strength**1.13))
+        self.draw("mist", 1, light * (1.09, 1, .91)[self.level])
+        if self.overview:
+            self.draw("filaments", 10, light * self.overview * (.92, .67, .51)[self.level])
+        self.draw("dust", 1, opacity * self.dust_strength * .83, True)
         self.draw("stars", 0, opacity * (0.72 + 0.28 * self.dust_strength))
+        if self.overview:
+            self.draw("glints", 11, opacity * self.overview * 1.3)
         if self.dust_strength < 0.58:
             self.draw(
                 "dust", 1, opacity * 0.062 * (0.58 - self.dust_strength) / 0.38, True

@@ -121,12 +121,12 @@ def library(a):
     step = (w - 36) // 3
     for i, cat in enumerate(CATEGORIES):
         left = x + 23 + i % 3 * step
-        top = y + 97 + i // 3 * 50
-        r = pg.Rect(left, top, step - 10, 43)
+        top = y + 97 + i // 3 * 39
+        r = pg.Rect(left, top, step - 10, 34)
         u.box(r, BASE if not r.collidepoint(u.mouse) else (55, 55, 55), EDGE)
-        u.label(cat, left + 14, top + 21, 16, WHITE, True, limit=step - 72)
-        count = sum(o["category"] == cat for o in a.atlas.values())
-        u.label(str(count), r.right - 15, top + 21, 15, SUB, True, "midright")
+        u.label(cat, left + 14, top + 17, 16, WHITE, True, limit=step - 72)
+        count = sum(cat in (o["category"], o.get("group")) for o in a.atlas.values())
+        u.label(str(count), r.right - 15, top + 17, 15, SUB, True, "midright")
         u.actions.append((r, ("browse", cat)))
     u.button((x + 23, y + 450, step - 10, 34), "All objects", "search")
     u.button((x + 23 + step, y + 450, step - 10, 34), "Favorites", "favorites")

@@ -41,6 +41,12 @@ CATEGORIES = [
     "Voids",
     "Lenses",
     "Events",
+    "Theoretical Objects",
+    "White dwarfs",
+    "Brown dwarfs",
+    "Wolf–Rayet",
+    "Variables",
+    "Binaries",
 ]
 FILES = [
     "stars",
@@ -55,6 +61,19 @@ FILES = [
 ]
 
 
+def load_guides(atlas):
+    """Share a system's observing guide with its component articles."""
+    text = (DATA / "field_notes.md").read_text(encoding="utf8")
+    for article in ("\n" + text).split("\n# ")[1:]:
+        name, *sections = article.strip().split("\n## ")
+        atlas[name]["guide"] = [section.split("\n", 1) for section in sections]
+    for o in atlas.values():
+        system = atlas.get(o.get("system"), {})
+        if "guide" in system and o.get("model"):
+            o.setdefault("guide", system["guide"])
+    atlas["SS 433"]["guide"] = atlas["SS 433 system"]["guide"]
+
+
 def load(files=FILES):
     atlas = {}
     for file in files:
@@ -66,6 +85,11 @@ def load(files=FILES):
             if entry["xyz"].shape != (3,) or not entry["text"] or not entry["zoom"] > 0:
                 raise ValueError("Check data for " + name)
             atlas[name] = entry
+    if files == FILES:
+        from stellar import extend
+
+        extend(atlas)
+        load_guides(atlas)
     for n, o in atlas.items():
         if n in ("Large Magellanic Cloud", "Small Magellanic Cloud"):
             o["galaxy"] = True
@@ -290,7 +314,11 @@ class Markers:
             o = self.atlas[n]
             c = o["category"]
             d = depth[i]
-            if "radius" in o and n not in ("Sun", "Alpha Centauri", "Proxima Centauri"):
+            if (
+                "radius" in o
+                and not o.get("model")
+                and n not in ("Sun", "Alpha Centauri", "Proxima Centauri")
+            ):
                 continue
             if (
                 "belt" in o
@@ -304,6 +332,21 @@ class Markers:
                         "Alpha Centauri system",
                         "Proxima Centauri system",
                     )
+                )
+            ):
+                continue
+            if (
+                o.get("model")
+                and not o.get("solo")
+                and n
+                not in (
+                    "Alpha Centauri",
+                    "Sirius",
+                    "Polaris",
+                    "Eta Carinae",
+                    "WR 104",
+                    "Cygnus X-1",
+                    "V404 Cygni",
                 )
             ):
                 continue
