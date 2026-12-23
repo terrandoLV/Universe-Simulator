@@ -74,31 +74,44 @@ def preview(u, name, clip, y, radius):
     return box.bottom + 44
 
 
+def source_url(name, field="source"):
+    """Only explicit user clicks can open external gallery references."""
+    from urllib.parse import urlsplit
+
+    url = catalog().get(name, {}).get(field, "")
+    if url.startswith("https://") and urlsplit(url).hostname:
+        return url
+    return None
+
+
 def viewer(a):
     u = a.ui
     info = catalog().get(a.selected)
     if not info:
         return
-    width = min(u.w - 72, (u.h - 146) * 4 // 3, round(1024 / u.scale))
-    box = pg.Rect(0, 0, width, width * 3 // 4)
-    box.center = (u.w // 2, u.h // 2 - 7)
-    u.box((box.x - 12, box.y - 56, box.w + 24, box.h + 126))
-    u.label(a.selected, box.x + 4, box.y - 29, 20, b=True, limit=width - 60)
+    from interface import wrap
+
+    # Keep long collaboration credits readable at small window sizes.
+    width = min(u.w - 72, (u.h - 154) * 4 // 3, round(1024 / u.scale))
+    lines = []
+    for text, color in (
+        (info["kind"] + "   /   " + info["credit"], (245, 245, 245)),
+        (info["caption"], (205, 205, 205)),
+    ):
+        for line in wrap(text, u.px(width - 10), u.px(14)):
+            lines.append((line, color))
+    footer = 24 + 20 * len(lines)
+    height = min(width * 3 // 4, u.h - footer - 76)
+    box = pg.Rect(0, 0, width, height)
+    box.center = (u.w // 2, (u.h + 56 - footer) // 2)
+    u.box((box.x - 12, box.y - 56, box.w + 24, box.h + 56 + footer))
+    link = source_url(a.selected)
+    if link:
+        u.button((box.right - 154, box.y - 46, 110, 33), "Open source", "photo-source", px=14)
+    if source_url(a.selected, "licenseUrl"):
+        u.button((box.right - 237, box.y - 46, 76, 33), "Terms", "photo-terms", px=14)
+    u.label(a.selected, box.x + 4, box.y - 29, 20, b=True, limit=width - 249)
     u.button((box.right - 33, box.y - 46, 34, 33), "×", "dismiss", px=22)
-    display(u, info, box)
-    u.label(
-        info["kind"] + "   /   " + info["credit"],
-        box.x + 3,
-        box.bottom + 20,
-        14,
-        b=True,
-        limit=width - 6,
-    )
-    u.label(
-        info["caption"],
-        box.x + 3,
-        box.bottom + 44,
-        14,
-        (205, 205, 205),
-        limit=width - 6,
-    )
+    display(u, info, pg.Rect(0, 0, 4, 3).fit(box))
+    for index, (text, color) in enumerate(lines):
+        u.label(text, box.x + 3, box.bottom + 20 + index * 20, 14, color)

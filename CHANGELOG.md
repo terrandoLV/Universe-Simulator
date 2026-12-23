@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## [v1.3.0](https://github.com/terrandoLV/Universe-Simulator/releases/tag/v1.3.0) · 2026-12-23
+
+- Replaced gallery screenshots with telescope observations, survey fields, data charts and credited illustrations. The three stellar cutaways are unchanged.
+- Enlarged pictures show full credits. **Open source** leads to the archive or research paper, and **Terms** opens the applicable license or usage policy.
+- Asteroids, comet nuclei and small moons now have rotating, irregular shapes and individual terrain. Look for Vesta’s equatorial grooves, Phobos’s impact basin and the joined lobes of 67P and Arrokoth. Rocky worlds without maps no longer reuse the Moon’s surface.
+
 ## [v1.2.0](https://github.com/terrandoLV/Universe-Simulator/releases/tag/v1.2.0) · 2026-12-22
 
 ### Added

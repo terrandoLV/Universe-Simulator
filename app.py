@@ -26,6 +26,7 @@ from objects import (
     load,
 )
 from orbits import TIMES, Systems
+from terrain import extent
 from overlays import Map, grid, overlay
 from renderer import Renderer
 from search import Search
@@ -351,6 +352,13 @@ class Atlas:
                 self.prefs["rate"] = 0
             else:
                 self.prefs["rate"] = self.previous_rate
+        elif key in ("photo-source", "photo-terms") and self.overlay == "photo":
+            from gallery import source_url
+            import webbrowser
+
+            url = source_url(self.selected, "licenseUrl" if key == "photo-terms" else "source")
+            if url:
+                webbrowser.open_new_tab(url)
         elif key == "dismiss":
             self.overlay = None
         elif key in ("search", "favorites"):
@@ -644,7 +652,7 @@ class Atlas:
             if "radius" in o:
                 self.systems.positions(o["system"])
                 cam.floor = o["radius"] * (
-                    2.55 if self.tracking in ("Saturn", "Uranus") else 1.52
+                    2.55 if self.tracking in ("Saturn", "Uranus") else 1.52 * extent(self.tracking)
                 )
                 if cam.flight:
                     cam.flight[3][0][:] = o["xyz"]

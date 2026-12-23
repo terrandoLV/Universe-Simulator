@@ -92,6 +92,11 @@ def check(bench=False):
         click(next(r.center for r, k in a.ui.actions if k == "photo"))
         assert a.overlay == "photo", name
         viewer(a)
+        has_link = any(action == "photo-source" for _, action in a.ui.actions)
+        assert has_link == record["source"].startswith("https://"), name
+        assert any(action == "photo-terms" for _, action in a.ui.actions), name
+        assert record["terms"] and record["changes"] and record["licenseUrl"].startswith("https://"), name
+        assert record["kind"] not in ("Simulator view", "3D illustration"), name
         key(pg.K_ESCAPE)
         assert a.overlay is None and a.selected == name
     a.selected = None

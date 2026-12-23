@@ -16,7 +16,6 @@ void main(){
  if(layer==2)p=vec3(cos(a),sin(a),0.)*mix(1.13,2.33,uv.y);
  if(style==1)p*=stretch;
  if(style==6)p+=light*dot(p,light)*.19;
- if(style==5)p.x*=1.43;
  normal=mat3(cos(tilt),0,-sin(tilt),0,1,0,sin(tilt),0,cos(tilt))*p;
  offset=basis*normal;
  if(layer==1)offset=vec3((uv*2.-1.)*max(3.,(style==1?26.:12.)/radiusPx),0.);
