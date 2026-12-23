@@ -63,6 +63,7 @@ void main(){
  if(feature==3)flicker+=.55*sin(flicker*15.+motion*3.);
  frag=vec4(gain*tint*(.47+.56*albedo.g+.31*flicker+.27*mu),1.);return;}
  if(style==2)albedo=mix(albedo,vec3(.98),texture(clouds,tc+vec2(.02,0)).r*.9);
+ if(style==7 || style==3 || feature==6)albedo=texture(surface,tc).rrr*tint;
  if(style==7)albedo=mix(albedo,vec3(.98,.59,.18),.78);
  if(feature==6)albedo=mix(albedo,vec3(.71,.82,.88),.75);
  float lit=dot(normalize(normal),light);

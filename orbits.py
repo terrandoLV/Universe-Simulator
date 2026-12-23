@@ -10,6 +10,7 @@ import numpy as np
 import pygame as pg
 
 import binary
+import terrain
 from galaxy import points
 from objects import color
 from phenomena import effects, surface
@@ -72,6 +73,11 @@ class Systems:
             vertex_shader=(ROOT / "shaders/world.vert").read_text(),
             fragment_shader=(ROOT / "shaders/world.frag").read_text(),
         )
+        self.land = self.ctx.program(
+            vertex_shader=(ROOT / "shaders/terrain.vert").read_text(),
+            fragment_shader=(ROOT / "shaders/terrain.frag").read_text(),
+        )
+        self.land["grain"].value = 1
         u, v = np.meshgrid(np.linspace(0, 1, 97), np.linspace(0, 1, 49))
         data = np.stack((u, v), axis=-1)
         vertices = np.stack(
@@ -90,6 +96,11 @@ class Systems:
         )
         self.quad = self.ctx.simple_vertex_array(
             self.prog,
+            self.ctx.buffer(np.array([[0, 0], [1, 0], [0, 1], [1, 1]], "f4").tobytes()),
+            "uv",
+        )
+        self.land_quad = self.ctx.simple_vertex_array(
+            self.land,
             self.ctx.buffer(np.array([[0, 0], [1, 0], [0, 1], [1, 1]], "f4").tobytes()),
             "uv",
         )
@@ -183,7 +194,7 @@ class Systems:
             for body in self.groups[host]:
                 delta = c.eye - body["xyz"]
                 distance = np.linalg.norm(delta)
-                clearance = max(5e-12, body["radius"] * 1.2)
+                clearance = max(5e-12, body["radius"] * 1.2 * terrain.extent(body["name"]))
                 if distance < clearance:
                     normal = delta / distance if distance else -c.forward
                     shift = normal * (clearance - distance)
@@ -207,7 +218,7 @@ class Systems:
             return o["zoom"], 0.1, 0.85
         r = o["radius"]
         ring = o["name"] in ["Saturn", "Uranus"]
-        fill = 0.48
+        fill = 0.48 / (1 + .56 * (terrain.extent(o["name"]) - 1))
         ratio = max(0.5, (self.a.size[0] - 390) / self.a.size[1])
         if ring:
             fill = min(0.40, 0.365 * ratio)
@@ -229,12 +240,37 @@ class Systems:
             pitch,
         )
 
+    def draw_land(self, name, spin, tilt, center, size, lights):
+        kind, axes, relief, pigment, seed = terrain.profile(name)
+        # Transform both viewing and illumination rays into the rotating body frame.
+        spin += terrain.PHASE.get(name, 0.)
+        c, s = math.cos(spin), math.sin(spin)
+        x, y = math.cos(tilt), math.sin(tilt)
+        frame = np.array([[c, s, 0], [-s, c, 0], [0, 0, 1]]) @ np.array(
+            [[x, 0, -y], [0, 1, 0], [y, 0, x]]
+        )
+        land = self.land
+        land["center"].value = center
+        land["radiusPx"].value = size
+        land["light"].value = tuple(frame @ lights[0])
+        land["light2"].value = tuple(frame @ lights[1])
+        land["weights"].value = lights[2]
+        land["localFrame"].write((frame @ self.a.cam.basis.T).T.astype("f").tobytes())
+        land["bound"].value = terrain.extent(name)
+        land["kind"].value = kind
+        land["axes"].value = axes
+        land["relief"].value = relief
+        land["pigment"].value = pigment
+        land["seed"].value = seed
+        self.a.renderer.noise.use(1)
+        self.land_quad.render(gl.TRIANGLE_STRIP)
+
     def texture(self, kind):
         if kind + ".jpg" in self.cache:
             return self.cache[kind + ".jpg"]
         p = ROOT / "assets" / "textures" / (kind + ".jpg")
-        if not p.exists():
-            p = p.with_name(("jupiter" if kind == "giant" else "moon") + ".jpg")
+        if kind == "giant":
+            p = p.with_name("jupiter.jpg")
         if not p.exists():
             raise FileNotFoundError("Restore assets/textures from the atlas archive")
         w = [512, 1024, 2048][self.a.renderer.level]
@@ -290,6 +326,9 @@ class Systems:
         prog["screen"].value = screen
         prog["offsetX"].value = w / screen[0] - 1.0
         prog["focal"].value = f
+        self.land["screen"].value = screen
+        self.land["offsetX"].value = w / screen[0] - 1.
+        self.land["focal"].value = f
         prog["clock"].value = a.beams.time
         prog["clouds"].value = 3
         prog["surface"].value = 2
@@ -363,26 +402,22 @@ class Systems:
             def setv(k, v):
                 prog[k].value = v
 
-            setv("center", tuple(c.basis @ delta / r))
-            # The glow quad divides by the true projected radius to maintain a
-            # pixel-sized footprint even for a neutron star far below one pixel.
-            setv("radiusPx", max(1e-12, size) if star else max(0.001, size))
-            setv("tilt", math.radians(o["tilt"]))
-            setv(
-                "rotation",
-                math.tau
-                * (((self.time + hst.get("offset", 0)) / (o["spin"] or 100)) % 1)
-                + (0.8 if n == "Earth" else 0.0),
-            )
+            center = tuple(c.basis @ delta / r)
+            tilt = math.radians(o["tilt"])
+            spin = math.tau * (((self.time + hst.get("offset", 0)) / (o["spin"] or 100)) % 1)
             light = -o["local"]
-            setv("light", tuple(light / max(np.linalg.norm(light), 1e-9)))
-            setv("light2", (0.0, 0.0, 0.0))
-            setv("weights", (1.0, 0.0))
+            lights = (light / max(np.linalg.norm(light), 1e-9), (0., 0., 0.), (1., 0.))
             if not star and hst.get("pairs"):
                 rays = binary.lights(stars, o["local"])
-                setv("light", tuple(rays[0][0]))
-                setv("light2", tuple(rays[1][0]))
-                setv("weights", (rays[0][1], rays[1][1]))
+                lights = (rays[0][0], rays[1][0], (rays[0][1], rays[1][1]))
+            setv("center", center)
+            # Keep a pixel-sized footprint even for unresolved neutron stars.
+            setv("radiusPx", max(1e-12, size) if star else max(0.001, size))
+            setv("tilt", tilt)
+            setv("rotation", spin + (0.8 if n == "Earth" else 0.0))
+            setv("light", tuple(lights[0]))
+            setv("light2", tuple(lights[1]))
+            setv("weights", lights[2])
             style, gain, expansion = surface(o, a.beams.time)
             setv("feature", style)
             setv("gain", gain)
@@ -414,8 +449,6 @@ class Systems:
                 if o["texture"] == "hot"
                 else 4
                 if n == "Uranus"
-                else 5
-                if n == "Haumea"
                 else 6
                 if o.get("escape") or n == "WASP-12 b"
                 else 7
@@ -434,7 +467,13 @@ class Systems:
             self.quad.render(gl.TRIANGLE_STRIP)
             if size < 1.3:
                 continue
-            self.texture(o["texture"]).use(2)
+            if o["texture"] == "rock" and n != "Titan" and style != 6:
+                self.draw_land(n, spin, tilt, center, size, lights)
+                continue
+            if o["texture"] in ("rock", "hot"):
+                rend.noise.use(2)
+            else:
+                self.texture(o["texture"]).use(2)
             if n == "Earth":
                 self.texture("earth_clouds").use(3)
             setv("layer", 0)

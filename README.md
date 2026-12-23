@@ -10,7 +10,7 @@ Extract the entire ZIP and open `Universe Simulator.exe`. Keep the adjacent `_in
 
 [Changelog](CHANGELOG.md) · [Installation](#start-on-windows) · [First trip](#a-first-trip) · [Manual setup and tests](#run-from-source) · [Sources](SOURCES.md) · [Licensing](THIRD_PARTY.md)
 
-![Orion Nebula rendered by Universe Simulator](assets/gallery/047.jpg)
+![Orion Nebula · see gallery credits](assets/gallery/047.jpg)
 
 ## License
 
@@ -58,7 +58,7 @@ Run `python cosmic_checks.py` in the installed environment for the eight long ro
 
 Select any of the 614 objects and click the picture in its information panel to enlarge it. Press Esc or click the close button to return. Each 1024 × 768 JPEG is stored locally in `assets/gallery`. The viewer loads pictures on demand and keeps a small cache.
 
-This edition uses model views, diagrams, constellation charts and microwave maps. The pictures illustrate the simulation and can exaggerate color, size and spacing. See the credit in each enlarged view and the [gallery notes](SOURCES.md#picture-gallery).
+The enlarged view identifies the image type and its creator. **Open source** opens the cited archive, research paper or reference in your browser. **Terms** opens the applicable license or usage policy. These optional links need internet access. A survey field shows the surrounding sky and may leave the target unresolved. Several components can share a system image. Artist concepts and theory models show possible appearances. See the [gallery notes](SOURCES.md#picture-gallery).
 
 ## Start on Windows
 
@@ -189,6 +189,7 @@ Run `./launch.bat --smoke` to start a hidden window for ten frames. Run `.\.venv
 - camera.py handles navigation and projection. constellations.py links stellar directions to spatial positions.
 - objects.py loads data/ and builds target geometry. interface.py, overlays.py, search.py and settings.py implement the controls.
 - check.py runs the offline checks. Run `.venv/Scripts/python.exe journeys.py` for the ten travel routes, cancellation, retargeting, wheel limits and system renders.
+- Visit Phobos, Vesta, Halley’s Comet, 67P and Arrokoth and drag to see their changing silhouettes. The shapes, terrain and colours are procedural interpretations. Individual craters and longitudes are illustrative.
 - orbits.py manages local astronomical units, Kepler motion and shared planet meshes. local_group.py builds distant galaxies. navigation.py supplies the travel HUD. See SOURCES.md for surface map credits.
 
 
