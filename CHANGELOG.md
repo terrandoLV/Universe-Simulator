@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Added five in-app screenshots to the [README](README.md#screenshots-from-v130) so you can preview the simulator before downloading.
+- Added 17 screenshots of the atlas, object panels, Universe Academy and cosmic map to the [README](README.md#screenshots-from-v130) so you can preview the simulator before downloading.
 
 ## [v1.3.0](https://github.com/terrandoLV/Universe-Simulator/releases/tag/v1.3.0) · 2026-12-23
 

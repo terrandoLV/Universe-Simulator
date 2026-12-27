@@ -6,7 +6,7 @@ Fly from Earth to the moons of Saturn, visit nearby planetary systems and cross 
 
 Extract the entire ZIP and open `Universe Simulator.exe`. Keep the adjacent `_internal` directory. No separate Python installation is needed. See [Windows build instructions](tools/windows/BUILD.md) to create your own executable.
 
-**Run from source on Windows** • Install 64-bit Python 3.11 or newer, run `install.bat`, then open `launch.bat`. You need desktop OpenGL 3.3. Press **/** to search for Orion Nebula, **Y** for lessons or **U** for the universe map.
+**Run from source on Windows** • Install 64-bit Python 3.11 or newer, run `install.bat`, then open `launch.bat`. You need desktop OpenGL 3.3. Press **/** to search for Orion Nebula, **Y** for lessons or **U** for the observable universe. For the cosmic map, press **M** and choose **Cosmic map**.
 
 [Changelog](CHANGELOG.md) · [Installation](#start-on-windows) · [First trip](#a-first-trip) · [Manual setup and tests](#run-from-source) · [Sources](SOURCES.md) · [Licensing](THIRD_PARTY.md)
 
@@ -16,8 +16,33 @@ Extract the entire ZIP and open `Universe Simulator.exe`. Keep the adjacent `_in
 
 Select any screenshot to open the full 1600 × 960 view.
 
-| Algol · Binary stars | Arrokoth · Contact binary |
+### Using the simulator
+
+| **Object information** | **Travel and camera controls** |
 | --- | --- |
+| ![Earth with its photograph, measurements and comparison tools](docs/screenshots/earth.png) | ![Saturn with the travel, camera and favorites buttons](docs/screenshots/saturn-panel.png) |
+| **Universe Academy · Courses** | **Inside a lesson** |
+| ![Academy course cards and difficulty filters](docs/screenshots/academy.png) | ![A guided stop at M87* with the lesson text and navigation controls](docs/screenshots/lesson.png) |
+| **Observable universe · U** | **Cosmic map · M → Cosmic map** |
+| ![Three-dimensional cosmic web with labeled distant galaxies](docs/screenshots/universe.png) | ![Horizon projection with radius and target selection controls](docs/screenshots/cosmic-map.png) |
+
+<details>
+<summary>Image credits for the interface thumbnails</summary>
+
+Earth by NASA/NOAA, Saturn by NASA/JPL/Space Science Institute, and the Milky Way by Meridian Atlas ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Jupiter by NASA, ESA, J. DePasquale (STScI) and A. Simon (NASA-GSFC), Betelgeuse by ESO/M. Montargès et al., and M87* by the EHT Collaboration ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). See the [gallery records](data/gallery.json) for original sources, framing and reuse terms.
+
+</details>
+
+### Exploring the atlas
+
+| **Milky Way** | **Andromeda** |
+| --- | --- |
+| ![Our galaxy with labeled spiral arms and the Sun](docs/screenshots/milky-way.png) | ![Andromeda and its satellite galaxies](docs/screenshots/andromeda.png) |
+| **M87* · Black hole** | **Crab Pulsar** |
+| ![A glowing disk and jets around the black hole in M87](docs/screenshots/m87.png) | ![Pulsar beams and magnetic field lines inside the Crab Nebula](docs/screenshots/crab-pulsar.png) |
+| **Ring Nebula** | **Orion Nebula** |
+| ![A bright shell of gas around the central star](docs/screenshots/ring-nebula.png) | ![A pink and blue star-forming cloud in Orion](docs/screenshots/orion.png) |
+| **Algol · Binary stars** | **Arrokoth · Contact binary** |
 | ![Two stars in the Algol system with their orbital paths](docs/screenshots/algol.png) | ![The two joined lobes of Arrokoth](docs/screenshots/arrokoth.png) |
 | **Pillars of Creation · Eagle Nebula** | **Wormhole · Theoretical model** |
 | ![Dark columns of gas against the bright Eagle Nebula](docs/screenshots/pillars.png) | ![Simulated gravitational lensing around a wormhole](docs/screenshots/wormhole.png) |
