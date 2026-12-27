@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added five in-app screenshots to the [README](README.md#screenshots-from-v130) so you can preview the simulator before downloading.
+
 ## [v1.3.0](https://github.com/terrandoLV/Universe-Simulator/releases/tag/v1.3.0) · 2026-12-23
 
 - Replaced gallery screenshots with telescope observations, survey fields, data charts and credited illustrations. The three stellar cutaways are unchanged.

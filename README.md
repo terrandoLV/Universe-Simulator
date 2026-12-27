@@ -10,7 +10,17 @@ Extract the entire ZIP and open `Universe Simulator.exe`. Keep the adjacent `_in
 
 [Changelog](CHANGELOG.md) · [Installation](#start-on-windows) · [First trip](#a-first-trip) · [Manual setup and tests](#run-from-source) · [Sources](SOURCES.md) · [Licensing](THIRD_PARTY.md)
 
-![Orion Nebula · see gallery credits](assets/gallery/047.jpg)
+## Screenshots from v1.3.0
+
+![Saturn and its rings against the Milky Way, with the atlas navigation controls visible](docs/screenshots/saturn.png)
+
+Select any screenshot to open the full 1600 × 960 view.
+
+| Algol · Binary stars | Arrokoth · Contact binary |
+| --- | --- |
+| ![Two stars in the Algol system with their orbital paths](docs/screenshots/algol.png) | ![The two joined lobes of Arrokoth](docs/screenshots/arrokoth.png) |
+| **Pillars of Creation · Eagle Nebula** | **Wormhole · Theoretical model** |
+| ![Dark columns of gas against the bright Eagle Nebula](docs/screenshots/pillars.png) | ![Simulated gravitational lensing around a wormhole](docs/screenshots/wormhole.png) |
 
 ## License
 
